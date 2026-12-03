@@ -316,6 +316,11 @@ module.exports = function (eleventyConfig) {
   });
 
 // --- Reusable Citation Shortcode (With Blockquote Support) ---
+  // citations.json is written in Markdown and shared with Alloy, who posts it to Discord as it is,
+  // so the title, quote and source texts are rendered to HTML here. Links open in a new tab.
+  const citationMd = require("markdown-it")({ html: true, breaks: true });
+  const inNewTab = html => html.replace(/<a href=/g, '<a target="_blank" rel="noopener noreferrer" href=');
+
   eleventyConfig.addShortcode("citation", function(key, number, customAnchor) {
     const citations = loadJson("./_data/citations.json");
 
@@ -326,15 +331,17 @@ module.exports = function (eleventyConfig) {
       return `<p><strong>[${number}]</strong> <span id="${anchorId}"></span> [Citation "${key}" not found in _data/citations.json]</p>`;
     }
 
+    const title = inNewTab(citationMd.renderInline(item.title));
+
     // Render blockquote if present
-    const quoteHtml = item.quote ? `<blockquote>${item.quote}</blockquote>` : "";
+    const quoteHtml = item.quote ? `<blockquote>${inNewTab(citationMd.render(item.quote))}</blockquote>` : "";
 
     // Render bullet list only if sources exist
     const sourcesHtml = (item.sources && item.sources.length > 0)
-      ? `<ul>\n${item.sources.map(s => s.url ? `<li><a href="${s.url}" target="_blank" rel="noopener noreferrer">${s.text}</a></li>` : `<li>${s.text}</li>`).join("\n")}\n</ul>`
+      ? `<ul>\n${item.sources.map(s => s.url ? `<li><a href="${s.url}" target="_blank" rel="noopener noreferrer">${citationMd.renderInline(s.text)}</a></li>` : `<li>${inNewTab(citationMd.renderInline(s.text))}</li>`).join("\n")}\n</ul>`
       : "";
 
-    return `<p><strong>[${number}]</strong> <span id="${anchorId}"></span> ${item.title}</p>\n${quoteHtml}\n${sourcesHtml}`;
+    return `<p><strong>[${number}]</strong> <span id="${anchorId}"></span> ${title}</p>\n${quoteHtml}\n${sourcesHtml}`;
   });
 
   eleventyConfig.addPassthroughCopy("_includes/assets/fonts"); // This ensures that custom fonts are built into the static website

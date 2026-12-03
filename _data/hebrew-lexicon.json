@@ -1,0 +1,4004 @@
+[
+  {
+    "hebrew": "שלום",
+    "transliteration": "shalom",
+    "meaning": "peace; also hello and goodbye",
+    "example": "שלום, מה שלומך?",
+    "exampleMeaning": "Hello, how are you?"
+  },
+  {
+    "hebrew": "תודה",
+    "transliteration": "todah",
+    "meaning": "thank you",
+    "example": "תודה רבה!",
+    "exampleMeaning": "Thank you very much!"
+  },
+  {
+    "hebrew": "בבקשה",
+    "transliteration": "bevakasha",
+    "meaning": "please; also you're welcome, and here you go"
+  },
+  {
+    "hebrew": "כן",
+    "transliteration": "ken",
+    "meaning": "yes"
+  },
+  {
+    "hebrew": "לא",
+    "transliteration": "lo",
+    "meaning": "no; not"
+  },
+  {
+    "hebrew": "סליחה",
+    "transliteration": "slicha",
+    "meaning": "sorry; excuse me"
+  },
+  {
+    "hebrew": "בסדר",
+    "transliteration": "beseder",
+    "meaning": "okay; fine; all right"
+  },
+  {
+    "hebrew": "בוקר טוב",
+    "transliteration": "boker tov",
+    "meaning": "good morning"
+  },
+  {
+    "hebrew": "ערב טוב",
+    "transliteration": "erev tov",
+    "meaning": "good evening"
+  },
+  {
+    "hebrew": "לילה טוב",
+    "transliteration": "laila tov",
+    "meaning": "good night"
+  },
+  {
+    "hebrew": "מה נשמע?",
+    "transliteration": "ma nishma?",
+    "meaning": "what's up? how's it going?"
+  },
+  {
+    "hebrew": "ברוך הבא",
+    "transliteration": "baruch haba",
+    "meaning": "welcome (said to a man; to a woman: brucha haba'a)"
+  },
+  {
+    "hebrew": "מזל טוב",
+    "transliteration": "mazal tov",
+    "meaning": "congratulations"
+  },
+  {
+    "hebrew": "יאללה",
+    "transliteration": "yalla",
+    "meaning": "come on; let's go (everyday slang, from Arabic)"
+  },
+  {
+    "hebrew": "סבבה",
+    "transliteration": "sababa",
+    "meaning": "cool; great; no problem (slang)"
+  },
+  {
+    "hebrew": "חוצפה",
+    "transliteration": "chutzpah",
+    "meaning": "audacity; nerve; cheek"
+  },
+  {
+    "hebrew": "מים",
+    "transliteration": "mayim",
+    "meaning": "water"
+  },
+  {
+    "hebrew": "לחם",
+    "transliteration": "lechem",
+    "meaning": "bread"
+  },
+  {
+    "hebrew": "אוכל",
+    "transliteration": "ochel",
+    "meaning": "food"
+  },
+  {
+    "hebrew": "בית",
+    "transliteration": "bayit",
+    "meaning": "house; home"
+  },
+  {
+    "hebrew": "משפחה",
+    "transliteration": "mishpacha",
+    "meaning": "family"
+  },
+  {
+    "hebrew": "חבר",
+    "transliteration": "chaver",
+    "meaning": "friend (a man; a woman is chavera)"
+  },
+  {
+    "hebrew": "אהבה",
+    "transliteration": "ahava",
+    "meaning": "love"
+  },
+  {
+    "hebrew": "אמא",
+    "transliteration": "ima",
+    "meaning": "mom"
+  },
+  {
+    "hebrew": "אבא",
+    "transliteration": "aba",
+    "meaning": "dad"
+  },
+  {
+    "hebrew": "ילד",
+    "transliteration": "yeled",
+    "meaning": "boy; child"
+  },
+  {
+    "hebrew": "ספר",
+    "transliteration": "sefer",
+    "meaning": "book"
+  },
+  {
+    "hebrew": "עיר",
+    "transliteration": "ir",
+    "meaning": "city"
+  },
+  {
+    "hebrew": "ארץ",
+    "transliteration": "eretz",
+    "meaning": "land; country",
+    "example": "ארץ ישראל",
+    "exampleMeaning": "the Land of Israel"
+  },
+  {
+    "hebrew": "עם",
+    "transliteration": "am",
+    "meaning": "a people; a nation",
+    "example": "עם ישראל חי",
+    "exampleMeaning": "The people of Israel lives"
+  },
+  {
+    "hebrew": "מדינה",
+    "transliteration": "medina",
+    "meaning": "state; country"
+  },
+  {
+    "hebrew": "דגל",
+    "transliteration": "degel",
+    "meaning": "flag"
+  },
+  {
+    "hebrew": "צבא",
+    "transliteration": "tzava",
+    "meaning": "army"
+  },
+  {
+    "hebrew": "ירושלים",
+    "transliteration": "Yerushalayim",
+    "meaning": "Jerusalem"
+  },
+  {
+    "hebrew": "עברית",
+    "transliteration": "ivrit",
+    "meaning": "Hebrew (the language)"
+  },
+  {
+    "hebrew": "שמש",
+    "transliteration": "shemesh",
+    "meaning": "sun"
+  },
+  {
+    "hebrew": "ירח",
+    "transliteration": "yareach",
+    "meaning": "moon"
+  },
+  {
+    "hebrew": "ים",
+    "transliteration": "yam",
+    "meaning": "sea"
+  },
+  {
+    "hebrew": "יום",
+    "transliteration": "yom",
+    "meaning": "day"
+  },
+  {
+    "hebrew": "שנה",
+    "transliteration": "shana",
+    "meaning": "year",
+    "example": "שנה טובה",
+    "exampleMeaning": "A good year (the Rosh Hashanah greeting)"
+  },
+  {
+    "hebrew": "זמן",
+    "transliteration": "zman",
+    "meaning": "time"
+  },
+  {
+    "hebrew": "היום",
+    "transliteration": "hayom",
+    "meaning": "today"
+  },
+  {
+    "hebrew": "מחר",
+    "transliteration": "machar",
+    "meaning": "tomorrow"
+  },
+  {
+    "hebrew": "אתמול",
+    "transliteration": "etmol",
+    "meaning": "yesterday"
+  },
+  {
+    "hebrew": "עבודה",
+    "transliteration": "avoda",
+    "meaning": "work"
+  },
+  {
+    "hebrew": "מלך",
+    "transliteration": "melech",
+    "meaning": "king"
+  },
+  {
+    "hebrew": "אמת",
+    "transliteration": "emet",
+    "meaning": "truth"
+  },
+  {
+    "hebrew": "שקר",
+    "transliteration": "sheker",
+    "meaning": "lie; falsehood"
+  },
+  {
+    "hebrew": "חיים",
+    "transliteration": "chayim",
+    "meaning": "life",
+    "example": "לחיים!",
+    "exampleMeaning": "To life! (a toast)"
+  },
+  {
+    "hebrew": "שמחה",
+    "transliteration": "simcha",
+    "meaning": "joy; also a happy occasion"
+  },
+  {
+    "hebrew": "כבוד",
+    "transliteration": "kavod",
+    "meaning": "honor; respect"
+  },
+  {
+    "hebrew": "צדק",
+    "transliteration": "tzedek",
+    "meaning": "justice"
+  },
+  {
+    "hebrew": "גבורה",
+    "transliteration": "gvura",
+    "meaning": "heroism; might"
+  },
+  {
+    "hebrew": "זיכרון",
+    "transliteration": "zikaron",
+    "meaning": "memory; remembrance",
+    "example": "יום הזיכרון",
+    "exampleMeaning": "Memorial Day (Israel's day for its fallen soldiers and victims of terror)"
+  },
+  {
+    "hebrew": "עצמאות",
+    "transliteration": "atzma'ut",
+    "meaning": "independence",
+    "example": "יום העצמאות",
+    "exampleMeaning": "Independence Day"
+  },
+  {
+    "hebrew": "תקווה",
+    "transliteration": "tikva",
+    "meaning": "hope",
+    "example": "התקווה",
+    "exampleMeaning": "\"The Hope\", Israel's national anthem"
+  },
+  {
+    "hebrew": "ביטחון",
+    "transliteration": "bitachon",
+    "meaning": "security; also confidence and trust"
+  },
+  {
+    "hebrew": "שבת",
+    "transliteration": "shabbat",
+    "meaning": "the Sabbath; Saturday",
+    "example": "שבת שלום",
+    "exampleMeaning": "A peaceful Sabbath (the Shabbat greeting)"
+  },
+  {
+    "hebrew": "חג",
+    "transliteration": "chag",
+    "meaning": "holiday; festival",
+    "example": "חג שמח",
+    "exampleMeaning": "Happy holiday"
+  },
+  {
+    "hebrew": "תיקון עולם",
+    "transliteration": "tikkun olam",
+    "meaning": "repairing the world"
+  },
+  {
+    "hebrew": "טוב",
+    "transliteration": "tov",
+    "meaning": "good"
+  },
+  {
+    "hebrew": "רע",
+    "transliteration": "ra",
+    "meaning": "bad"
+  },
+  {
+    "hebrew": "יפה",
+    "transliteration": "yafe",
+    "meaning": "beautiful; nice"
+  },
+  {
+    "hebrew": "גדול",
+    "transliteration": "gadol",
+    "meaning": "big; great"
+  },
+  {
+    "hebrew": "קטן",
+    "transliteration": "katan",
+    "meaning": "small"
+  },
+  {
+    "hebrew": "חדש",
+    "transliteration": "chadash",
+    "meaning": "new"
+  },
+  {
+    "hebrew": "אחד",
+    "transliteration": "echad",
+    "meaning": "one"
+  },
+  {
+    "hebrew": "שתיים",
+    "transliteration": "shtayim",
+    "meaning": "two"
+  },
+  {
+    "hebrew": "שלוש",
+    "transliteration": "shalosh",
+    "meaning": "three"
+  },
+  {
+    "hebrew": "עשר",
+    "transliteration": "eser",
+    "meaning": "ten"
+  },
+  {
+    "hebrew": "לדבר",
+    "transliteration": "ledaber",
+    "meaning": "to speak"
+  },
+  {
+    "hebrew": "ללמוד",
+    "transliteration": "lilmod",
+    "meaning": "to learn; to study"
+  },
+  {
+    "hebrew": "לכתוב",
+    "transliteration": "lichtov",
+    "meaning": "to write"
+  },
+  {
+    "hebrew": "לקרוא",
+    "transliteration": "likro",
+    "meaning": "to read; also to call"
+  },
+  {
+    "hebrew": "ללכת",
+    "transliteration": "lalechet",
+    "meaning": "to go; to walk"
+  },
+  {
+    "hebrew": "לאכול",
+    "transliteration": "le'echol",
+    "meaning": "to eat"
+  },
+  {
+    "hebrew": "אני",
+    "transliteration": "ani",
+    "meaning": "I"
+  },
+  {
+    "hebrew": "אתה",
+    "transliteration": "ata",
+    "meaning": "you (to a man)"
+  },
+  {
+    "hebrew": "את",
+    "transliteration": "at",
+    "meaning": "you (to a woman)"
+  },
+  {
+    "hebrew": "הוא",
+    "transliteration": "hu",
+    "meaning": "he; it"
+  },
+  {
+    "hebrew": "היא",
+    "transliteration": "hi",
+    "meaning": "she; it"
+  },
+  {
+    "hebrew": "אנחנו",
+    "transliteration": "anachnu",
+    "meaning": "we"
+  },
+  {
+    "hebrew": "אתם",
+    "transliteration": "atem",
+    "meaning": "you (plural)"
+  },
+  {
+    "hebrew": "הם",
+    "transliteration": "hem",
+    "meaning": "they (men, or a mixed group)"
+  },
+  {
+    "hebrew": "הן",
+    "transliteration": "hen",
+    "meaning": "they (women)"
+  },
+  {
+    "hebrew": "מה",
+    "transliteration": "ma",
+    "meaning": "what"
+  },
+  {
+    "hebrew": "מי",
+    "transliteration": "mi",
+    "meaning": "who"
+  },
+  {
+    "hebrew": "איפה",
+    "transliteration": "eifo",
+    "meaning": "where"
+  },
+  {
+    "hebrew": "מתי",
+    "transliteration": "matai",
+    "meaning": "when"
+  },
+  {
+    "hebrew": "למה",
+    "transliteration": "lama",
+    "meaning": "why"
+  },
+  {
+    "hebrew": "איך",
+    "transliteration": "eich",
+    "meaning": "how"
+  },
+  {
+    "hebrew": "כמה",
+    "transliteration": "kama",
+    "meaning": "how much; how many"
+  },
+  {
+    "hebrew": "לאן",
+    "transliteration": "le'an",
+    "meaning": "where to"
+  },
+  {
+    "hebrew": "מאיפה",
+    "transliteration": "me'eifo",
+    "meaning": "where from"
+  },
+  {
+    "hebrew": "איזה",
+    "transliteration": "eize",
+    "meaning": "which; what a (to a masculine word)"
+  },
+  {
+    "hebrew": "בלי",
+    "transliteration": "bli",
+    "meaning": "without"
+  },
+  {
+    "hebrew": "אבל",
+    "transliteration": "aval",
+    "meaning": "but"
+  },
+  {
+    "hebrew": "או",
+    "transliteration": "o",
+    "meaning": "or"
+  },
+  {
+    "hebrew": "גם",
+    "transliteration": "gam",
+    "meaning": "also; too"
+  },
+  {
+    "hebrew": "רק",
+    "transliteration": "rak",
+    "meaning": "only; just"
+  },
+  {
+    "hebrew": "כי",
+    "transliteration": "ki",
+    "meaning": "because"
+  },
+  {
+    "hebrew": "אם",
+    "transliteration": "im",
+    "meaning": "if"
+  },
+  {
+    "hebrew": "אז",
+    "transliteration": "az",
+    "meaning": "so; then"
+  },
+  {
+    "hebrew": "עכשיו",
+    "transliteration": "achshav",
+    "meaning": "now"
+  },
+  {
+    "hebrew": "כבר",
+    "transliteration": "kvar",
+    "meaning": "already"
+  },
+  {
+    "hebrew": "עוד",
+    "transliteration": "od",
+    "meaning": "more; still; another"
+  },
+  {
+    "hebrew": "מאוד",
+    "transliteration": "me'od",
+    "meaning": "very"
+  },
+  {
+    "hebrew": "הרבה",
+    "transliteration": "harbe",
+    "meaning": "a lot; many"
+  },
+  {
+    "hebrew": "קצת",
+    "transliteration": "ktsat",
+    "meaning": "a little; a bit"
+  },
+  {
+    "hebrew": "אולי",
+    "transliteration": "ulai",
+    "meaning": "maybe; perhaps"
+  },
+  {
+    "hebrew": "בטח",
+    "transliteration": "betach",
+    "meaning": "sure; of course"
+  },
+  {
+    "hebrew": "תמיד",
+    "transliteration": "tamid",
+    "meaning": "always"
+  },
+  {
+    "hebrew": "אף פעם",
+    "transliteration": "af pa'am",
+    "meaning": "never"
+  },
+  {
+    "hebrew": "לפעמים",
+    "transliteration": "lifamim",
+    "meaning": "sometimes"
+  },
+  {
+    "hebrew": "שם",
+    "transliteration": "sham / shem",
+    "meaning": "there; also shem, a name"
+  },
+  {
+    "hebrew": "ליד",
+    "transliteration": "leyad",
+    "meaning": "next to; near"
+  },
+  {
+    "hebrew": "בין",
+    "transliteration": "bein",
+    "meaning": "between"
+  },
+  {
+    "hebrew": "לפני",
+    "transliteration": "lifnei",
+    "meaning": "before; ago"
+  },
+  {
+    "hebrew": "אחרי",
+    "transliteration": "acharei",
+    "meaning": "after"
+  },
+  {
+    "hebrew": "על",
+    "transliteration": "al",
+    "meaning": "on; about"
+  },
+  {
+    "hebrew": "מתחת",
+    "transliteration": "mitachat",
+    "meaning": "under; beneath"
+  },
+  {
+    "hebrew": "מול",
+    "transliteration": "mul",
+    "meaning": "opposite; facing"
+  },
+  {
+    "hebrew": "בתוך",
+    "transliteration": "betoch",
+    "meaning": "inside"
+  },
+  {
+    "hebrew": "בחוץ",
+    "transliteration": "bachutz",
+    "meaning": "outside"
+  },
+  {
+    "hebrew": "כל",
+    "transliteration": "kol",
+    "meaning": "every; all"
+  },
+  {
+    "hebrew": "אחר",
+    "transliteration": "acher",
+    "meaning": "other; different"
+  },
+  {
+    "hebrew": "ביחד",
+    "transliteration": "beyachad",
+    "meaning": "together"
+  },
+  {
+    "hebrew": "לבד",
+    "transliteration": "levad",
+    "meaning": "alone; by oneself"
+  },
+  {
+    "hebrew": "מהר",
+    "transliteration": "maher",
+    "meaning": "quickly; fast"
+  },
+  {
+    "hebrew": "לאט",
+    "transliteration": "le'at",
+    "meaning": "slowly"
+  },
+  {
+    "hebrew": "אחר כך",
+    "transliteration": "achar kach",
+    "meaning": "afterwards; later"
+  },
+  {
+    "hebrew": "פתאום",
+    "transliteration": "pit'om",
+    "meaning": "suddenly"
+  },
+  {
+    "hebrew": "כמעט",
+    "transliteration": "kim'at",
+    "meaning": "almost"
+  },
+  {
+    "hebrew": "בערך",
+    "transliteration": "be'erech",
+    "meaning": "about; approximately"
+  },
+  {
+    "hebrew": "באמת",
+    "transliteration": "be'emet",
+    "meaning": "really; truly"
+  },
+  {
+    "hebrew": "בדיוק",
+    "transliteration": "bediyuk",
+    "meaning": "exactly"
+  },
+  {
+    "hebrew": "כמובן",
+    "transliteration": "kamuvan",
+    "meaning": "of course"
+  },
+  {
+    "hebrew": "אפשר",
+    "transliteration": "efshar",
+    "meaning": "it's possible; may I"
+  },
+  {
+    "hebrew": "צריך",
+    "transliteration": "tzarich",
+    "meaning": "need to; must (said by a man)"
+  },
+  {
+    "hebrew": "אסור",
+    "transliteration": "asur",
+    "meaning": "forbidden; not allowed"
+  },
+  {
+    "hebrew": "מותר",
+    "transliteration": "mutar",
+    "meaning": "allowed; permitted"
+  },
+  {
+    "hebrew": "אפס",
+    "transliteration": "efes",
+    "meaning": "zero"
+  },
+  {
+    "hebrew": "ארבע",
+    "transliteration": "arba",
+    "meaning": "four"
+  },
+  {
+    "hebrew": "חמש",
+    "transliteration": "chamesh",
+    "meaning": "five"
+  },
+  {
+    "hebrew": "שש",
+    "transliteration": "shesh",
+    "meaning": "six"
+  },
+  {
+    "hebrew": "שבע",
+    "transliteration": "sheva",
+    "meaning": "seven"
+  },
+  {
+    "hebrew": "שמונה",
+    "transliteration": "shmone",
+    "meaning": "eight"
+  },
+  {
+    "hebrew": "תשע",
+    "transliteration": "tesha",
+    "meaning": "nine"
+  },
+  {
+    "hebrew": "עשרים",
+    "transliteration": "esrim",
+    "meaning": "twenty"
+  },
+  {
+    "hebrew": "מאה",
+    "transliteration": "me'a",
+    "meaning": "a hundred"
+  },
+  {
+    "hebrew": "אלף",
+    "transliteration": "elef",
+    "meaning": "a thousand; also alef, the first letter"
+  },
+  {
+    "hebrew": "מיליון",
+    "transliteration": "milyon",
+    "meaning": "a million"
+  },
+  {
+    "hebrew": "ראשון",
+    "transliteration": "rishon",
+    "meaning": "first"
+  },
+  {
+    "hebrew": "שני",
+    "transliteration": "sheni",
+    "meaning": "second (in order)"
+  },
+  {
+    "hebrew": "שלישי",
+    "transliteration": "shlishi",
+    "meaning": "third"
+  },
+  {
+    "hebrew": "אחרון",
+    "transliteration": "acharon",
+    "meaning": "last"
+  },
+  {
+    "hebrew": "חצי",
+    "transliteration": "chetzi",
+    "meaning": "half"
+  },
+  {
+    "hebrew": "מספר",
+    "transliteration": "mispar",
+    "meaning": "number"
+  },
+  {
+    "hebrew": "יום ראשון",
+    "transliteration": "yom rishon",
+    "meaning": "Sunday"
+  },
+  {
+    "hebrew": "יום שני",
+    "transliteration": "yom sheni",
+    "meaning": "Monday"
+  },
+  {
+    "hebrew": "יום שלישי",
+    "transliteration": "yom shlishi",
+    "meaning": "Tuesday"
+  },
+  {
+    "hebrew": "יום רביעי",
+    "transliteration": "yom revi'i",
+    "meaning": "Wednesday"
+  },
+  {
+    "hebrew": "יום חמישי",
+    "transliteration": "yom chamishi",
+    "meaning": "Thursday"
+  },
+  {
+    "hebrew": "יום שישי",
+    "transliteration": "yom shishi",
+    "meaning": "Friday"
+  },
+  {
+    "hebrew": "שבוע",
+    "transliteration": "shavua",
+    "meaning": "week"
+  },
+  {
+    "hebrew": "חודש",
+    "transliteration": "chodesh",
+    "meaning": "month"
+  },
+  {
+    "hebrew": "סוף שבוע",
+    "transliteration": "sof shavua",
+    "meaning": "weekend"
+  },
+  {
+    "hebrew": "שעה",
+    "transliteration": "sha'a",
+    "meaning": "hour; o'clock"
+  },
+  {
+    "hebrew": "דקה",
+    "transliteration": "daka",
+    "meaning": "minute"
+  },
+  {
+    "hebrew": "שנייה",
+    "transliteration": "shniya",
+    "meaning": "a second (of time)"
+  },
+  {
+    "hebrew": "בוקר",
+    "transliteration": "boker",
+    "meaning": "morning"
+  },
+  {
+    "hebrew": "צהריים",
+    "transliteration": "tzohorayim",
+    "meaning": "noon; midday"
+  },
+  {
+    "hebrew": "ערב",
+    "transliteration": "erev",
+    "meaning": "evening; also the eve of a holiday"
+  },
+  {
+    "hebrew": "לילה",
+    "transliteration": "laila",
+    "meaning": "night"
+  },
+  {
+    "hebrew": "עבר",
+    "transliteration": "avar",
+    "meaning": "the past"
+  },
+  {
+    "hebrew": "עתיד",
+    "transliteration": "atid",
+    "meaning": "the future"
+  },
+  {
+    "hebrew": "הווה",
+    "transliteration": "hove",
+    "meaning": "the present"
+  },
+  {
+    "hebrew": "מוקדם",
+    "transliteration": "mukdam",
+    "meaning": "early"
+  },
+  {
+    "hebrew": "מאוחר",
+    "transliteration": "me'uchar",
+    "meaning": "late"
+  },
+  {
+    "hebrew": "תאריך",
+    "transliteration": "ta'arich",
+    "meaning": "date (on a calendar)"
+  },
+  {
+    "hebrew": "קיץ",
+    "transliteration": "kayitz",
+    "meaning": "summer"
+  },
+  {
+    "hebrew": "חורף",
+    "transliteration": "choref",
+    "meaning": "winter"
+  },
+  {
+    "hebrew": "אביב",
+    "transliteration": "aviv",
+    "meaning": "spring"
+  },
+  {
+    "hebrew": "סתיו",
+    "transliteration": "stav",
+    "meaning": "autumn"
+  },
+  {
+    "hebrew": "רגע",
+    "transliteration": "rega",
+    "meaning": "a moment; wait a moment"
+  },
+  {
+    "hebrew": "תשרי",
+    "transliteration": "Tishrei",
+    "meaning": "Tishrei, the Hebrew month of Rosh Hashanah and Yom Kippur"
+  },
+  {
+    "hebrew": "חשוון",
+    "transliteration": "Cheshvan",
+    "meaning": "Cheshvan, a Hebrew month (autumn)"
+  },
+  {
+    "hebrew": "כסלו",
+    "transliteration": "Kislev",
+    "meaning": "Kislev, the Hebrew month Hanukkah begins in"
+  },
+  {
+    "hebrew": "טבת",
+    "transliteration": "Tevet",
+    "meaning": "Tevet, a Hebrew month (winter)"
+  },
+  {
+    "hebrew": "שבט",
+    "transliteration": "Shvat",
+    "meaning": "Shvat, a Hebrew month (Tu BiShvat falls in it); also a tribe"
+  },
+  {
+    "hebrew": "אדר",
+    "transliteration": "Adar",
+    "meaning": "Adar, the Hebrew month of Purim"
+  },
+  {
+    "hebrew": "ניסן",
+    "transliteration": "Nisan",
+    "meaning": "Nisan, the Hebrew month of Passover"
+  },
+  {
+    "hebrew": "אייר",
+    "transliteration": "Iyar",
+    "meaning": "Iyar, the Hebrew month of Israel's Independence Day"
+  },
+  {
+    "hebrew": "סיוון",
+    "transliteration": "Sivan",
+    "meaning": "Sivan, the Hebrew month of Shavuot"
+  },
+  {
+    "hebrew": "תמוז",
+    "transliteration": "Tammuz",
+    "meaning": "Tammuz, a Hebrew month (summer)"
+  },
+  {
+    "hebrew": "אב",
+    "transliteration": "Av",
+    "meaning": "Av, a Hebrew month (Tisha B'Av falls in it); also father"
+  },
+  {
+    "hebrew": "אלול",
+    "transliteration": "Elul",
+    "meaning": "Elul, the Hebrew month before Rosh Hashanah"
+  },
+  {
+    "hebrew": "אדם",
+    "transliteration": "adam",
+    "meaning": "a person; a human being"
+  },
+  {
+    "hebrew": "אנשים",
+    "transliteration": "anashim",
+    "meaning": "people"
+  },
+  {
+    "hebrew": "איש",
+    "transliteration": "ish",
+    "meaning": "a man; a person"
+  },
+  {
+    "hebrew": "גבר",
+    "transliteration": "gever",
+    "meaning": "a man"
+  },
+  {
+    "hebrew": "אישה",
+    "transliteration": "isha",
+    "meaning": "a woman; a wife"
+  },
+  {
+    "hebrew": "ילדה",
+    "transliteration": "yalda",
+    "meaning": "a girl"
+  },
+  {
+    "hebrew": "ילדים",
+    "transliteration": "yeladim",
+    "meaning": "children"
+  },
+  {
+    "hebrew": "תינוק",
+    "transliteration": "tinok",
+    "meaning": "a baby"
+  },
+  {
+    "hebrew": "הורים",
+    "transliteration": "horim",
+    "meaning": "parents"
+  },
+  {
+    "hebrew": "אח",
+    "transliteration": "ach",
+    "meaning": "brother"
+  },
+  {
+    "hebrew": "אחות",
+    "transliteration": "achot",
+    "meaning": "sister; also a nurse"
+  },
+  {
+    "hebrew": "בן",
+    "transliteration": "ben",
+    "meaning": "son; boy"
+  },
+  {
+    "hebrew": "בת",
+    "transliteration": "bat",
+    "meaning": "daughter; girl"
+  },
+  {
+    "hebrew": "סבא",
+    "transliteration": "saba",
+    "meaning": "grandfather"
+  },
+  {
+    "hebrew": "סבתא",
+    "transliteration": "savta",
+    "meaning": "grandmother"
+  },
+  {
+    "hebrew": "דוד",
+    "transliteration": "dod",
+    "meaning": "uncle"
+  },
+  {
+    "hebrew": "דודה",
+    "transliteration": "doda",
+    "meaning": "aunt"
+  },
+  {
+    "hebrew": "בן דוד",
+    "transliteration": "ben dod",
+    "meaning": "cousin (a man)"
+  },
+  {
+    "hebrew": "נכד",
+    "transliteration": "neched",
+    "meaning": "grandson"
+  },
+  {
+    "hebrew": "בעל",
+    "transliteration": "ba'al",
+    "meaning": "husband; owner"
+  },
+  {
+    "hebrew": "זוג",
+    "transliteration": "zug",
+    "meaning": "a couple; a pair"
+  },
+  {
+    "hebrew": "חתונה",
+    "transliteration": "chatuna",
+    "meaning": "a wedding"
+  },
+  {
+    "hebrew": "שכן",
+    "transliteration": "shachen",
+    "meaning": "neighbor"
+  },
+  {
+    "hebrew": "אורח",
+    "transliteration": "ore'ach",
+    "meaning": "guest"
+  },
+  {
+    "hebrew": "חברה",
+    "transliteration": "chevra / chavera",
+    "meaning": "company; society; also chavera, a female friend or girlfriend"
+  },
+  {
+    "hebrew": "גוף",
+    "transliteration": "guf",
+    "meaning": "body"
+  },
+  {
+    "hebrew": "ראש",
+    "transliteration": "rosh",
+    "meaning": "head; also chief"
+  },
+  {
+    "hebrew": "עין",
+    "transliteration": "ayin",
+    "meaning": "eye"
+  },
+  {
+    "hebrew": "אוזן",
+    "transliteration": "ozen",
+    "meaning": "ear"
+  },
+  {
+    "hebrew": "אף",
+    "transliteration": "af",
+    "meaning": "nose"
+  },
+  {
+    "hebrew": "פה",
+    "transliteration": "po / pe",
+    "meaning": "here; also pe, a mouth"
+  },
+  {
+    "hebrew": "שן",
+    "transliteration": "shen",
+    "meaning": "tooth"
+  },
+  {
+    "hebrew": "לב",
+    "transliteration": "lev",
+    "meaning": "heart"
+  },
+  {
+    "hebrew": "יד",
+    "transliteration": "yad",
+    "meaning": "hand; arm"
+  },
+  {
+    "hebrew": "רגל",
+    "transliteration": "regel",
+    "meaning": "leg; foot"
+  },
+  {
+    "hebrew": "שיער",
+    "transliteration": "se'ar",
+    "meaning": "hair"
+  },
+  {
+    "hebrew": "פנים",
+    "transliteration": "panim",
+    "meaning": "face; also pnim, inside"
+  },
+  {
+    "hebrew": "גב",
+    "transliteration": "gav",
+    "meaning": "back (of the body)"
+  },
+  {
+    "hebrew": "בטן",
+    "transliteration": "beten",
+    "meaning": "belly; stomach"
+  },
+  {
+    "hebrew": "אצבע",
+    "transliteration": "etzba",
+    "meaning": "finger"
+  },
+  {
+    "hebrew": "כתף",
+    "transliteration": "katef",
+    "meaning": "shoulder"
+  },
+  {
+    "hebrew": "צוואר",
+    "transliteration": "tzavar",
+    "meaning": "neck"
+  },
+  {
+    "hebrew": "ברך",
+    "transliteration": "berech",
+    "meaning": "knee"
+  },
+  {
+    "hebrew": "דם",
+    "transliteration": "dam",
+    "meaning": "blood"
+  },
+  {
+    "hebrew": "עור",
+    "transliteration": "or",
+    "meaning": "skin; leather"
+  },
+  {
+    "hebrew": "בריאות",
+    "transliteration": "bri'ut",
+    "meaning": "health"
+  },
+  {
+    "hebrew": "רופא",
+    "transliteration": "rofe",
+    "meaning": "doctor"
+  },
+  {
+    "hebrew": "תרופה",
+    "transliteration": "trufa",
+    "meaning": "medicine"
+  },
+  {
+    "hebrew": "כאב",
+    "transliteration": "ke'ev",
+    "meaning": "pain"
+  },
+  {
+    "hebrew": "חולה",
+    "transliteration": "chole",
+    "meaning": "sick; a patient"
+  },
+  {
+    "hebrew": "בריא",
+    "transliteration": "bari",
+    "meaning": "healthy"
+  },
+  {
+    "hebrew": "מלח",
+    "transliteration": "melach",
+    "meaning": "salt"
+  },
+  {
+    "hebrew": "סוכר",
+    "transliteration": "sukar",
+    "meaning": "sugar"
+  },
+  {
+    "hebrew": "חלב",
+    "transliteration": "chalav",
+    "meaning": "milk"
+  },
+  {
+    "hebrew": "ביצה",
+    "transliteration": "beitza",
+    "meaning": "egg"
+  },
+  {
+    "hebrew": "גבינה",
+    "transliteration": "gvina",
+    "meaning": "cheese"
+  },
+  {
+    "hebrew": "בשר",
+    "transliteration": "basar",
+    "meaning": "meat"
+  },
+  {
+    "hebrew": "עוף",
+    "transliteration": "of",
+    "meaning": "chicken; poultry"
+  },
+  {
+    "hebrew": "דג",
+    "transliteration": "dag",
+    "meaning": "fish"
+  },
+  {
+    "hebrew": "ירקות",
+    "transliteration": "yerakot",
+    "meaning": "vegetables"
+  },
+  {
+    "hebrew": "פירות",
+    "transliteration": "perot",
+    "meaning": "fruit"
+  },
+  {
+    "hebrew": "תפוח",
+    "transliteration": "tapuach",
+    "meaning": "apple"
+  },
+  {
+    "hebrew": "בננה",
+    "transliteration": "banana",
+    "meaning": "banana"
+  },
+  {
+    "hebrew": "תפוז",
+    "transliteration": "tapuz",
+    "meaning": "orange (the fruit)"
+  },
+  {
+    "hebrew": "ענבים",
+    "transliteration": "anavim",
+    "meaning": "grapes"
+  },
+  {
+    "hebrew": "עגבנייה",
+    "transliteration": "agvaniya",
+    "meaning": "tomato"
+  },
+  {
+    "hebrew": "מלפפון",
+    "transliteration": "melafefon",
+    "meaning": "cucumber"
+  },
+  {
+    "hebrew": "תפוח אדמה",
+    "transliteration": "tapuach adama",
+    "meaning": "potato"
+  },
+  {
+    "hebrew": "אורז",
+    "transliteration": "orez",
+    "meaning": "rice"
+  },
+  {
+    "hebrew": "שמן",
+    "transliteration": "shemen",
+    "meaning": "oil"
+  },
+  {
+    "hebrew": "קפה",
+    "transliteration": "kafe",
+    "meaning": "coffee; café"
+  },
+  {
+    "hebrew": "תה",
+    "transliteration": "te",
+    "meaning": "tea"
+  },
+  {
+    "hebrew": "מיץ",
+    "transliteration": "mitz",
+    "meaning": "juice"
+  },
+  {
+    "hebrew": "יין",
+    "transliteration": "yayin",
+    "meaning": "wine"
+  },
+  {
+    "hebrew": "בירה",
+    "transliteration": "bira",
+    "meaning": "beer; also capital city"
+  },
+  {
+    "hebrew": "עוגה",
+    "transliteration": "uga",
+    "meaning": "cake"
+  },
+  {
+    "hebrew": "גלידה",
+    "transliteration": "glida",
+    "meaning": "ice cream"
+  },
+  {
+    "hebrew": "דבש",
+    "transliteration": "dvash",
+    "meaning": "honey"
+  },
+  {
+    "hebrew": "תמר",
+    "transliteration": "tamar",
+    "meaning": "date (the fruit)"
+  },
+  {
+    "hebrew": "רימון",
+    "transliteration": "rimon",
+    "meaning": "pomegranate; also a grenade"
+  },
+  {
+    "hebrew": "זית",
+    "transliteration": "zayit",
+    "meaning": "olive"
+  },
+  {
+    "hebrew": "חלה",
+    "transliteration": "chala",
+    "meaning": "challah, the braided Shabbat bread"
+  },
+  {
+    "hebrew": "חומוס",
+    "transliteration": "chumus",
+    "meaning": "hummus; chickpeas"
+  },
+  {
+    "hebrew": "פלאפל",
+    "transliteration": "falafel",
+    "meaning": "falafel"
+  },
+  {
+    "hebrew": "פיתה",
+    "transliteration": "pita",
+    "meaning": "pita bread"
+  },
+  {
+    "hebrew": "סלט",
+    "transliteration": "salat",
+    "meaning": "salad"
+  },
+  {
+    "hebrew": "מרק",
+    "transliteration": "marak",
+    "meaning": "soup"
+  },
+  {
+    "hebrew": "ארוחה",
+    "transliteration": "arucha",
+    "meaning": "a meal"
+  },
+  {
+    "hebrew": "ארוחת בוקר",
+    "transliteration": "aruchat boker",
+    "meaning": "breakfast"
+  },
+  {
+    "hebrew": "ארוחת ערב",
+    "transliteration": "aruchat erev",
+    "meaning": "dinner"
+  },
+  {
+    "hebrew": "מסעדה",
+    "transliteration": "mis'ada",
+    "meaning": "restaurant"
+  },
+  {
+    "hebrew": "צלחת",
+    "transliteration": "tzalachat",
+    "meaning": "plate"
+  },
+  {
+    "hebrew": "כוס",
+    "transliteration": "kos",
+    "meaning": "a cup; a glass"
+  },
+  {
+    "hebrew": "כף",
+    "transliteration": "kaf",
+    "meaning": "spoon"
+  },
+  {
+    "hebrew": "מזלג",
+    "transliteration": "mazleg",
+    "meaning": "fork"
+  },
+  {
+    "hebrew": "סכין",
+    "transliteration": "sakin",
+    "meaning": "knife"
+  },
+  {
+    "hebrew": "רעב",
+    "transliteration": "ra'ev",
+    "meaning": "hungry; also ra'av, hunger"
+  },
+  {
+    "hebrew": "צמא",
+    "transliteration": "tzame",
+    "meaning": "thirsty"
+  },
+  {
+    "hebrew": "טעים",
+    "transliteration": "ta'im",
+    "meaning": "tasty; delicious"
+  },
+  {
+    "hebrew": "מתוק",
+    "transliteration": "matok",
+    "meaning": "sweet"
+  },
+  {
+    "hebrew": "חריף",
+    "transliteration": "charif",
+    "meaning": "spicy; sharp"
+  },
+  {
+    "hebrew": "חמוץ",
+    "transliteration": "chamutz",
+    "meaning": "sour"
+  },
+  {
+    "hebrew": "בתיאבון",
+    "transliteration": "beteavon",
+    "meaning": "enjoy your meal; bon appétit"
+  },
+  {
+    "hebrew": "חיה",
+    "transliteration": "chaya",
+    "meaning": "an animal"
+  },
+  {
+    "hebrew": "כלב",
+    "transliteration": "kelev",
+    "meaning": "dog"
+  },
+  {
+    "hebrew": "חתול",
+    "transliteration": "chatul",
+    "meaning": "cat"
+  },
+  {
+    "hebrew": "סוס",
+    "transliteration": "sus",
+    "meaning": "horse"
+  },
+  {
+    "hebrew": "פרה",
+    "transliteration": "para",
+    "meaning": "cow"
+  },
+  {
+    "hebrew": "ציפור",
+    "transliteration": "tzipor",
+    "meaning": "bird"
+  },
+  {
+    "hebrew": "עכבר",
+    "transliteration": "achbar",
+    "meaning": "mouse"
+  },
+  {
+    "hebrew": "אריה",
+    "transliteration": "arye",
+    "meaning": "lion"
+  },
+  {
+    "hebrew": "נחש",
+    "transliteration": "nachash",
+    "meaning": "snake"
+  },
+  {
+    "hebrew": "דוב",
+    "transliteration": "dov",
+    "meaning": "bear"
+  },
+  {
+    "hebrew": "זאב",
+    "transliteration": "ze'ev",
+    "meaning": "wolf"
+  },
+  {
+    "hebrew": "נמר",
+    "transliteration": "namer",
+    "meaning": "leopard; tiger"
+  },
+  {
+    "hebrew": "פיל",
+    "transliteration": "pil",
+    "meaning": "elephant"
+  },
+  {
+    "hebrew": "קוף",
+    "transliteration": "kof",
+    "meaning": "monkey"
+  },
+  {
+    "hebrew": "ארנב",
+    "transliteration": "arnav",
+    "meaning": "rabbit; hare"
+  },
+  {
+    "hebrew": "כבשה",
+    "transliteration": "kivsa",
+    "meaning": "sheep (a ewe)"
+  },
+  {
+    "hebrew": "עז",
+    "transliteration": "ez",
+    "meaning": "goat"
+  },
+  {
+    "hebrew": "חמור",
+    "transliteration": "chamor",
+    "meaning": "donkey"
+  },
+  {
+    "hebrew": "גמל",
+    "transliteration": "gamal",
+    "meaning": "camel"
+  },
+  {
+    "hebrew": "צב",
+    "transliteration": "tzav",
+    "meaning": "tortoise; turtle"
+  },
+  {
+    "hebrew": "דבורה",
+    "transliteration": "dvora",
+    "meaning": "bee"
+  },
+  {
+    "hebrew": "זבוב",
+    "transliteration": "zvuv",
+    "meaning": "fly (the insect)"
+  },
+  {
+    "hebrew": "נמלה",
+    "transliteration": "nemala",
+    "meaning": "ant"
+  },
+  {
+    "hebrew": "פרפר",
+    "transliteration": "parpar",
+    "meaning": "butterfly"
+  },
+  {
+    "hebrew": "יונה",
+    "transliteration": "yona",
+    "meaning": "dove; pigeon"
+  },
+  {
+    "hebrew": "נשר",
+    "transliteration": "nesher",
+    "meaning": "eagle; vulture"
+  },
+  {
+    "hebrew": "תרנגול",
+    "transliteration": "tarnegol",
+    "meaning": "rooster"
+  },
+  {
+    "hebrew": "צבע",
+    "transliteration": "tseva",
+    "meaning": "color; paint"
+  },
+  {
+    "hebrew": "אדום",
+    "transliteration": "adom",
+    "meaning": "red"
+  },
+  {
+    "hebrew": "כחול",
+    "transliteration": "kachol",
+    "meaning": "blue"
+  },
+  {
+    "hebrew": "ירוק",
+    "transliteration": "yarok",
+    "meaning": "green"
+  },
+  {
+    "hebrew": "צהוב",
+    "transliteration": "tsahov",
+    "meaning": "yellow"
+  },
+  {
+    "hebrew": "לבן",
+    "transliteration": "lavan",
+    "meaning": "white"
+  },
+  {
+    "hebrew": "שחור",
+    "transliteration": "shachor",
+    "meaning": "black"
+  },
+  {
+    "hebrew": "כתום",
+    "transliteration": "katom",
+    "meaning": "orange (the color)"
+  },
+  {
+    "hebrew": "סגול",
+    "transliteration": "sagol",
+    "meaning": "purple"
+  },
+  {
+    "hebrew": "ורוד",
+    "transliteration": "varod",
+    "meaning": "pink"
+  },
+  {
+    "hebrew": "חום",
+    "transliteration": "chum",
+    "meaning": "brown; also chom, heat or fever"
+  },
+  {
+    "hebrew": "אפור",
+    "transliteration": "afor",
+    "meaning": "gray"
+  },
+  {
+    "hebrew": "תכלת",
+    "transliteration": "tchelet",
+    "meaning": "light blue, the blue of the Israeli flag"
+  },
+  {
+    "hebrew": "זהב",
+    "transliteration": "zahav",
+    "meaning": "gold"
+  },
+  {
+    "hebrew": "כסף",
+    "transliteration": "kesef",
+    "meaning": "money; silver"
+  },
+  {
+    "hebrew": "חדר",
+    "transliteration": "cheder",
+    "meaning": "room"
+  },
+  {
+    "hebrew": "מטבח",
+    "transliteration": "mitbach",
+    "meaning": "kitchen"
+  },
+  {
+    "hebrew": "חדר שינה",
+    "transliteration": "chadar shena",
+    "meaning": "bedroom"
+  },
+  {
+    "hebrew": "סלון",
+    "transliteration": "salon",
+    "meaning": "living room"
+  },
+  {
+    "hebrew": "שירותים",
+    "transliteration": "sherutim",
+    "meaning": "toilet; restroom; also services"
+  },
+  {
+    "hebrew": "אמבטיה",
+    "transliteration": "ambatya",
+    "meaning": "bath; bathroom"
+  },
+  {
+    "hebrew": "דלת",
+    "transliteration": "delet",
+    "meaning": "door"
+  },
+  {
+    "hebrew": "חלון",
+    "transliteration": "chalon",
+    "meaning": "window"
+  },
+  {
+    "hebrew": "קיר",
+    "transliteration": "kir",
+    "meaning": "wall"
+  },
+  {
+    "hebrew": "רצפה",
+    "transliteration": "ritzpa",
+    "meaning": "floor"
+  },
+  {
+    "hebrew": "גג",
+    "transliteration": "gag",
+    "meaning": "roof"
+  },
+  {
+    "hebrew": "מדרגות",
+    "transliteration": "madregot",
+    "meaning": "stairs"
+  },
+  {
+    "hebrew": "מיטה",
+    "transliteration": "mita",
+    "meaning": "bed"
+  },
+  {
+    "hebrew": "כיסא",
+    "transliteration": "kise",
+    "meaning": "chair"
+  },
+  {
+    "hebrew": "שולחן",
+    "transliteration": "shulchan",
+    "meaning": "table"
+  },
+  {
+    "hebrew": "ארון",
+    "transliteration": "aron",
+    "meaning": "cupboard; wardrobe; also the Ark in a synagogue"
+  },
+  {
+    "hebrew": "מקרר",
+    "transliteration": "mekarer",
+    "meaning": "fridge"
+  },
+  {
+    "hebrew": "תנור",
+    "transliteration": "tanur",
+    "meaning": "oven"
+  },
+  {
+    "hebrew": "מנורה",
+    "transliteration": "menora",
+    "meaning": "lamp; also the Temple menorah"
+  },
+  {
+    "hebrew": "מפתח",
+    "transliteration": "mafte'ach",
+    "meaning": "key"
+  },
+  {
+    "hebrew": "דירה",
+    "transliteration": "dira",
+    "meaning": "apartment; flat"
+  },
+  {
+    "hebrew": "גינה",
+    "transliteration": "gina",
+    "meaning": "garden"
+  },
+  {
+    "hebrew": "בניין",
+    "transliteration": "binyan",
+    "meaning": "building"
+  },
+  {
+    "hebrew": "מעלית",
+    "transliteration": "ma'alit",
+    "meaning": "lift; elevator"
+  },
+  {
+    "hebrew": "מחשב",
+    "transliteration": "machshev",
+    "meaning": "computer"
+  },
+  {
+    "hebrew": "טלפון",
+    "transliteration": "telefon",
+    "meaning": "telephone"
+  },
+  {
+    "hebrew": "שעון",
+    "transliteration": "sha'on",
+    "meaning": "clock; watch"
+  },
+  {
+    "hebrew": "מראה",
+    "transliteration": "mar'a",
+    "meaning": "mirror; also mar'e, a sight"
+  },
+  {
+    "hebrew": "מגבת",
+    "transliteration": "magevet",
+    "meaning": "towel"
+  },
+  {
+    "hebrew": "סבון",
+    "transliteration": "sabon",
+    "meaning": "soap"
+  },
+  {
+    "hebrew": "בגדים",
+    "transliteration": "bgadim",
+    "meaning": "clothes"
+  },
+  {
+    "hebrew": "חולצה",
+    "transliteration": "chultza",
+    "meaning": "shirt"
+  },
+  {
+    "hebrew": "מכנסיים",
+    "transliteration": "michnasayim",
+    "meaning": "trousers"
+  },
+  {
+    "hebrew": "שמלה",
+    "transliteration": "simla",
+    "meaning": "dress"
+  },
+  {
+    "hebrew": "חצאית",
+    "transliteration": "chatza'it",
+    "meaning": "skirt"
+  },
+  {
+    "hebrew": "נעליים",
+    "transliteration": "na'alayim",
+    "meaning": "shoes"
+  },
+  {
+    "hebrew": "גרביים",
+    "transliteration": "garbayim",
+    "meaning": "socks"
+  },
+  {
+    "hebrew": "כובע",
+    "transliteration": "kova",
+    "meaning": "hat"
+  },
+  {
+    "hebrew": "מעיל",
+    "transliteration": "me'il",
+    "meaning": "coat"
+  },
+  {
+    "hebrew": "כיפה",
+    "transliteration": "kippa",
+    "meaning": "kippah, a skullcap; also a dome"
+  },
+  {
+    "hebrew": "משקפיים",
+    "transliteration": "mishkafayim",
+    "meaning": "glasses; spectacles"
+  },
+  {
+    "hebrew": "תיק",
+    "transliteration": "tik",
+    "meaning": "bag; also a case file"
+  },
+  {
+    "hebrew": "ארנק",
+    "transliteration": "arnak",
+    "meaning": "wallet"
+  },
+  {
+    "hebrew": "טבעת",
+    "transliteration": "taba'at",
+    "meaning": "ring"
+  },
+  {
+    "hebrew": "מקום",
+    "transliteration": "makom",
+    "meaning": "place"
+  },
+  {
+    "hebrew": "רחוב",
+    "transliteration": "rechov",
+    "meaning": "street"
+  },
+  {
+    "hebrew": "כביש",
+    "transliteration": "kvish",
+    "meaning": "road"
+  },
+  {
+    "hebrew": "שוק",
+    "transliteration": "shuk",
+    "meaning": "market"
+  },
+  {
+    "hebrew": "חנות",
+    "transliteration": "chanut",
+    "meaning": "shop"
+  },
+  {
+    "hebrew": "בית ספר",
+    "transliteration": "beit sefer",
+    "meaning": "school"
+  },
+  {
+    "hebrew": "בית חולים",
+    "transliteration": "beit cholim",
+    "meaning": "hospital"
+  },
+  {
+    "hebrew": "בית כנסת",
+    "transliteration": "beit knesset",
+    "meaning": "synagogue"
+  },
+  {
+    "hebrew": "תחנה",
+    "transliteration": "tachana",
+    "meaning": "station; stop"
+  },
+  {
+    "hebrew": "שדה תעופה",
+    "transliteration": "sde te'ufa",
+    "meaning": "airport"
+  },
+  {
+    "hebrew": "נמל",
+    "transliteration": "namal",
+    "meaning": "port; harbor"
+  },
+  {
+    "hebrew": "משרד",
+    "transliteration": "misrad",
+    "meaning": "office; ministry"
+  },
+  {
+    "hebrew": "דואר",
+    "transliteration": "do'ar",
+    "meaning": "post; mail; post office"
+  },
+  {
+    "hebrew": "ספרייה",
+    "transliteration": "sifriya",
+    "meaning": "library"
+  },
+  {
+    "hebrew": "מוזיאון",
+    "transliteration": "muze'on",
+    "meaning": "museum"
+  },
+  {
+    "hebrew": "פארק",
+    "transliteration": "park",
+    "meaning": "park"
+  },
+  {
+    "hebrew": "כיכר",
+    "transliteration": "kikar",
+    "meaning": "square (in a town)"
+  },
+  {
+    "hebrew": "עירייה",
+    "transliteration": "iriya",
+    "meaning": "city hall; municipality"
+  },
+  {
+    "hebrew": "כפר",
+    "transliteration": "kfar",
+    "meaning": "village"
+  },
+  {
+    "hebrew": "קיבוץ",
+    "transliteration": "kibbutz",
+    "meaning": "kibbutz, a collective community"
+  },
+  {
+    "hebrew": "מושב",
+    "transliteration": "moshav",
+    "meaning": "moshav, a cooperative village; also a seat"
+  },
+  {
+    "hebrew": "שכונה",
+    "transliteration": "shchuna",
+    "meaning": "neighborhood"
+  },
+  {
+    "hebrew": "מרכז",
+    "transliteration": "merkaz",
+    "meaning": "center"
+  },
+  {
+    "hebrew": "גבול",
+    "transliteration": "gvul",
+    "meaning": "border; limit"
+  },
+  {
+    "hebrew": "עולם",
+    "transliteration": "olam",
+    "meaning": "world"
+  },
+  {
+    "hebrew": "צפון",
+    "transliteration": "tzafon",
+    "meaning": "north"
+  },
+  {
+    "hebrew": "דרום",
+    "transliteration": "darom",
+    "meaning": "south"
+  },
+  {
+    "hebrew": "מזרח",
+    "transliteration": "mizrach",
+    "meaning": "east"
+  },
+  {
+    "hebrew": "מערב",
+    "transliteration": "ma'arav",
+    "meaning": "west"
+  },
+  {
+    "hebrew": "ימין",
+    "transliteration": "yamin",
+    "meaning": "right (the direction); the political right"
+  },
+  {
+    "hebrew": "שמאל",
+    "transliteration": "smol",
+    "meaning": "left (the direction); the political left"
+  },
+  {
+    "hebrew": "ישר",
+    "transliteration": "yashar",
+    "meaning": "straight; straight ahead; honest"
+  },
+  {
+    "hebrew": "הר",
+    "transliteration": "har",
+    "meaning": "mountain"
+  },
+  {
+    "hebrew": "גבעה",
+    "transliteration": "giv'a",
+    "meaning": "hill"
+  },
+  {
+    "hebrew": "עמק",
+    "transliteration": "emek",
+    "meaning": "valley"
+  },
+  {
+    "hebrew": "נהר",
+    "transliteration": "nahar",
+    "meaning": "river"
+  },
+  {
+    "hebrew": "אגם",
+    "transliteration": "agam",
+    "meaning": "lake"
+  },
+  {
+    "hebrew": "מדבר",
+    "transliteration": "midbar",
+    "meaning": "desert; also medaber, speaks"
+  },
+  {
+    "hebrew": "יער",
+    "transliteration": "ya'ar",
+    "meaning": "forest"
+  },
+  {
+    "hebrew": "עץ",
+    "transliteration": "etz",
+    "meaning": "tree; wood"
+  },
+  {
+    "hebrew": "פרח",
+    "transliteration": "perach",
+    "meaning": "flower"
+  },
+  {
+    "hebrew": "אבן",
+    "transliteration": "even",
+    "meaning": "stone"
+  },
+  {
+    "hebrew": "חול",
+    "transliteration": "chol",
+    "meaning": "sand; also weekdays, as opposed to holidays"
+  },
+  {
+    "hebrew": "אדמה",
+    "transliteration": "adama",
+    "meaning": "soil; earth; land"
+  },
+  {
+    "hebrew": "שמיים",
+    "transliteration": "shamayim",
+    "meaning": "sky; heaven"
+  },
+  {
+    "hebrew": "כוכב",
+    "transliteration": "kochav",
+    "meaning": "star"
+  },
+  {
+    "hebrew": "ענן",
+    "transliteration": "anan",
+    "meaning": "cloud"
+  },
+  {
+    "hebrew": "גשם",
+    "transliteration": "geshem",
+    "meaning": "rain"
+  },
+  {
+    "hebrew": "שלג",
+    "transliteration": "sheleg",
+    "meaning": "snow"
+  },
+  {
+    "hebrew": "רוח",
+    "transliteration": "ru'ach",
+    "meaning": "wind; spirit"
+  },
+  {
+    "hebrew": "אש",
+    "transliteration": "esh",
+    "meaning": "fire"
+  },
+  {
+    "hebrew": "אוויר",
+    "transliteration": "avir",
+    "meaning": "air"
+  },
+  {
+    "hebrew": "אור",
+    "transliteration": "or",
+    "meaning": "light"
+  },
+  {
+    "hebrew": "חושך",
+    "transliteration": "choshech",
+    "meaning": "darkness"
+  },
+  {
+    "hebrew": "חם",
+    "transliteration": "cham",
+    "meaning": "hot; warm"
+  },
+  {
+    "hebrew": "קר",
+    "transliteration": "kar",
+    "meaning": "cold"
+  },
+  {
+    "hebrew": "מזג אוויר",
+    "transliteration": "mezeg avir",
+    "meaning": "weather"
+  },
+  {
+    "hebrew": "חוף",
+    "transliteration": "chof",
+    "meaning": "beach; shore"
+  },
+  {
+    "hebrew": "גל",
+    "transliteration": "gal",
+    "meaning": "wave"
+  },
+  {
+    "hebrew": "כנרת",
+    "transliteration": "Kinneret",
+    "meaning": "the Sea of Galilee"
+  },
+  {
+    "hebrew": "ירדן",
+    "transliteration": "Yarden",
+    "meaning": "the Jordan (river)"
+  },
+  {
+    "hebrew": "נגב",
+    "transliteration": "Negev",
+    "meaning": "the Negev, the desert of southern Israel"
+  },
+  {
+    "hebrew": "גליל",
+    "transliteration": "Galil",
+    "meaning": "the Galilee"
+  },
+  {
+    "hebrew": "יהודה",
+    "transliteration": "Yehuda",
+    "meaning": "Judea; also Judah"
+  },
+  {
+    "hebrew": "שומרון",
+    "transliteration": "Shomron",
+    "meaning": "Samaria"
+  },
+  {
+    "hebrew": "גולן",
+    "transliteration": "Golan",
+    "meaning": "the Golan Heights"
+  },
+  {
+    "hebrew": "לעשות",
+    "transliteration": "la'asot",
+    "meaning": "to do; to make"
+  },
+  {
+    "hebrew": "לבוא",
+    "transliteration": "lavo",
+    "meaning": "to come"
+  },
+  {
+    "hebrew": "לראות",
+    "transliteration": "lir'ot",
+    "meaning": "to see"
+  },
+  {
+    "hebrew": "לשמוע",
+    "transliteration": "lishmo'a",
+    "meaning": "to hear"
+  },
+  {
+    "hebrew": "לדעת",
+    "transliteration": "lada'at",
+    "meaning": "to know (a fact)"
+  },
+  {
+    "hebrew": "להכיר",
+    "transliteration": "lehakir",
+    "meaning": "to know (a person); to recognize"
+  },
+  {
+    "hebrew": "לחשוב",
+    "transliteration": "lachshov",
+    "meaning": "to think"
+  },
+  {
+    "hebrew": "לרצות",
+    "transliteration": "lirtzot",
+    "meaning": "to want"
+  },
+  {
+    "hebrew": "לאהוב",
+    "transliteration": "le'ehov",
+    "meaning": "to love; to like"
+  },
+  {
+    "hebrew": "לשנוא",
+    "transliteration": "lisno",
+    "meaning": "to hate"
+  },
+  {
+    "hebrew": "לתת",
+    "transliteration": "latet",
+    "meaning": "to give"
+  },
+  {
+    "hebrew": "לקחת",
+    "transliteration": "lakachat",
+    "meaning": "to take"
+  },
+  {
+    "hebrew": "לשים",
+    "transliteration": "lasim",
+    "meaning": "to put"
+  },
+  {
+    "hebrew": "לשבת",
+    "transliteration": "lashevet",
+    "meaning": "to sit"
+  },
+  {
+    "hebrew": "לעמוד",
+    "transliteration": "la'amod",
+    "meaning": "to stand"
+  },
+  {
+    "hebrew": "לישון",
+    "transliteration": "lishon",
+    "meaning": "to sleep"
+  },
+  {
+    "hebrew": "לקום",
+    "transliteration": "lakum",
+    "meaning": "to get up; to rise"
+  },
+  {
+    "hebrew": "לרוץ",
+    "transliteration": "larutz",
+    "meaning": "to run"
+  },
+  {
+    "hebrew": "לשתות",
+    "transliteration": "lishtot",
+    "meaning": "to drink"
+  },
+  {
+    "hebrew": "לבשל",
+    "transliteration": "levashel",
+    "meaning": "to cook"
+  },
+  {
+    "hebrew": "לקנות",
+    "transliteration": "liknot",
+    "meaning": "to buy"
+  },
+  {
+    "hebrew": "למכור",
+    "transliteration": "limkor",
+    "meaning": "to sell"
+  },
+  {
+    "hebrew": "לשלם",
+    "transliteration": "leshalem",
+    "meaning": "to pay"
+  },
+  {
+    "hebrew": "לעבוד",
+    "transliteration": "la'avod",
+    "meaning": "to work"
+  },
+  {
+    "hebrew": "לנסוע",
+    "transliteration": "linso'a",
+    "meaning": "to travel; to go (by vehicle)"
+  },
+  {
+    "hebrew": "לנהוג",
+    "transliteration": "linhog",
+    "meaning": "to drive"
+  },
+  {
+    "hebrew": "לטוס",
+    "transliteration": "latus",
+    "meaning": "to fly"
+  },
+  {
+    "hebrew": "לשחות",
+    "transliteration": "lischot",
+    "meaning": "to swim"
+  },
+  {
+    "hebrew": "לטייל",
+    "transliteration": "letayel",
+    "meaning": "to hike; to tour; to go for a walk"
+  },
+  {
+    "hebrew": "לגור",
+    "transliteration": "lagur",
+    "meaning": "to live (somewhere); to reside"
+  },
+  {
+    "hebrew": "לחיות",
+    "transliteration": "lichyot",
+    "meaning": "to live; to be alive"
+  },
+  {
+    "hebrew": "למות",
+    "transliteration": "lamut",
+    "meaning": "to die"
+  },
+  {
+    "hebrew": "לפתוח",
+    "transliteration": "liftoach",
+    "meaning": "to open"
+  },
+  {
+    "hebrew": "לסגור",
+    "transliteration": "lisgor",
+    "meaning": "to close"
+  },
+  {
+    "hebrew": "לשאול",
+    "transliteration": "lish'ol",
+    "meaning": "to ask; to borrow"
+  },
+  {
+    "hebrew": "לענות",
+    "transliteration": "la'anot",
+    "meaning": "to answer"
+  },
+  {
+    "hebrew": "לעזור",
+    "transliteration": "la'azor",
+    "meaning": "to help"
+  },
+  {
+    "hebrew": "לחכות",
+    "transliteration": "lechakot",
+    "meaning": "to wait"
+  },
+  {
+    "hebrew": "לחפש",
+    "transliteration": "lechapes",
+    "meaning": "to look for; to search"
+  },
+  {
+    "hebrew": "למצוא",
+    "transliteration": "limtzo",
+    "meaning": "to find"
+  },
+  {
+    "hebrew": "לשכוח",
+    "transliteration": "lishko'ach",
+    "meaning": "to forget"
+  },
+  {
+    "hebrew": "לזכור",
+    "transliteration": "lizkor",
+    "meaning": "to remember"
+  },
+  {
+    "hebrew": "להבין",
+    "transliteration": "lehavin",
+    "meaning": "to understand"
+  },
+  {
+    "hebrew": "ללמד",
+    "transliteration": "lelamed",
+    "meaning": "to teach"
+  },
+  {
+    "hebrew": "לשחק",
+    "transliteration": "lesachek",
+    "meaning": "to play"
+  },
+  {
+    "hebrew": "לשיר",
+    "transliteration": "lashir",
+    "meaning": "to sing"
+  },
+  {
+    "hebrew": "לרקוד",
+    "transliteration": "lirkod",
+    "meaning": "to dance"
+  },
+  {
+    "hebrew": "לצחוק",
+    "transliteration": "litzchok",
+    "meaning": "to laugh"
+  },
+  {
+    "hebrew": "לבכות",
+    "transliteration": "livkot",
+    "meaning": "to cry"
+  },
+  {
+    "hebrew": "להתחיל",
+    "transliteration": "lehatchil",
+    "meaning": "to begin; to start"
+  },
+  {
+    "hebrew": "לגמור",
+    "transliteration": "ligmor",
+    "meaning": "to finish"
+  },
+  {
+    "hebrew": "להגיע",
+    "transliteration": "lehagi'a",
+    "meaning": "to arrive; to reach"
+  },
+  {
+    "hebrew": "לצאת",
+    "transliteration": "latzet",
+    "meaning": "to go out; to leave"
+  },
+  {
+    "hebrew": "להיכנס",
+    "transliteration": "lehikanes",
+    "meaning": "to enter; to come in"
+  },
+  {
+    "hebrew": "לחזור",
+    "transliteration": "lachzor",
+    "meaning": "to return; to come back"
+  },
+  {
+    "hebrew": "לשלוח",
+    "transliteration": "lishlo'ach",
+    "meaning": "to send"
+  },
+  {
+    "hebrew": "לקבל",
+    "transliteration": "lekabel",
+    "meaning": "to receive; to get"
+  },
+  {
+    "hebrew": "לבחור",
+    "transliteration": "livchor",
+    "meaning": "to choose"
+  },
+  {
+    "hebrew": "להצביע",
+    "transliteration": "lehatzbi'a",
+    "meaning": "to vote; to point"
+  },
+  {
+    "hebrew": "לנצח",
+    "transliteration": "lenatze'ach",
+    "meaning": "to win"
+  },
+  {
+    "hebrew": "להפסיד",
+    "transliteration": "lehafsid",
+    "meaning": "to lose (a game or money)"
+  },
+  {
+    "hebrew": "לאבד",
+    "transliteration": "le'abed",
+    "meaning": "to lose (something); to mislay"
+  },
+  {
+    "hebrew": "לבנות",
+    "transliteration": "livnot",
+    "meaning": "to build"
+  },
+  {
+    "hebrew": "לשבור",
+    "transliteration": "lishbor",
+    "meaning": "to break"
+  },
+  {
+    "hebrew": "לתקן",
+    "transliteration": "letaken",
+    "meaning": "to fix; to correct"
+  },
+  {
+    "hebrew": "לנקות",
+    "transliteration": "lenakot",
+    "meaning": "to clean"
+  },
+  {
+    "hebrew": "לרחוץ",
+    "transliteration": "lirchotz",
+    "meaning": "to wash"
+  },
+  {
+    "hebrew": "ללבוש",
+    "transliteration": "lilbosh",
+    "meaning": "to wear; to put on"
+  },
+  {
+    "hebrew": "לספר",
+    "transliteration": "lesaper",
+    "meaning": "to tell; also to cut hair"
+  },
+  {
+    "hebrew": "לשקר",
+    "transliteration": "leshaker",
+    "meaning": "to lie (say something false)"
+  },
+  {
+    "hebrew": "להאמין",
+    "transliteration": "leha'amin",
+    "meaning": "to believe"
+  },
+  {
+    "hebrew": "לפחד",
+    "transliteration": "lefached",
+    "meaning": "to be afraid"
+  },
+  {
+    "hebrew": "להרגיש",
+    "transliteration": "lehargish",
+    "meaning": "to feel"
+  },
+  {
+    "hebrew": "להצליח",
+    "transliteration": "lehatzli'ach",
+    "meaning": "to succeed"
+  },
+  {
+    "hebrew": "לנסות",
+    "transliteration": "lenasot",
+    "meaning": "to try"
+  },
+  {
+    "hebrew": "להחליט",
+    "transliteration": "lehachlit",
+    "meaning": "to decide"
+  },
+  {
+    "hebrew": "להילחם",
+    "transliteration": "lehilachem",
+    "meaning": "to fight"
+  },
+  {
+    "hebrew": "להגן",
+    "transliteration": "lehagen",
+    "meaning": "to defend; to protect"
+  },
+  {
+    "hebrew": "לשמור",
+    "transliteration": "lishmor",
+    "meaning": "to guard; to keep; to save"
+  },
+  {
+    "hebrew": "לברוח",
+    "transliteration": "livro'ach",
+    "meaning": "to run away; to escape"
+  },
+  {
+    "hebrew": "לזרוק",
+    "transliteration": "lizrok",
+    "meaning": "to throw"
+  },
+  {
+    "hebrew": "לתפוס",
+    "transliteration": "litpos",
+    "meaning": "to catch; to grab"
+  },
+  {
+    "hebrew": "להתקשר",
+    "transliteration": "lehitkasher",
+    "meaning": "to call (by phone); to contact"
+  },
+  {
+    "hebrew": "לחבק",
+    "transliteration": "lechabek",
+    "meaning": "to hug"
+  },
+  {
+    "hebrew": "לנשק",
+    "transliteration": "lenashek",
+    "meaning": "to kiss"
+  },
+  {
+    "hebrew": "לנוח",
+    "transliteration": "lanu'ach",
+    "meaning": "to rest"
+  },
+  {
+    "hebrew": "לברך",
+    "transliteration": "levarech",
+    "meaning": "to bless; to congratulate"
+  },
+  {
+    "hebrew": "להתפלל",
+    "transliteration": "lehitpalel",
+    "meaning": "to pray"
+  },
+  {
+    "hebrew": "לחגוג",
+    "transliteration": "lachgog",
+    "meaning": "to celebrate"
+  },
+  {
+    "hebrew": "להשתמש",
+    "transliteration": "lehishtamesh",
+    "meaning": "to use"
+  },
+  {
+    "hebrew": "להראות",
+    "transliteration": "leharot",
+    "meaning": "to show"
+  },
+  {
+    "hebrew": "לצלם",
+    "transliteration": "letzalem",
+    "meaning": "to photograph; to film"
+  },
+  {
+    "hebrew": "לצייר",
+    "transliteration": "letzayer",
+    "meaning": "to draw; to paint"
+  },
+  {
+    "hebrew": "לפגוש",
+    "transliteration": "lifgosh",
+    "meaning": "to meet"
+  },
+  {
+    "hebrew": "לבקר",
+    "transliteration": "levaker",
+    "meaning": "to visit; also to criticize"
+  },
+  {
+    "hebrew": "להזמין",
+    "transliteration": "lehazmin",
+    "meaning": "to invite; to order"
+  },
+  {
+    "hebrew": "להבטיח",
+    "transliteration": "lehavti'ach",
+    "meaning": "to promise"
+  },
+  {
+    "hebrew": "לשמוח",
+    "transliteration": "lismo'ach",
+    "meaning": "to be glad; to rejoice"
+  },
+  {
+    "hebrew": "לזוז",
+    "transliteration": "lazuz",
+    "meaning": "to move"
+  },
+  {
+    "hebrew": "חכם",
+    "transliteration": "chacham",
+    "meaning": "wise; clever"
+  },
+  {
+    "hebrew": "טיפש",
+    "transliteration": "tipesh",
+    "meaning": "stupid; a fool"
+  },
+  {
+    "hebrew": "חזק",
+    "transliteration": "chazak",
+    "meaning": "strong"
+  },
+  {
+    "hebrew": "חלש",
+    "transliteration": "chalash",
+    "meaning": "weak"
+  },
+  {
+    "hebrew": "עשיר",
+    "transliteration": "ashir",
+    "meaning": "rich"
+  },
+  {
+    "hebrew": "עני",
+    "transliteration": "ani",
+    "meaning": "poor"
+  },
+  {
+    "hebrew": "שמח",
+    "transliteration": "sameach",
+    "meaning": "happy; glad"
+  },
+  {
+    "hebrew": "עצוב",
+    "transliteration": "atzuv",
+    "meaning": "sad"
+  },
+  {
+    "hebrew": "עייף",
+    "transliteration": "ayef",
+    "meaning": "tired"
+  },
+  {
+    "hebrew": "צעיר",
+    "transliteration": "tza'ir",
+    "meaning": "young"
+  },
+  {
+    "hebrew": "זקן",
+    "transliteration": "zaken",
+    "meaning": "old (of a person); also zakan, a beard"
+  },
+  {
+    "hebrew": "ישן",
+    "transliteration": "yashan",
+    "meaning": "old (of a thing); also yashen, sleeps"
+  },
+  {
+    "hebrew": "עתיק",
+    "transliteration": "atik",
+    "meaning": "ancient; antique"
+  },
+  {
+    "hebrew": "ארוך",
+    "transliteration": "aroch",
+    "meaning": "long"
+  },
+  {
+    "hebrew": "קצר",
+    "transliteration": "katzar",
+    "meaning": "short"
+  },
+  {
+    "hebrew": "גבוה",
+    "transliteration": "gavoha",
+    "meaning": "tall; high"
+  },
+  {
+    "hebrew": "נמוך",
+    "transliteration": "namuch",
+    "meaning": "short; low"
+  },
+  {
+    "hebrew": "כבד",
+    "transliteration": "kaved",
+    "meaning": "heavy; also a liver"
+  },
+  {
+    "hebrew": "קל",
+    "transliteration": "kal",
+    "meaning": "light (in weight); easy"
+  },
+  {
+    "hebrew": "קשה",
+    "transliteration": "kashe",
+    "meaning": "hard; difficult"
+  },
+  {
+    "hebrew": "מהיר",
+    "transliteration": "mahir",
+    "meaning": "fast; quick"
+  },
+  {
+    "hebrew": "איטי",
+    "transliteration": "iti",
+    "meaning": "slow"
+  },
+  {
+    "hebrew": "נקי",
+    "transliteration": "naki",
+    "meaning": "clean"
+  },
+  {
+    "hebrew": "מלוכלך",
+    "transliteration": "melukhlakh",
+    "meaning": "dirty"
+  },
+  {
+    "hebrew": "יקר",
+    "transliteration": "yakar",
+    "meaning": "expensive; dear"
+  },
+  {
+    "hebrew": "זול",
+    "transliteration": "zol",
+    "meaning": "cheap"
+  },
+  {
+    "hebrew": "ריק",
+    "transliteration": "reik",
+    "meaning": "empty"
+  },
+  {
+    "hebrew": "מלא",
+    "transliteration": "male",
+    "meaning": "full"
+  },
+  {
+    "hebrew": "פתוח",
+    "transliteration": "patuach",
+    "meaning": "open"
+  },
+  {
+    "hebrew": "סגור",
+    "transliteration": "sagur",
+    "meaning": "closed"
+  },
+  {
+    "hebrew": "חשוב",
+    "transliteration": "chashuv",
+    "meaning": "important"
+  },
+  {
+    "hebrew": "מעניין",
+    "transliteration": "me'anyen",
+    "meaning": "interesting"
+  },
+  {
+    "hebrew": "משעמם",
+    "transliteration": "mesha'amem",
+    "meaning": "boring"
+  },
+  {
+    "hebrew": "מצחיק",
+    "transliteration": "matzchik",
+    "meaning": "funny"
+  },
+  {
+    "hebrew": "נחמד",
+    "transliteration": "nechmad",
+    "meaning": "nice; kind"
+  },
+  {
+    "hebrew": "אמיץ",
+    "transliteration": "amitz",
+    "meaning": "brave"
+  },
+  {
+    "hebrew": "עסוק",
+    "transliteration": "asuk",
+    "meaning": "busy"
+  },
+  {
+    "hebrew": "פנוי",
+    "transliteration": "panui",
+    "meaning": "free; available; vacant"
+  },
+  {
+    "hebrew": "חופשי",
+    "transliteration": "chofshi",
+    "meaning": "free (not bound)"
+  },
+  {
+    "hebrew": "קרוב",
+    "transliteration": "karov",
+    "meaning": "near; close; also a relative"
+  },
+  {
+    "hebrew": "רחוק",
+    "transliteration": "rachok",
+    "meaning": "far"
+  },
+  {
+    "hebrew": "נכון",
+    "transliteration": "nachon",
+    "meaning": "right; correct; true"
+  },
+  {
+    "hebrew": "שונה",
+    "transliteration": "shone",
+    "meaning": "different"
+  },
+  {
+    "hebrew": "דומה",
+    "transliteration": "dome",
+    "meaning": "similar"
+  },
+  {
+    "hebrew": "מוכן",
+    "transliteration": "muchan",
+    "meaning": "ready"
+  },
+  {
+    "hebrew": "בטוח",
+    "transliteration": "batuach",
+    "meaning": "safe; sure"
+  },
+  {
+    "hebrew": "מסוכן",
+    "transliteration": "mesukan",
+    "meaning": "dangerous"
+  },
+  {
+    "hebrew": "שקט",
+    "transliteration": "sheket",
+    "meaning": "quiet; silence"
+  },
+  {
+    "hebrew": "רועש",
+    "transliteration": "ro'esh",
+    "meaning": "noisy"
+  },
+  {
+    "hebrew": "פשוט",
+    "transliteration": "pashut",
+    "meaning": "simple"
+  },
+  {
+    "hebrew": "מסובך",
+    "transliteration": "mesubach",
+    "meaning": "complicated"
+  },
+  {
+    "hebrew": "מושלם",
+    "transliteration": "mushlam",
+    "meaning": "perfect"
+  },
+  {
+    "hebrew": "קדוש",
+    "transliteration": "kadosh",
+    "meaning": "holy; sacred"
+  },
+  {
+    "hebrew": "פחד",
+    "transliteration": "pachad",
+    "meaning": "fear"
+  },
+  {
+    "hebrew": "כעס",
+    "transliteration": "ka'as",
+    "meaning": "anger"
+  },
+  {
+    "hebrew": "אושר",
+    "transliteration": "osher",
+    "meaning": "happiness"
+  },
+  {
+    "hebrew": "עצב",
+    "transliteration": "etzev",
+    "meaning": "sadness"
+  },
+  {
+    "hebrew": "גאווה",
+    "transliteration": "ga'ava",
+    "meaning": "pride"
+  },
+  {
+    "hebrew": "בושה",
+    "transliteration": "busha",
+    "meaning": "shame"
+  },
+  {
+    "hebrew": "קנאה",
+    "transliteration": "kin'a",
+    "meaning": "jealousy; envy"
+  },
+  {
+    "hebrew": "געגועים",
+    "transliteration": "ga'agu'im",
+    "meaning": "longing; missing someone"
+  },
+  {
+    "hebrew": "רעיון",
+    "transliteration": "ra'ayon",
+    "meaning": "an idea"
+  },
+  {
+    "hebrew": "חלום",
+    "transliteration": "chalom",
+    "meaning": "a dream"
+  },
+  {
+    "hebrew": "שאלה",
+    "transliteration": "she'ela",
+    "meaning": "a question"
+  },
+  {
+    "hebrew": "תשובה",
+    "transliteration": "tshuva",
+    "meaning": "an answer; also repentance"
+  },
+  {
+    "hebrew": "בעיה",
+    "transliteration": "be'aya",
+    "meaning": "a problem"
+  },
+  {
+    "hebrew": "פתרון",
+    "transliteration": "pitaron",
+    "meaning": "a solution"
+  },
+  {
+    "hebrew": "סיבה",
+    "transliteration": "siba",
+    "meaning": "a reason"
+  },
+  {
+    "hebrew": "מטרה",
+    "transliteration": "matara",
+    "meaning": "a goal; a target"
+  },
+  {
+    "hebrew": "הצלחה",
+    "transliteration": "hatzlacha",
+    "meaning": "success"
+  },
+  {
+    "hebrew": "כישלון",
+    "transliteration": "kishalon",
+    "meaning": "failure"
+  },
+  {
+    "hebrew": "עזרה",
+    "transliteration": "ezra",
+    "meaning": "help"
+  },
+  {
+    "hebrew": "מילה",
+    "transliteration": "mila",
+    "meaning": "a word; also a circumcision (brit mila)"
+  },
+  {
+    "hebrew": "שפה",
+    "transliteration": "safa",
+    "meaning": "a language; also a lip"
+  },
+  {
+    "hebrew": "משפט",
+    "transliteration": "mishpat",
+    "meaning": "a sentence; also a trial, or law"
+  },
+  {
+    "hebrew": "סיפור",
+    "transliteration": "sipur",
+    "meaning": "a story"
+  },
+  {
+    "hebrew": "חופש",
+    "transliteration": "chofesh",
+    "meaning": "freedom; also holidays"
+  },
+  {
+    "hebrew": "חירות",
+    "transliteration": "cherut",
+    "meaning": "liberty"
+  },
+  {
+    "hebrew": "זכות",
+    "transliteration": "zchut",
+    "meaning": "a right; a privilege"
+  },
+  {
+    "hebrew": "חובה",
+    "transliteration": "chova",
+    "meaning": "a duty; an obligation"
+  },
+  {
+    "hebrew": "כוח",
+    "transliteration": "ko'ach",
+    "meaning": "strength; force; power"
+  },
+  {
+    "hebrew": "דבר",
+    "transliteration": "davar",
+    "meaning": "a thing; a word"
+  },
+  {
+    "hebrew": "חלק",
+    "transliteration": "chelek",
+    "meaning": "a part; a share"
+  },
+  {
+    "hebrew": "סוף",
+    "transliteration": "sof",
+    "meaning": "the end"
+  },
+  {
+    "hebrew": "התחלה",
+    "transliteration": "hatchala",
+    "meaning": "the beginning"
+  },
+  {
+    "hebrew": "אמצע",
+    "transliteration": "emtza",
+    "meaning": "the middle"
+  },
+  {
+    "hebrew": "צד",
+    "transliteration": "tzad",
+    "meaning": "a side"
+  },
+  {
+    "hebrew": "כיוון",
+    "transliteration": "kivun",
+    "meaning": "a direction"
+  },
+  {
+    "hebrew": "צורה",
+    "transliteration": "tzura",
+    "meaning": "a shape; a form"
+  },
+  {
+    "hebrew": "גודל",
+    "transliteration": "godel",
+    "meaning": "size"
+  },
+  {
+    "hebrew": "קול",
+    "transliteration": "kol",
+    "meaning": "a voice; a sound; also a vote"
+  },
+  {
+    "hebrew": "רעש",
+    "transliteration": "ra'ash",
+    "meaning": "noise"
+  },
+  {
+    "hebrew": "תמונה",
+    "transliteration": "tmuna",
+    "meaning": "a picture; a photo"
+  },
+  {
+    "hebrew": "מתנה",
+    "transliteration": "matana",
+    "meaning": "a gift"
+  },
+  {
+    "hebrew": "מסיבה",
+    "transliteration": "mesiba",
+    "meaning": "a party"
+  },
+  {
+    "hebrew": "יום הולדת",
+    "transliteration": "yom huledet",
+    "meaning": "birthday"
+  },
+  {
+    "hebrew": "מורה",
+    "transliteration": "more",
+    "meaning": "teacher"
+  },
+  {
+    "hebrew": "תלמיד",
+    "transliteration": "talmid",
+    "meaning": "pupil; student"
+  },
+  {
+    "hebrew": "שיעור",
+    "transliteration": "shi'ur",
+    "meaning": "a lesson; a class"
+  },
+  {
+    "hebrew": "בחינה",
+    "transliteration": "bchina",
+    "meaning": "an exam"
+  },
+  {
+    "hebrew": "ציון",
+    "transliteration": "tziyun",
+    "meaning": "a grade; a mark; also Tziyon, Zion"
+  },
+  {
+    "hebrew": "כיתה",
+    "transliteration": "kita",
+    "meaning": "a classroom; a school year"
+  },
+  {
+    "hebrew": "עט",
+    "transliteration": "et",
+    "meaning": "pen"
+  },
+  {
+    "hebrew": "עיפרון",
+    "transliteration": "iparon",
+    "meaning": "pencil"
+  },
+  {
+    "hebrew": "מחברת",
+    "transliteration": "machberet",
+    "meaning": "notebook"
+  },
+  {
+    "hebrew": "דף",
+    "transliteration": "daf",
+    "meaning": "a page; a sheet"
+  },
+  {
+    "hebrew": "מכתב",
+    "transliteration": "michtav",
+    "meaning": "a letter"
+  },
+  {
+    "hebrew": "עובד",
+    "transliteration": "oved",
+    "meaning": "a worker; works"
+  },
+  {
+    "hebrew": "משכורת",
+    "transliteration": "maskoret",
+    "meaning": "salary"
+  },
+  {
+    "hebrew": "מחיר",
+    "transliteration": "mechir",
+    "meaning": "price"
+  },
+  {
+    "hebrew": "חשבון",
+    "transliteration": "cheshbon",
+    "meaning": "a bill; an account; arithmetic"
+  },
+  {
+    "hebrew": "כרטיס",
+    "transliteration": "kartis",
+    "meaning": "a ticket; a card"
+  },
+  {
+    "hebrew": "ידע",
+    "transliteration": "yeda",
+    "meaning": "knowledge"
+  },
+  {
+    "hebrew": "מדע",
+    "transliteration": "mada",
+    "meaning": "science"
+  },
+  {
+    "hebrew": "ספרות",
+    "transliteration": "sifrut",
+    "meaning": "literature"
+  },
+  {
+    "hebrew": "אומנות",
+    "transliteration": "omanut",
+    "meaning": "art"
+  },
+  {
+    "hebrew": "שיר",
+    "transliteration": "shir",
+    "meaning": "a song; a poem"
+  },
+  {
+    "hebrew": "סרט",
+    "transliteration": "seret",
+    "meaning": "a film; also a ribbon"
+  },
+  {
+    "hebrew": "משחק",
+    "transliteration": "mischak",
+    "meaning": "a game"
+  },
+  {
+    "hebrew": "כדור",
+    "transliteration": "kadur",
+    "meaning": "a ball; also a bullet or a pill"
+  },
+  {
+    "hebrew": "כדורגל",
+    "transliteration": "kaduregel",
+    "meaning": "football"
+  },
+  {
+    "hebrew": "עיתון",
+    "transliteration": "iton",
+    "meaning": "newspaper"
+  },
+  {
+    "hebrew": "חדשות",
+    "transliteration": "chadashot",
+    "meaning": "the news"
+  },
+  {
+    "hebrew": "הודעה",
+    "transliteration": "hoda'a",
+    "meaning": "a message; an announcement"
+  },
+  {
+    "hebrew": "שיחה",
+    "transliteration": "sicha",
+    "meaning": "a conversation; a phone call"
+  },
+  {
+    "hebrew": "מכונית",
+    "transliteration": "mechonit",
+    "meaning": "car"
+  },
+  {
+    "hebrew": "אוטובוס",
+    "transliteration": "otobus",
+    "meaning": "bus"
+  },
+  {
+    "hebrew": "רכבת",
+    "transliteration": "rakevet",
+    "meaning": "train"
+  },
+  {
+    "hebrew": "מטוס",
+    "transliteration": "matos",
+    "meaning": "aeroplane"
+  },
+  {
+    "hebrew": "אונייה",
+    "transliteration": "oniya",
+    "meaning": "ship"
+  },
+  {
+    "hebrew": "אופניים",
+    "transliteration": "ofanayim",
+    "meaning": "bicycle"
+  },
+  {
+    "hebrew": "מונית",
+    "transliteration": "monit",
+    "meaning": "taxi"
+  },
+  {
+    "hebrew": "נהג",
+    "transliteration": "nahag",
+    "meaning": "driver"
+  },
+  {
+    "hebrew": "דרך",
+    "transliteration": "derech",
+    "meaning": "a way; a road; a path"
+  },
+  {
+    "hebrew": "מפה",
+    "transliteration": "mapa",
+    "meaning": "a map; also a tablecloth"
+  },
+  {
+    "hebrew": "נסיעה",
+    "transliteration": "nesi'a",
+    "meaning": "a trip; a ride"
+  },
+  {
+    "hebrew": "טיול",
+    "transliteration": "tiyul",
+    "meaning": "a trip; a hike"
+  },
+  {
+    "hebrew": "חופשה",
+    "transliteration": "chufsha",
+    "meaning": "a holiday; a vacation"
+  },
+  {
+    "hebrew": "מלון",
+    "transliteration": "malon",
+    "meaning": "hotel"
+  },
+  {
+    "hebrew": "דרכון",
+    "transliteration": "darkon",
+    "meaning": "passport"
+  },
+  {
+    "hebrew": "מזוודה",
+    "transliteration": "mizvada",
+    "meaning": "suitcase"
+  },
+  {
+    "hebrew": "רמזור",
+    "transliteration": "ramzor",
+    "meaning": "traffic light"
+  },
+  {
+    "hebrew": "יהודי",
+    "transliteration": "yehudi",
+    "meaning": "Jewish; a Jew"
+  },
+  {
+    "hebrew": "יהדות",
+    "transliteration": "yahadut",
+    "meaning": "Judaism; Jewry"
+  },
+  {
+    "hebrew": "ישראל",
+    "transliteration": "Yisrael",
+    "meaning": "Israel"
+  },
+  {
+    "hebrew": "ישראלי",
+    "transliteration": "yisraeli",
+    "meaning": "Israeli"
+  },
+  {
+    "hebrew": "ציונות",
+    "transliteration": "tziyonut",
+    "meaning": "Zionism"
+  },
+  {
+    "hebrew": "ציוני",
+    "transliteration": "tziyoni",
+    "meaning": "Zionist"
+  },
+  {
+    "hebrew": "עלייה",
+    "transliteration": "aliya",
+    "meaning": "immigration to Israel; also a climb or rise"
+  },
+  {
+    "hebrew": "עולה חדש",
+    "transliteration": "ole chadash",
+    "meaning": "a new immigrant to Israel"
+  },
+  {
+    "hebrew": "גלות",
+    "transliteration": "galut",
+    "meaning": "exile"
+  },
+  {
+    "hebrew": "תפוצות",
+    "transliteration": "tfutzot",
+    "meaning": "the Diaspora"
+  },
+  {
+    "hebrew": "תורה",
+    "transliteration": "Torah",
+    "meaning": "the Torah; teaching"
+  },
+  {
+    "hebrew": "תנ\"ך",
+    "transliteration": "Tanakh",
+    "meaning": "the Hebrew Bible"
+  },
+  {
+    "hebrew": "סידור",
+    "transliteration": "siddur",
+    "meaning": "a prayer book; also an arrangement"
+  },
+  {
+    "hebrew": "תפילה",
+    "transliteration": "tfila",
+    "meaning": "a prayer"
+  },
+  {
+    "hebrew": "ברכה",
+    "transliteration": "bracha",
+    "meaning": "a blessing"
+  },
+  {
+    "hebrew": "מצווה",
+    "transliteration": "mitzva",
+    "meaning": "a commandment; a good deed"
+  },
+  {
+    "hebrew": "בר מצווה",
+    "transliteration": "bar mitzva",
+    "meaning": "bar mitzvah"
+  },
+  {
+    "hebrew": "בת מצווה",
+    "transliteration": "bat mitzva",
+    "meaning": "bat mitzvah"
+  },
+  {
+    "hebrew": "רב",
+    "transliteration": "rav",
+    "meaning": "a rabbi; also much or many"
+  },
+  {
+    "hebrew": "כהן",
+    "transliteration": "kohen",
+    "meaning": "a priest (of the Temple)"
+  },
+  {
+    "hebrew": "בית המקדש",
+    "transliteration": "beit hamikdash",
+    "meaning": "the Temple in Jerusalem"
+  },
+  {
+    "hebrew": "הכותל",
+    "transliteration": "hakotel",
+    "meaning": "the Western Wall"
+  },
+  {
+    "hebrew": "מגן דוד",
+    "transliteration": "magen david",
+    "meaning": "the Star of David"
+  },
+  {
+    "hebrew": "חנוכייה",
+    "transliteration": "chanukiya",
+    "meaning": "a Hanukkah menorah"
+  },
+  {
+    "hebrew": "כשר",
+    "transliteration": "kasher",
+    "meaning": "kosher; also fit or valid"
+  },
+  {
+    "hebrew": "מזוזה",
+    "transliteration": "mezuza",
+    "meaning": "mezuzah"
+  },
+  {
+    "hebrew": "טלית",
+    "transliteration": "talit",
+    "meaning": "a prayer shawl"
+  },
+  {
+    "hebrew": "שופר",
+    "transliteration": "shofar",
+    "meaning": "shofar, the ram's horn"
+  },
+  {
+    "hebrew": "סוכה",
+    "transliteration": "suka",
+    "meaning": "sukkah, the booth of Sukkot"
+  },
+  {
+    "hebrew": "מצה",
+    "transliteration": "matza",
+    "meaning": "matzah"
+  },
+  {
+    "hebrew": "ראש השנה",
+    "transliteration": "Rosh Hashana",
+    "meaning": "the Jewish New Year"
+  },
+  {
+    "hebrew": "יום כיפור",
+    "transliteration": "Yom Kippur",
+    "meaning": "the Day of Atonement"
+  },
+  {
+    "hebrew": "סוכות",
+    "transliteration": "Sukkot",
+    "meaning": "the Feast of Tabernacles"
+  },
+  {
+    "hebrew": "חנוכה",
+    "transliteration": "Chanuka",
+    "meaning": "Hanukkah"
+  },
+  {
+    "hebrew": "פורים",
+    "transliteration": "Purim",
+    "meaning": "Purim"
+  },
+  {
+    "hebrew": "פסח",
+    "transliteration": "Pesach",
+    "meaning": "Passover"
+  },
+  {
+    "hebrew": "שבועות",
+    "transliteration": "Shavuot",
+    "meaning": "Shavuot, the Feast of Weeks"
+  },
+  {
+    "hebrew": "ט\"ו בשבט",
+    "transliteration": "Tu BiShvat",
+    "meaning": "Tu BiShvat, the New Year of the Trees"
+  },
+  {
+    "hebrew": "שואה",
+    "transliteration": "Shoah",
+    "meaning": "the Holocaust; also a catastrophe"
+  },
+  {
+    "hebrew": "יום השואה",
+    "transliteration": "Yom HaShoah",
+    "meaning": "Holocaust Remembrance Day"
+  },
+  {
+    "hebrew": "נשמה",
+    "transliteration": "neshama",
+    "meaning": "a soul; also \"sweetheart\""
+  },
+  {
+    "hebrew": "אמונה",
+    "transliteration": "emuna",
+    "meaning": "faith; belief"
+  },
+  {
+    "hebrew": "צדקה",
+    "transliteration": "tzedaka",
+    "meaning": "charity"
+  },
+  {
+    "hebrew": "חסד",
+    "transliteration": "chesed",
+    "meaning": "kindness; grace"
+  },
+  {
+    "hebrew": "בעזרת השם",
+    "transliteration": "be'ezrat hashem",
+    "meaning": "with God's help; God willing"
+  },
+  {
+    "hebrew": "ממשלה",
+    "transliteration": "memshala",
+    "meaning": "government"
+  },
+  {
+    "hebrew": "ראש הממשלה",
+    "transliteration": "rosh hamemshala",
+    "meaning": "prime minister"
+  },
+  {
+    "hebrew": "נשיא",
+    "transliteration": "nasi",
+    "meaning": "president"
+  },
+  {
+    "hebrew": "כנסת",
+    "transliteration": "Knesset",
+    "meaning": "the Knesset, Israel's parliament; also an assembly"
+  },
+  {
+    "hebrew": "חוק",
+    "transliteration": "chok",
+    "meaning": "a law"
+  },
+  {
+    "hebrew": "בחירות",
+    "transliteration": "bchirot",
+    "meaning": "elections"
+  },
+  {
+    "hebrew": "מפלגה",
+    "transliteration": "miflaga",
+    "meaning": "a political party"
+  },
+  {
+    "hebrew": "שר",
+    "transliteration": "sar",
+    "meaning": "a government minister; also shar, sings"
+  },
+  {
+    "hebrew": "אזרח",
+    "transliteration": "ezrach",
+    "meaning": "a citizen"
+  },
+  {
+    "hebrew": "בית משפט",
+    "transliteration": "beit mishpat",
+    "meaning": "a court of law"
+  },
+  {
+    "hebrew": "שופט",
+    "transliteration": "shofet",
+    "meaning": "a judge"
+  },
+  {
+    "hebrew": "משטרה",
+    "transliteration": "mishtara",
+    "meaning": "the police"
+  },
+  {
+    "hebrew": "שוטר",
+    "transliteration": "shoter",
+    "meaning": "a police officer"
+  },
+  {
+    "hebrew": "צה\"ל",
+    "transliteration": "Tzahal",
+    "meaning": "the IDF, the Israel Defense Forces"
+  },
+  {
+    "hebrew": "חייל",
+    "transliteration": "chayal",
+    "meaning": "a soldier"
+  },
+  {
+    "hebrew": "קצין",
+    "transliteration": "katzin",
+    "meaning": "an officer"
+  },
+  {
+    "hebrew": "מילואים",
+    "transliteration": "milu'im",
+    "meaning": "reserve duty"
+  },
+  {
+    "hebrew": "טיל",
+    "transliteration": "til",
+    "meaning": "a missile; a rocket"
+  },
+  {
+    "hebrew": "כיפת ברזל",
+    "transliteration": "kipat barzel",
+    "meaning": "Iron Dome"
+  },
+  {
+    "hebrew": "מקלט",
+    "transliteration": "miklat",
+    "meaning": "a shelter"
+  },
+  {
+    "hebrew": "אזעקה",
+    "transliteration": "az'aka",
+    "meaning": "a siren; an alarm"
+  },
+  {
+    "hebrew": "צבע אדום",
+    "transliteration": "tzeva adom",
+    "meaning": "Red Alert, the incoming-rocket warning"
+  },
+  {
+    "hebrew": "מבצע",
+    "transliteration": "mivtza",
+    "meaning": "a military operation; also a sale or special offer"
+  },
+  {
+    "hebrew": "מחסום",
+    "transliteration": "machsom",
+    "meaning": "a checkpoint; a barrier"
+  },
+  {
+    "hebrew": "מלחמה",
+    "transliteration": "milchama",
+    "meaning": "war"
+  },
+  {
+    "hebrew": "ניצחון",
+    "transliteration": "nitzachon",
+    "meaning": "victory"
+  },
+  {
+    "hebrew": "אויב",
+    "transliteration": "oyev",
+    "meaning": "an enemy"
+  },
+  {
+    "hebrew": "גיבור",
+    "transliteration": "gibor",
+    "meaning": "a hero"
+  },
+  {
+    "hebrew": "טרור",
+    "transliteration": "teror",
+    "meaning": "terrorism"
+  },
+  {
+    "hebrew": "מחבל",
+    "transliteration": "mechabel",
+    "meaning": "a terrorist"
+  },
+  {
+    "hebrew": "פיגוע",
+    "transliteration": "pigua",
+    "meaning": "a terror attack"
+  },
+  {
+    "hebrew": "חטופים",
+    "transliteration": "chatufim",
+    "meaning": "hostages; people who were abducted"
+  },
+  {
+    "hebrew": "הסכם",
+    "transliteration": "heskem",
+    "meaning": "an agreement; a treaty"
+  },
+  {
+    "hebrew": "מלחמת העצמאות",
+    "transliteration": "milchemet ha'atzma'ut",
+    "meaning": "the War of Independence (1948)"
+  },
+  {
+    "hebrew": "מלחמת ששת הימים",
+    "transliteration": "milchemet sheshet hayamim",
+    "meaning": "the Six-Day War (1967)"
+  },
+  {
+    "hebrew": "מלחמת יום כיפור",
+    "transliteration": "milchemet yom kippur",
+    "meaning": "the Yom Kippur War (1973)"
+  },
+  {
+    "hebrew": "מה שלומך?",
+    "transliteration": "ma shlomcha / ma shlomech",
+    "meaning": "how are you? (to a man / to a woman)"
+  },
+  {
+    "hebrew": "מה קורה?",
+    "transliteration": "ma kore?",
+    "meaning": "what's happening? what's up?"
+  },
+  {
+    "hebrew": "נעים מאוד",
+    "transliteration": "na'im me'od",
+    "meaning": "nice to meet you"
+  },
+  {
+    "hebrew": "להתראות",
+    "transliteration": "lehitra'ot",
+    "meaning": "see you; goodbye"
+  },
+  {
+    "hebrew": "ברוכים הבאים",
+    "transliteration": "bruchim haba'im",
+    "meaning": "welcome (to a group)"
+  },
+  {
+    "hebrew": "בוקר אור",
+    "transliteration": "boker or",
+    "meaning": "good morning (the reply to boker tov)"
+  },
+  {
+    "hebrew": "שבוע טוב",
+    "transliteration": "shavua tov",
+    "meaning": "have a good week (said as Shabbat ends)"
+  },
+  {
+    "hebrew": "בהצלחה",
+    "transliteration": "behatzlacha",
+    "meaning": "good luck"
+  },
+  {
+    "hebrew": "אין בעיה",
+    "transliteration": "ein be'aya",
+    "meaning": "no problem"
+  },
+  {
+    "hebrew": "אין דבר",
+    "transliteration": "ein davar",
+    "meaning": "never mind; it's nothing"
+  },
+  {
+    "hebrew": "אין לי מושג",
+    "transliteration": "ein li musag",
+    "meaning": "I have no idea"
+  },
+  {
+    "hebrew": "יום הולדת שמח",
+    "transliteration": "yom huledet sameach",
+    "meaning": "happy birthday"
+  },
+  {
+    "hebrew": "כל הכבוד",
+    "transliteration": "kol hakavod",
+    "meaning": "well done; respect"
+  },
+  {
+    "hebrew": "גמר חתימה טובה",
+    "transliteration": "gmar chatima tova",
+    "meaning": "may you be sealed for a good year (the Yom Kippur greeting)"
+  },
+  {
+    "hebrew": "תתחדש",
+    "transliteration": "titchadesh",
+    "meaning": "enjoy your new thing (to a man, about something new he got)"
+  },
+  {
+    "hebrew": "אחלה",
+    "transliteration": "achla",
+    "meaning": "great; excellent (slang)"
+  },
+  {
+    "hebrew": "חבל",
+    "transliteration": "chaval",
+    "meaning": "what a pity; too bad"
+  },
+  {
+    "hebrew": "וואלה",
+    "transliteration": "walla",
+    "meaning": "really?; wow (slang, from Arabic)"
+  },
+  {
+    "hebrew": "עזוב",
+    "transliteration": "azov",
+    "meaning": "forget it; leave it (to a man)"
+  },
+  {
+    "hebrew": "נו",
+    "transliteration": "nu",
+    "meaning": "well?; come on"
+  },
+  {
+    "hebrew": "די",
+    "transliteration": "dai",
+    "meaning": "enough; stop it"
+  },
+  {
+    "hebrew": "זהו",
+    "transliteration": "zehu",
+    "meaning": "that's it"
+  }
+]
