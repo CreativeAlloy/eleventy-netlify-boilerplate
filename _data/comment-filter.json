@@ -87,6 +87,7 @@
     "i will murder you"
   ],
   "patterns": [
+    "\\b(?:f+(?:[\\W_]*[u*v@]*[\\W_]*c*[\\W_]*k+(?:ing|in)?)?|screw)\\s+(?:all\\s+)?(?:(?:the|those|these)\\s+)?(?:jews?|jewz|joos?|chews|zionists?|israelis?)\\b",
     "\\b(?:kill|gas|exterminate|wipe\\s+out|slaughter|hang|shoot|lynch)\\s+(?:all\\s+)?(?:the\\s+)?(?:jews?|zionists?|israelis?|arabs?|gyps(?:y|ies)|roma|romani|indians?|hindus?|blacks?|whites?|gays?|homosexuals?|trans(?:gender)?s?)\\b",
     "\\b(?:k[i1!|]k[e3]s?|n[i1!|]gg[e3a@]r?s?|f[a@4]gg?[o0]ts?|tr[a@4]nn(?:y|ie)s?)\\b",
     "\\b(?:(?:from\\s+the\\s+river\\s+to\\s+the\\s+sea)|(?:from\\s+the\\s+water\\s+to\\s+the\\s+water))\\b",
