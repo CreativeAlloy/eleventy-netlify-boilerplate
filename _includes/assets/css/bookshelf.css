@@ -361,6 +361,14 @@ body.show-dyslexic-font .book-content {
 
 .book-chapter-head h1 { font-size: 1.7em; margin: 0.2em 0 0; }
 
+.book-dates {
+	margin: 0.5em 0 0;
+	font-size: 0.8em;
+	opacity: 0.75;
+}
+
+.book-updated { font-weight: 600; }
+
 .book-eyebrow {
 	margin: 0;
 	font-size: 0.75em;

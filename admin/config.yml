@@ -109,6 +109,18 @@ collections:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Part (1 Existential, 2 Moral, 3 State)", name: "part", widget: "number", value_type: "int", min: 1, max: 3 }
       - { label: "Chapter (0 = the part's opening)", name: "chapter", widget: "number", value_type: "int", min: 0 }
+      - label: "Publish Date (leave empty to hide)"
+        name: "date"
+        widget: "datetime"
+        format: "YYYY-MM-DDTHH:mm:ssZ"
+        picker_utc: true
+        required: false
+      - label: "Last Updated (leave empty if never edited)"
+        name: "updated"
+        widget: "datetime"
+        format: "YYYY-MM-DDTHH:mm:ssZ"
+        picker_utc: true
+        required: false
       - { label: "Body", name: "body", widget: "markdown" }
   # Our pages e.g. About
   - name: "pages"

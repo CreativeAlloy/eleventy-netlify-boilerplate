@@ -46,6 +46,14 @@ section: bookshelf
               Part {{ part | roman }} · {{ partData.title }}{% if chapter > 0 %} · Chapter {{ chapter }}{% endif %}
             </p>
             <h1>{{ title }}</h1>
+            {#- Same front matter keys as news posts: `date` (published) and `updated` -#}
+            {%- if date or updated %}
+            <p class="book-dates">
+              {%- if date %}Published on <time datetime="{{ page.date | machineDate }}">{{ page.date | readableDate }}</time>{% endif %}
+              {%- if date and updated %} · {% endif %}
+              {%- if updated %}<span class="book-updated">Updated on <time datetime="{{ updated | machineDate }}">{{ updated | readableDate }}</time></span>{% endif -%}
+            </p>
+            {%- endif %}
           </header>
 
           {{ content | bookSections(part, chapter) | safe }}
