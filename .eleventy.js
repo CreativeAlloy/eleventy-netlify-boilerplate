@@ -383,7 +383,16 @@ module.exports = function (eleventyConfig) {
     return content;
   });
 
-// --- Reusable Citation Shortcode (With Blockquote Support) ---
+// --- Years Since: {% yearsSince 2019 %} -> whole years since 2019, counted at build time ---
+  // Give a final year to stop the count there: {% yearsSince 2019 2031 %} stays at 12 from 2031 on.
+  // Static pages are built on deploy, so the number changes with the first build of each new year.
+  eleventyConfig.addShortcode("yearsSince", function(start, until) {
+    const now = new Date().getFullYear();
+    const end = until ? Math.min(now, Number(until)) : now;
+    return String(Math.max(0, end - Number(start)));
+  });
+
+  // --- Reusable Citation Shortcode (With Blockquote Support) ---
   // citations.json is written in Markdown and shared with Alloy, who posts it to Discord as it is,
   // so the title, quote and source texts are rendered to HTML here. Links open in a new tab.
   const citationMd = require("markdown-it")({ html: true, breaks: true });
