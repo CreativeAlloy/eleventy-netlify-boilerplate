@@ -5,7 +5,7 @@ chapter: 1
 ---
 We have proven that our existence is objectively meaningful, and that it matters to the Universe. But an important question that must also be explored before we dive deep into Moral Verbundenism is, "So what if life is meaningful? So what if the Universe is meaningful thanks to our conscious existence? What stops us from pulverizing Earth as we know it? Will we have not been meaningful anyway? What justifies our continued existence?"
 
-Apart from being existentially integral to the Universe itself in realizing its potential for meaningfulness, we must also remember that we are operating from a framework of first principles. No preordained external force created us on purpose. Life is the result of chance events, or "happy little accidents" that just so happen to have evolved into complex multicellular lifeforms like the ones we see today.
+Apart from being existentially integral to the Universe itself in realizing its potential for meaningfulness, we must also remember that we are operating from a framework of first principles. Life might be the result of chance events, or "happy little accidents" that just so happen to have evolved into complex multicellular lifeforms like the ones we see today, though some promising scientific research suggests otherwise. In any case, no preordained external force created us on purpose.
 
 In truth, we **get** to exist, and no single person or group can ever collectively carry a deluded right to take this existence from others. We will explore this in more detail in the section about inherent, objective birthrights. This is to say that if anybody doesn't care about the sacrety and uniqueness of life as a phenomenon, and chooses to destroy it, then it is not only illogical and counter-productive in the grand scheme of things, as well as unnecessarily harmful and cruel, but it also violates inherent birthrights, and represents a psychiatric disorder - any one related to such profound apathy.
 
@@ -19,7 +19,7 @@ Therefore, conscious and self-aware forms of life cannot exist aimlessly, as a l
 
 ## The Physics of the Will to Live
 
-Earlier, I described life as the result of chance events. The specific forms life has taken certainly are - but promising, if not yet confirmed, scientific research suggests that the emergence of life itself may be far less of an accident than it appears.
+Earlier, I mentioned that life might be the result of chance events. The specific forms life has taken certainly are - but promising, if not yet confirmed, scientific research suggests that the emergence of life itself may be far less of an accident than it appears.
 
 In 1977, Ilya Prigogine was awarded the Nobel Prize in Chemistry for his work on *dissipative structures*: systems that, when a steady flow of energy passes through them, spontaneously organize themselves into ordered patterns rather than descending into chaos. A hurricane is one such structure. A living cell is an exceptionally complex one. Building on this foundation, physicist Jeremy England proposed the hypothesis of *dissipation-driven adaptation*, which suggests that matter exposed to a constant source of energy - such as sunlight shining on a primordial ocean - tends to reorganize itself into structures that are increasingly better at absorbing and dissipating that energy, and that self-replication is one of the most effective ways of doing so.
 
