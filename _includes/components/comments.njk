@@ -1,5 +1,5 @@
 {# --- The Wasp Alloy: Comments Section Component (Phase 1 Frontend) --- #}
-<section class="comments-container" id="comments" data-slug="{{ page.fileSlug }}">
+<section class="comments-container" id="comments" data-slug="{{ commentSlug or page.fileSlug }}">
   <div class="comments-header">
     <h3>Comment Threads (<span id="comments-count">0</span>)</h3>
     <small class="comments-subtext">Stateless Federated Authentication. Markdown supported. Zero tracking cookies.</small>

@@ -119,6 +119,75 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection("newsTags", c => groupByTag(c.getFilteredByGlob(NEWS_GLOB)));
   eleventyConfig.addCollection("archiveTags", c => groupByTag(c.getFilteredByGlob(ARCHIVE_GLOB)));
 
+  // --- Bookshelf ---
+  // Books live in bookshelf/<book>/, one Markdown file per chapter. Front matter gives
+  // `part` and `chapter` (chapter 0 = the part's unnumbered opener); book-level data
+  // (title, author, covers, part names) lives in _data/books.json under the same <book> key.
+  // Every "## " heading in a chapter becomes a numbered section: §part.chapter.section.
+  const BOOK_GLOB = "bookshelf/*/*.md";
+  const byReadingOrder = (a, b) =>
+    String(a.data.book).localeCompare(String(b.data.book)) ||
+    (a.data.part - b.data.part) ||
+    (a.data.chapter - b.data.chapter);
+
+  eleventyConfig.addCollection("bookChapters", c => c.getFilteredByGlob(BOOK_GLOB).sort(byReadingOrder));
+
+  // Chapters of one book, in reading order
+  eleventyConfig.addFilter("chaptersOf", (chapters, book) =>
+    (chapters || []).filter(ch => ch.data.book === book)
+  );
+
+  // Previous/next chapter around the one at `url` (in a chaptersOf list)
+  eleventyConfig.addFilter("chapterNeighbors", (chapters, url) => {
+    const list = chapters || [];
+    const i = list.findIndex(ch => ch.url === url);
+    return {
+      prev: i > 0 ? list[i - 1] : null,
+      next: i >= 0 && i < list.length - 1 ? list[i + 1] : null,
+      first: list[0] || null
+    };
+  });
+
+  // Section anchors: §1.4.2 -> id "s1-4-2"
+  const sectionId = (part, chapter, n) => `s${part}-${chapter}${n ? `-${n}` : ""}`;
+  const sectionLabel = (part, chapter, n) => `§${part}.${chapter}${n ? `.${n}` : ""}`;
+  eleventyConfig.addFilter("sectionId", sectionId);
+  eleventyConfig.addFilter("sectionLabel", sectionLabel);
+
+  // Headings ("## ...") of a chapter, read from its Markdown source, for tables of contents.
+  // Reading the file avoids depending on other pages' rendered content (render order).
+  const stripInlineMd = s => s.replace(/[*_`]/g, "").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").trim();
+  eleventyConfig.addFilter("bookHeadings", inputPath => {
+    try {
+      const src = fs.readFileSync(inputPath, "utf8").replace(/^---[\s\S]*?\n---/, "");
+      return [...src.matchAll(/^##\s+(.+?)\s*#*\s*$/gm)].map(m => stripInlineMd(m[1]));
+    } catch (e) {
+      return [];
+    }
+  });
+
+  // Number a rendered chapter's <h2> sections and give them stable ids (s<part>-<chapter>-<n>)
+  eleventyConfig.addFilter("bookSections", (html, part, chapter) => {
+    let n = 0;
+    return String(html || "").replace(/<h2\b([^>]*)>([\s\S]*?)<\/h2>/g, (m, attrs, inner) => {
+      n++;
+      const rest = attrs.replace(/\s*id="[^"]*"/, "");
+      return `<h2 id="${sectionId(part, chapter, n)}" class="book-section"${rest}>` +
+        `<span class="book-section-num">${sectionLabel(part, chapter, n)}</span> ${inner}</h2>`;
+    });
+  });
+
+  // Roman numerals for part numbers (Part I, II, III, ...)
+  eleventyConfig.addFilter("roman", num => {
+    let n = parseInt(num, 10);
+    if (!(n > 0)) return String(num);
+    const table = [[1000, "M"], [900, "CM"], [500, "D"], [400, "CD"], [100, "C"], [90, "XC"],
+      [50, "L"], [40, "XL"], [10, "X"], [9, "IX"], [5, "V"], [4, "IV"], [1, "I"]];
+    let out = "";
+    for (const [v, s] of table) while (n >= v) { out += s; n -= v; }
+    return out;
+  });
+
   // --- Custom Table Component ({% twatable %}) ---
   let twatableCounter = 0;
   eleventyConfig.addPairedShortcode("twatable", function (csvContent) {
@@ -284,11 +353,12 @@ module.exports = function (eleventyConfig) {
   // Don't process folders with static assets e.g. images
   // --- Targeted Automatic Lexicon Scanner Transform ---
   eleventyConfig.addTransform("autoLexicon", function (content, outputPath) {
-    if (outputPath && outputPath.endsWith(".html") && content.includes("post-main-content")) {
+    // Posts (post-main-content) and book chapters (book-content) get lexicon tooltips
+    if (outputPath && outputPath.endsWith(".html") && /<article class="(?:post-main-content|book-content)"/.test(content)) {
 
       const currentLexicon = loadJson("./_data/lexicon.json");
 
-      return content.replace(/(<article class="post-main-content">)([\s\S]*?)(<\/article>)/, (match, openTag, body, closeTag) => {
+      return content.replace(/(<article class="(?:post-main-content|book-content)">)([\s\S]*?)(<\/article>)/, (match, openTag, body, closeTag) => {
         let updatedBody = body;
 
         // 1. Sort entries by length descending so longest compound phrases match first

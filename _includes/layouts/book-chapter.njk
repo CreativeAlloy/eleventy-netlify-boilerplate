@@ -1,0 +1,97 @@
+---
+layout: layouts/base.njk
+section: bookshelf
+---
+{#
+  One chapter of a Bookshelf book. Without JavaScript this is a plain article.
+  With JavaScript (book-reader.js) the article is laid out in CSS columns, one column per page,
+  and the reader turns pages; one page at a time in portrait, two (an open book) in landscape.
+#}
+{%- set bookData = books[book] %}
+{%- set bookChapterList = collections.bookChapters | chaptersOf(book) %}
+{%- set around = bookChapterList | chapterNeighbors(page.url) %}
+{%- set partData = bookData.parts[part - 1] %}
+{%- set chapterAnchor = part | sectionId(chapter) %}
+
+<div class="book-reader" id="book-reader"
+  data-book="{{ book }}"
+  data-chapter-id="{{ chapterAnchor }}"
+  data-chapter-title="{{ title }}"
+  data-chapter-label="{{ part | sectionLabel(chapter) }}"
+  data-prev="{{ around.prev.url if around.prev else '' }}"
+  data-next="{{ around.next.url if around.next else '' }}">
+
+  <nav class="book-topbar" aria-label="Book">
+    <a class="book-back" href="/bookshelf/{{ book }}/">← {{ bookData.title }}</a>
+    <span class="book-where">Part {{ part | roman }} · {% if chapter > 0 %}Chapter {{ chapter }}{% else %}Opening{% endif %}</span>
+    <button type="button" class="book-btn book-contents-open" aria-haspopup="dialog" aria-controls="book-contents">Contents</button>
+  </nav>
+
+  <div class="book-stage">
+    <button type="button" class="book-turn book-turn-prev" aria-label="Previous page">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18l-6-6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+
+    <div class="book-sheet">
+      <div class="book-viewport">
+        <article class="book-content">
+          {%- if chapter == 0 and partData.cover %}
+          <figure class="book-part-cover">
+            <img src="{{ partData.cover }}" width="896" height="1280"
+              alt="Cover of Part {{ part | roman }}: {{ partData.title }}">
+          </figure>
+          {%- endif %}
+          <header class="book-chapter-head" id="{{ chapterAnchor }}">
+            <p class="book-eyebrow">
+              Part {{ part | roman }} · {{ partData.title }}{% if chapter > 0 %} · Chapter {{ chapter }}{% endif %}
+            </p>
+            <h1>{{ title }}</h1>
+          </header>
+
+          {{ content | bookSections(part, chapter) | safe }}
+
+          <footer class="book-chapter-end">
+            <p class="book-chapter-end-mark" aria-hidden="true">❦</p>
+            {%- if around.next %}
+            <p>
+              {%- if around.next.data.part != part %}End of Part {{ part | roman }}. {% endif -%}
+              Next: <a href="{{ around.next.url }}" class="book-next-link">{{ around.next.data.title }}</a>
+            </p>
+            {%- else %}
+            <p>End of <em>{{ bookData.title }}</em>.</p>
+            {%- endif %}
+            <p><a href="#comments" class="book-discuss-link">Discuss this chapter</a></p>
+          </footer>
+        </article>
+      </div>
+      <span class="book-folio book-folio-left" aria-hidden="true"></span>
+      <span class="book-folio book-folio-right" aria-hidden="true"></span>
+    </div>
+
+    <button type="button" class="book-turn book-turn-next" aria-label="Next page">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 18l6-6-6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+
+  <div class="book-statusbar">
+    <button type="button" class="book-btn book-step-prev" aria-label="Previous page">‹</button>
+    <span class="book-status-text" aria-live="polite">
+      <span class="book-page-count"></span>
+      <span class="book-current-section"></span>
+    </span>
+    <button type="button" class="book-btn book-step-next" aria-label="Next page">›</button>
+  </div>
+
+  <dialog id="book-contents" class="book-contents-dialog" aria-labelledby="book-contents-title">
+    <div class="book-contents-head">
+      <h2 id="book-contents-title">Contents</h2>
+      <button type="button" class="book-btn book-contents-close" aria-label="Close contents">✕</button>
+    </div>
+    {% include "components/book-toc.njk" %}
+  </dialog>
+</div>
+
+{% include "components/comments.njk" %}
+
+{% set bookReaderJs %}{% include "assets/js/book-reader.js" %}{% endset %}
+<script>{{ bookReaderJs | jsmin | safe }}</script>

@@ -1,0 +1,38 @@
+{#
+  Table of contents for one book. Needs: bookData (from _data/books.json) and
+  bookChapterList (collections.bookChapters | chaptersOf(<book>)).
+  Section titles come from each chapter's "## " headings (bookHeadings filter).
+#}
+<nav class="book-toc" aria-label="Contents of {{ bookData.title }}">
+  {%- for p in bookData.parts %}
+  <section class="book-toc-part">
+    <h3 class="book-toc-part-title">
+      <span class="book-toc-part-num">Part {{ p.number | roman }}</span>
+      {{ p.title }}{% if p.subtitle %} <small>({{ p.subtitle }})</small>{% endif %}
+    </h3>
+    <ol class="book-toc-chapters">
+      {%- for ch in bookChapterList %}{% if ch.data.part == p.number %}
+      <li{% if ch.url == page.url %} aria-current="page"{% endif %}>
+        <a href="{{ ch.url }}#{{ p.number | sectionId(ch.data.chapter) }}">
+          <span class="book-toc-num">{{ p.number | sectionLabel(ch.data.chapter) }}</span>
+          <span class="book-toc-title">{{ ch.data.title }}</span>
+        </a>
+        {%- set heads = ch.inputPath | bookHeadings %}
+        {%- if heads | length %}
+        <ol class="book-toc-sections">
+          {%- for h in heads %}
+          <li>
+            <a href="{{ ch.url }}#{{ p.number | sectionId(ch.data.chapter, loop.index) }}">
+              <span class="book-toc-num">{{ p.number | sectionLabel(ch.data.chapter, loop.index) }}</span>
+              <span class="book-toc-title">{{ h }}</span>
+            </a>
+          </li>
+          {%- endfor %}
+        </ol>
+        {%- endif %}
+      </li>
+      {%- endif %}{% endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</nav>

@@ -95,6 +95,21 @@ collections:
       - { label: "Summary", name: "summary", widget: "text" }
       - { label: "Tags", name: "tags", widget: "list", default: [] }
       - { label: "Body", name: "body", widget: "markdown" }
+  # Bookshelf: one collection per book. Sections inside a chapter are "## " headings;
+  # they are numbered automatically (§Part.Chapter.Section), so don't number them by hand.
+  - name: "book-verbundenism"
+    label: "Book: Verbundenism"
+    label_singular: "Verbundenism Chapter"
+    folder: "bookshelf/verbundenism"
+    create: true
+    slug: "{{slug}}"
+    summary: "Part {{part}} · {{chapter}} · {{title}}"
+    sortable_fields: ["part", "chapter", "title"]
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Part (1 Existential, 2 Moral, 3 State)", name: "part", widget: "number", value_type: "int", min: 1, max: 3 }
+      - { label: "Chapter (0 = the part's opening)", name: "chapter", widget: "number", value_type: "int", min: 0 }
+      - { label: "Body", name: "body", widget: "markdown" }
   # Our pages e.g. About
   - name: "pages"
     label: "Page"

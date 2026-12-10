@@ -1,0 +1,27 @@
+{
+  "verbundenism": {
+    "title": "Verbundenism",
+    "subtitle": "A Tripartite Philosophical System",
+    "author": "Sufian M′Barki",
+    "order": 1,
+    "description": "A codified philosophical system in three parts: the objective meaning of life (Existential Verbundenism), the objective nature of morality (Moral Verbundenism), and a political framework built on both (State Verbundenism, or Libertism).",
+    "parts": [
+      {
+        "number": 1,
+        "title": "Existential Verbundenism",
+        "cover": "/static/img/books/verbundenism/1-existential-verbundenism.webp"
+      },
+      {
+        "number": 2,
+        "title": "Moral Verbundenism",
+        "cover": "/static/img/books/verbundenism/2-moral-verbundenism.webp"
+      },
+      {
+        "number": 3,
+        "title": "State Verbundenism",
+        "subtitle": "Libertism",
+        "cover": "/static/img/books/verbundenism/3-state-verbundenism.webp"
+      }
+    ]
+  }
+}

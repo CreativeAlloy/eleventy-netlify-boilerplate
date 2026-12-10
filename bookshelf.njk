@@ -1,0 +1,35 @@
+---
+title: Bookshelf
+metaDescription: Books by The Wasp Alloy, readable page by page.
+layout: layouts/base.njk
+permalink: /bookshelf/index.html
+bookshelf: true
+section: bookshelf
+eleventyNavigation:
+  key: Bookshelf
+  order: 2.75
+---
+<div class="bookshelf">
+  <h1>{{ title }}</h1>
+  <p class="bookshelf-lead">Books published by The Wasp Alloy. Open one to read it page by page, like a printed book.</p>
+
+  <div class="shelf">
+    {%- for key, b in books %}
+    {%- set firstChapter = (collections.bookChapters | chaptersOf(key))[0] %}
+    <article class="shelf-book">
+      <a class="shelf-book-link" href="/bookshelf/{{ key }}/">
+        <div class="book-fan book-fan-small" aria-hidden="true">
+          {%- for p in b.parts %}{% if p.cover %}
+          <img src="{{ p.cover }}" alt="" width="896" height="1280" loading="lazy">
+          {%- endif %}{% endfor %}
+        </div>
+        <h2 class="shelf-book-title">{{ b.title }}</h2>
+      </a>
+      {%- if b.subtitle %}<p class="book-subtitle">{{ b.subtitle }}</p>{% endif %}
+      <p class="book-byline">by {{ b.author }}</p>
+      <p class="shelf-book-desc">{{ b.description }}</p>
+      <p class="shelf-book-meta">{{ b.parts | length }} parts{% if firstChapter %} · <a href="{{ firstChapter.url }}">Start reading</a>{% endif %}</p>
+    </article>
+    {%- endfor %}
+  </div>
+</div>

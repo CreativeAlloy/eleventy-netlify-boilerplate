@@ -77,6 +77,7 @@
 
   {% set css %}
     {% include "assets/css/inline.css" %}
+    {% if bookshelf %}{% include "assets/css/bookshelf.css" %}{% endif %}
   {% endset %}
   <style>{{ css | cssmin | safe }}</style>
 </head>

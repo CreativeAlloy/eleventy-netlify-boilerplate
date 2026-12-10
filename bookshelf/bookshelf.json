@@ -1,0 +1,8 @@
+{
+  "layout": "layouts/book-chapter.njk",
+  "bookshelf": true,
+  "permalink": "/bookshelf/{{ book }}/{{ page.fileSlug }}/index.html",
+  "eleventyComputed": {
+    "commentSlug": "bookshelf/{{ book }}/{{ page.fileSlug }}"
+  }
+}

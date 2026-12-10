@@ -72,7 +72,9 @@ document.addEventListener('DOMContentLoaded', function () {
     meta.appendChild(el('span', null, c.provider));
     meta.appendChild(el('time', null, new Date(c.created_at).toLocaleString()));
     var post = el('a', null, 'Article: ' + c.post_slug);
-    post.href = '/posts/' + encodeURIComponent(c.post_slug) + '/';
+    post.href = String(c.post_slug).indexOf('bookshelf/') === 0
+      ? '/' + String(c.post_slug).split('/').map(encodeURIComponent).join('/') + '/'
+      : '/posts/' + encodeURIComponent(c.post_slug) + '/';
     post.target = '_blank'; post.rel = 'noopener noreferrer';
     meta.appendChild(post);
     if (c.parent_id) meta.appendChild(el('span', null, 'Reply to comment #' + c.parent_id));

@@ -50,6 +50,20 @@
     --archive-bg-dark: #0f151a;
     --archive-input-border-dark: #293845;
 
+	/* Bookshelf Color Library (Warm Paper) */
+	--bookshelf-prim-light: #5a3e1b;
+	--bookshelf-bg-light: #e9dfc9;
+	--bookshelf-paper-light: #fbf6ea;
+	--bookshelf-ink-light: #2b2118;
+	--bookshelf-edge-light: #d8ccb2;
+	--bookshelf-prim-dark: #d9b98a;
+	--bookshelf-sec-dark: #241b10;
+	--bookshelf-bg-dark: #120d07;
+	--bookshelf-input-border-dark: #4a3820;
+	--bookshelf-paper-dark: #1f1810;
+	--bookshelf-ink-dark: #e6dccb;
+	--bookshelf-edge-dark: #3a2d1c;
+
     /* Permanent Provider & Role Badge Library
        Brand/role colors — fixed regardless of site theme or light/dark mode,
        same rationale as the theme libraries above: one place to change them. */
@@ -153,6 +167,15 @@
 	--card-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
 }
 
+.bookshelf-theme {
+	--primary: var(--bookshelf-prim-light);
+	--background: var(--bookshelf-bg-light);
+	--card-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+	--book-paper: var(--bookshelf-paper-light);
+	--book-ink: var(--bookshelf-ink-light);
+	--book-edge: var(--bookshelf-edge-light);
+}
+
 /* Rainbow Theme — Mathematical Hue Wheel */
 @property --hue {
 	syntax: '<number>';
@@ -217,6 +240,16 @@ body.dark-mode.archive-theme {
 	--secondary: var(--archive-sec-dark);
 	--background: var(--archive-bg-dark);
 	--input-border: var(--archive-input-border-dark);
+}
+
+body.dark-mode.bookshelf-theme {
+	--primary: var(--bookshelf-prim-dark);
+	--secondary: var(--bookshelf-sec-dark);
+	--background: var(--bookshelf-bg-dark);
+	--input-border: var(--bookshelf-input-border-dark);
+	--book-paper: var(--bookshelf-paper-dark);
+	--book-ink: var(--bookshelf-ink-dark);
+	--book-edge: var(--bookshelf-edge-dark);
 }
 
 body.dark-mode.rainbow-theme {

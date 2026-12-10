@@ -5,6 +5,7 @@ import Page from "/admin/preview-templates/page.js";
 CMS.registerPreviewTemplate("blog", Post);
 CMS.registerPreviewTemplate("archives", Post);
 CMS.registerPreviewTemplate("pages", Page);
+CMS.registerPreviewTemplate("book-verbundenism", Page);
 
 CMS.registerPreviewStyle("/_includes/assets/css/inline.css");
 // Register any CSS file on the home page as a preview style

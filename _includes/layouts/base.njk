@@ -5,8 +5,12 @@
 
 	{% set themeClass = "rainbow-theme" %}
 
+	{# Everything in the Bookshelf sets `bookshelf: true` (bookshelf.json, bookshelf.njk, book.njk) #}
+	{% if bookshelf %}
+		{% set themeClass = "bookshelf-theme" %}
+
 	{# Everything in the Archives section sets `archive: true` (archives.json, archives.njk, archive-tags.njk) #}
-	{% if archive or '/archives/' in page.url %}
+	{% elif archive or '/archives/' in page.url %}
 		{% set themeClass = "archive-theme" %}
 
 	{% elif serious or '/tags/serious/' in page.url %}
@@ -226,7 +230,10 @@
 	'use strict';
 
 	const STORAGE_KEY = 'twa_user';
-	const POST_URL = (slug) => `/posts/${encodeURIComponent(slug)}/`;
+	// Book chapters use "bookshelf/<book>/<chapter>" as their comment slug; everything else is a news post
+	const POST_URL = (slug) => String(slug).startsWith('bookshelf/')
+		? `/${String(slug).split('/').map(encodeURIComponent).join('/')}/`
+		: `/posts/${encodeURIComponent(slug)}/`;
 
 	const esc = (s) => String(s ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 
