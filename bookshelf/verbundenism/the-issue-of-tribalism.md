@@ -2,6 +2,7 @@
 title: The Issue of Tribalism
 part: 3
 chapter: 1
+date: 2026-12-10T10:48:50Z
 ---
 Aristotle’s axiom on human nature holds true across the board. However, it does not mean that all forms of politics are a sound manifestation of socialization. A significant problem in modern society, most easily observed in Western communities as of writing this, is tribalism – which can be briefly described as a framework rooted in an “us vs. them” mentality, where each “tribe” comes prepackaged with specific values and beliefs, rather than those values and beliefs existing independently of politics.
 

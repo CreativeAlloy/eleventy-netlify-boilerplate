@@ -2,6 +2,7 @@
 title: Applying Moral Verbundenism to Modern Military Operations - how the IDF represent a paragon for ethical military conduct
 part: 2
 chapter: 7
+date: 2026-12-10T10:48:50Z
 ---
 The principles of Moral Verbundenism are not abstract theories. They are a practical compass for navigating the most complex and high-stakes ethical dilemmas of our time. A tragically relevant topic where we can apply these principles is the ongoing war against terrorism. Oftentimes, the media and various political actors grossly misrepresent the defensive conflict between the democratic State of Israel and the terrorist organizations arrayed against it, such as Hamas and its proxies. This section will apply the Verbundenist framework to demonstrate that the actions of the Israel Defense Forces (IDF) are not only justifiable, but represent a paragon of ethical military conduct in the face of an implacable, morally depraved enemy.
 

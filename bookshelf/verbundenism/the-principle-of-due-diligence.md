@@ -2,6 +2,7 @@
 title: The principle of due diligence and critical thought in performing political and historical research
 part: 2
 chapter: 8
+date: 2026-12-10T10:48:50Z
 ---
 Possessing an objective moral framework is essential, but it is not sufficient. A compass is useless if the map you are reading is a deliberate fabrication. Therefore, Moral Verbundenism asserts that there is a profound moral obligation that precedes all others in the realm of social and political action: the duty of **due diligence**. To act upon false information, no matter how good one's intentions, is to risk committing a moral error. In an age saturated with misinformation and weaponized narratives, the act of rigorous, critical research is not an academic exercise; it is a fundamental moral imperative.
 

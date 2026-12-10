@@ -2,6 +2,7 @@
 title: Homosexuality and Transsexuality
 part: 3
 chapter: 7
+date: 2026-12-10T10:48:50Z
 ---
 Up until this point, it has been posited that the topic of homosexuality and transsexuality is inherently **apolitical**, and that it only belongs to the realm of psychology and ethics. Exploring the reasons for this can help negate tribalist pseudo-argumentation and expose both left-wing and right-wing politics for engaging in dangerous stereotyping. Let’s be crystal clear – politics start and end with addressing homosexual people’s **rights and freedoms**. They don’t involve the mechanisms that lead to this psychological phenomenon.
 

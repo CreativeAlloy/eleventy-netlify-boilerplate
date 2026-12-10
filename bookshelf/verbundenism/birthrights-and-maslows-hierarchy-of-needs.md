@@ -2,6 +2,7 @@
 title: Freedom, nourishment, self-defense, procreation - birthrights, Maslow's Hierarchy of Needs
 part: 2
 chapter: 5
+date: 2026-12-10T10:48:50Z
 ---
 Once we establish the Verbundenist premise that the purpose of conscious existence is to observe and experience the Universe, and that moral action is that which facilitates the flourishing of this existence, then a set of objective, inherent rights logically follows. These are not rights granted by governments or societies. Instead, they are **birthrights** - fundamental prerequisites for any being to fulfill its existential purpose, and undeniable privileges possessed by every living organism that enable its continued existence. These birthrights align closely with the foundational layers of psychological models like Maslow's Hierarchy of Needs, which recognizes that without certain basic securities, a being cannot progress towards higher forms of fulfillment or self-actualization.
 

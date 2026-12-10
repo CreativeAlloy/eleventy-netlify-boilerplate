@@ -2,6 +2,7 @@
 title: Societal Engagement and Parenthood. When Individuals Should Be Tested
 part: 3
 chapter: 10
+date: 2026-12-10T10:48:50Z
 ---
 The first place where every single person starts their education is of course their family. And with horrible parenting comes the exact ideological rot observed in the world.
 

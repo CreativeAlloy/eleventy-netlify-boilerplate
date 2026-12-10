@@ -2,6 +2,7 @@
 title: Capitalism Is Not Greed
 part: 3
 chapter: 3
+date: 2026-12-10T10:48:50Z
 ---
 Whenever an individual or a group of people – especially a business – showcase immense greed, leftists often conflate the aforementioned vice with Capitalism as a system.
 

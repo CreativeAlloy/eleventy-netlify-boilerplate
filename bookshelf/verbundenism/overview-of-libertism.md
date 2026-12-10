@@ -2,6 +2,7 @@
 title: Overview of Libertism
 part: 3
 chapter: 0
+date: 2026-12-10T10:48:50Z
 ---
 The bio-psychological nature of human beings renders them predisposed to being political. Societies are the natural consequence of growing social groups, characterized by distinct cultures, histories, languages, religions, and so on.
 

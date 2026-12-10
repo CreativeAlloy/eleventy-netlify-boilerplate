@@ -2,6 +2,7 @@
 title: Logic as the most powerful ally to Existential and Moral Verbundenism
 part: 2
 chapter: 11
+date: 2026-12-10T10:48:50Z
 ---
 The moral sense, as we have established, is an innate faculty. However, like any sense, it can be deceived. Our eyes can be fooled by optical illusions, and our moral sense can be fooled by flawed arguments and emotional manipulation. Therefore, to navigate the world as a truly moral actor, one must cultivate a powerful ally: **logic**. Logic, as a branch of philosophy, is the rigorous and systematic study of correct reasoning. It is the operating system for this very moral framework, the tool that allows us to process information clearly, identify falsehoods, and apply our ethical principles with precision and confidence.
 

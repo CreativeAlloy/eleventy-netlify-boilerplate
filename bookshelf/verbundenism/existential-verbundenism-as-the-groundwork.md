@@ -2,6 +2,7 @@
 title: Existential Verbundenism as the groundwork upon which Moral Verbundenism rests
 part: 2
 chapter: 1
+date: 2026-12-10T10:48:50Z
 ---
 We have proven that our existence is objectively meaningful, and that it matters to the Universe. But an important question that must also be explored before we dive deep into Moral Verbundenism is, "So what if life is meaningful? So what if the Universe is meaningful thanks to our conscious existence? What stops us from pulverizing Earth as we know it? Will we have not been meaningful anyway? What justifies our continued existence?"
 

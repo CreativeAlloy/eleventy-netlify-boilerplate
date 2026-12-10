@@ -2,6 +2,7 @@
 title: Objective ethics do not mean a static and fixed morality
 part: 2
 chapter: 6
+date: 2026-12-10T10:48:50Z
 ---
 To claim that morality is objective is **not** to claim that it is a rigid, simplistic, or context-free set of unbreakable rules. This is a common strawman argument used by moral relativists. In truth, an objective ethical framework, like any system grounded in reality, must be sophisticated enough to account for nuance, context, and competing variables. The laws of physics are objective, but their application changes dramatically depending on whether you are calculating the trajectory of a thrown ball on Earth, or the orbit of a planet in the Solar System. Likewise, objective moral principles must be applied with a clear-eyed understanding of the specific context in which a moral actor finds themselves.
 

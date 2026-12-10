@@ -2,6 +2,7 @@
 title: Moral Naturalism - adopting first principles based on scientific research
 part: 2
 chapter: 3
+date: 2026-12-10T10:48:50Z
 ---
 Having identified Moral Nihilism as a flawed and dangerous surrender, we can now construct a robust, evidence-based alternative. This alternative is not built on faith, tradition, or subjective preference, but on the observable, verifiable first principles of the natural world. This is the foundation of Moral Naturalism. Moral Naturalism is the ethical view that moral facts are natural facts. It posits that "good" and "bad" are not supernatural concepts or human fictions, but are objective properties of the world that can be studied and understood through empirical inquiry, just like the properties of gravity or cellular biology. The core conclusion of Moral Naturalism is that morality is a real, tangible, and observable phenomenon rooted in the biological and psychological realities of sentient, social beings.
 

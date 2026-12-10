@@ -2,6 +2,7 @@
 title: If evil didn't exist, there would be no good
 part: 2
 chapter: 12
+date: 2026-12-10T10:48:50Z
 ---
 Having established the tools of logic, we can now apply them to one of the deepest questions of moral philosophy: the very nature of "good" and "evil." A common utopian ideal is the desire for a world completely free from evil. However, a rigorous logical and linguistic analysis reveals a profound paradox: the very concept of "good" as a meaningful, positive force is dependent on the existence of its opposite. Without evil, "good" would not be a virtue. It would simply be a state of static, meaningless neutrality, or in other words, it wouldn't be recognizable as the "good" we know. Rather, the term simply wouldn't exist.
 

@@ -2,6 +2,7 @@
 title: Who Gets to Debate. Knowing One’s Limits
 part: 3
 chapter: 9
+date: 2026-12-10T10:48:50Z
 ---
 Debating is no stranger as a concept even to high school students. But as individuals living in society, everyone has the responsibility to do their due diligence when it comes to any topic that may be addressed in political, ethical, and philosophical debates.
 

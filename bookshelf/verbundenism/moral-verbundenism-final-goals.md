@@ -2,6 +2,7 @@
 title: Moral Verbundenism final goals
 part: 2
 chapter: 14
+date: 2026-12-10T10:48:50Z
 ---
 Having journeyed from the biological origins of our moral sense to its application in the most complex dilemmas of our time, we can now articulate the final, ultimate goal of Moral Verbundenism. This philosophy is a tool, not an end in itself. It is a compass and a map, designed to guide humanity towards a more rational, more empathetic, and more prosperous future. Its goals are both practical and integral to societal enlightenment.
 

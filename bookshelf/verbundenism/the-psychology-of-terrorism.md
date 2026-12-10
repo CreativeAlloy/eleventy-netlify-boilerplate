@@ -2,6 +2,7 @@
 title: The psychology of terrorism, cult dynamics and fanatical indoctrination. Why negotiations with terrorists who have abandoned all humanity and reason, is impossible and staggeringly naïve
 part: 2
 chapter: 9
+date: 2026-12-10T10:48:50Z
 ---
 A common failure of well-intentioned but naïve observers is to project their own rational, empathetic worldview onto those who have explicitly abandoned it. They assume that all human actors, even those committing monstrous acts of terrorism, are ultimately operating from a place of reason and are therefore open to negotiation, compromise, and logical persuasion. This is a catastrophic and often fatal error in judgment. To understand why, we must look unflinchingly at the psychology of the terrorist, which is not the psychology of a political opponent, but the psychology of a **cultist**.
 

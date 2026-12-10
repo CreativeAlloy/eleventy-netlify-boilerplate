@@ -2,6 +2,7 @@
 title: "The Finality of the Universe: Uncertain and Irrelevant"
 part: 1
 chapter: 7
+date: 2026-12-10T10:48:50Z
 ---
 The final argument of the nihilist often hinges on the concept of ultimate ends. They point to the eventual death of the Universe as the final "proof" that everything is pointless. However, this argument is flawed in its premises, its logic, and its conclusions.
 

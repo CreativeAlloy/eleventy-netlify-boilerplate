@@ -2,6 +2,7 @@
 title: The hierarchy of societal priorities
 part: 2
 chapter: 10
+date: 2026-12-10T10:48:50Z
 ---
 In a flourishing, peaceful society, all topics of human rights and social progress are worthy of robust and passionate discussion. However, a society that is facing an imminent, existential threat does not have the luxury of treating all issues as equally urgent. Moral Verbundenism, as a reality-based ethical system, recognizes the logical and moral necessity of establishing a hierarchy of societal priorities. This is not an act of diminishing certain issues, but a necessary act of strategic triage to ensure the very survival of the civilization in which those issues can be discussed at all.
 

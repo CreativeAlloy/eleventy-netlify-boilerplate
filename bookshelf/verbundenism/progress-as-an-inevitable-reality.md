@@ -2,6 +2,7 @@
 title: Progress as an Inevitable Reality
 part: 1
 chapter: 9
+date: 2026-12-10T10:48:50Z
 ---
 The final pillar of Existential Verbundenism is not a hope, but a logical conclusion: Progress is an inevitable reality of the human condition. It is the natural, unavoidable consequence of our core nature as conscious, curious beings. Nihilism proposes a universe of stagnation and decay, but this stands in direct opposition to the observable reality of human history and the fundamental engine that drives us. This same principle also annihilates the foundations of anarchism as a political outlook, but this topic will be explored within **Libertism** instead of **Existential Verbundenism** - which represents a political branching of Moral and Existential Verbundenism.
 

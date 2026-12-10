@@ -2,6 +2,7 @@
 title: Objective Reality, Truths, and Meaning
 part: 1
 chapter: 5
+date: 2026-12-10T10:48:50Z
 ---
 Nihilism attempts to defend its position by claiming to be the ultimate arbiter of objectivity. However, when scrutinized with rigorous logic, its claims to objectivity not only falter - they collapse entirely. Verbundenism, in contrast, builds its foundation not on subjective claims, but on the irrefutable, objective conditions of existence itself.
 

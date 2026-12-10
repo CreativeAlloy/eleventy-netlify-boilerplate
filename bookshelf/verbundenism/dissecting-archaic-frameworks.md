@@ -2,6 +2,7 @@
 title: Dissecting Archaic Frameworks
 part: 3
 chapter: 2
+date: 2026-12-10T10:48:50Z
 ---
 History is rich with examples of political systems that are not only atrocious on paper, but have proven to fail miserably in practice as well. Despite this, many people seem to associate progressive values with some of the most demented frameworks that have ever cursed humanity with their existence.
 

@@ -2,6 +2,7 @@
 title: Introduction to State Verbundenism
 part: 3
 chapter: 5
+date: 2026-12-10T10:48:50Z
 ---
 With everything else out of the way, State Verbundenism (or Libertism for short) is a unique political philosophy that selectively integrates core virtues from various political traditions while rejecting their extremist pitfalls. It embraces the idea of a nation with a soul and a government with a purposeful role, which is to nurture dignity, preserve cultural identity, uphold justice, and vigorously defend its people. Libertism champions individual liberty and social progress, but within a framework of national belonging, historical continuity, and shared ethical principles. It is a philosophy of “rooted freedom” – the belief that true liberty flourishes when it is grounded in a secure, meaningful, and protective cultural and national context.
 

@@ -2,6 +2,7 @@
 title: Moral Nihilism as a flawed Rejection of Moral Principles
 part: 2
 chapter: 2
+date: 2026-12-10T10:48:50Z
 ---
 The previous section establishes that the choice to destroy life is a profound violation of logic and a symptom of a disordered worldview. Moral Nihilism is the intellectual catalyst that attempts to provide a philosophical justification for such a destructive impulse. It is the flawed and corrosive argument that gives permission to the "death cults" of the world to act on their darkest desires by claiming that no universal moral principles exist to stop them.
 

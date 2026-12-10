@@ -2,6 +2,7 @@
 title: The Birth of Moral Verbundenism, complementary to Existential Verbundenism and humanity's social nature
 part: 2
 chapter: 4
+date: 2026-12-10T10:48:50Z
 ---
 The principles of Moral Naturalism provide the raw, scientific data. They establish, through empirical evidence, that morality is a real, observable, and evolved phenomenon. From this solid ground, we can now construct a complete and coherent philosophical framework. We can move from the "is" of scientific observation to the "ought" of a functional ethical system. This is the birth of Moral Verbundenism.
 

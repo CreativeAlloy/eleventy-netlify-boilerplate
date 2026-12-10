@@ -2,6 +2,7 @@
 title: Anti-Zionism is Antisemitism. The Jewish State of Israel
 part: 3
 chapter: 4
+date: 2026-12-10T10:48:50Z
 ---
 It takes no investigator to notice the narratives being perpetuated on account of Israel’s right to exist. One of the accusations Israelis unfortunately face on a daily basis is the fallacious, imaginary “distinction” between Zionism and Judaism.
 

@@ -2,6 +2,7 @@
 title: Israel and India as Libertist Paragons. Religion is Not an Enemy to Social Progress
 part: 3
 chapter: 8
+date: 2026-12-10T10:48:50Z
 ---
 While Israel and India are both pluralistic democracies that do not necessarily operate within an explicit Libertist framework, they still represent the Libertist ideal of **social progress in the context of cultural preservation**, proving that even in practice, these two concepts are not mutually exclusive.
 

@@ -2,6 +2,7 @@
 title: The Libertist Framework
 part: 3
 chapter: 6
+date: 2026-12-10T10:48:50Z
 ---
 Libertism takes a deeply principled stance on key sectors of the state. Those are defining the government’s role, exploring healthcare options, cultural practice freedoms, and economic policy.
 

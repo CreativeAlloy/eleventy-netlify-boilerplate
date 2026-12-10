@@ -2,6 +2,7 @@
 title: Nihilism as a Mental Poison
 part: 1
 chapter: 2
+date: 2026-12-10T10:48:50Z
 ---
 The philosophical quest for meaning, while noble, has also led thinkers down dark and destructive paths. The most dangerous of these is nihilism, a philosophy that does not merely question meaning, but actively seeks to annihilate it. It is a mental and societal poison that, once ingested, corrodes the very foundations of morality, purpose, and hope. This poison manifests in two primary forms: moral and existential.
 

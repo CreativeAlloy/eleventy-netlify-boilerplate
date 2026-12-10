@@ -2,6 +2,7 @@
 title: The Search for Meaning
 part: 1
 chapter: 1
+date: 2026-12-10T10:48:50Z
 ---
 ## The Innate Quest: Human Nature and First Answers
 

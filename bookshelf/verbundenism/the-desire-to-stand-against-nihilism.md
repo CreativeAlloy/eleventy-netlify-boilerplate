@@ -2,6 +2,7 @@
 title: "The Desire to Stand Against Nihilism: An Introduction to Verbundenism"
 part: 1
 chapter: 3
+date: 2026-12-10T10:48:50Z
 ---
 ## Existential Horror as the Catalyst for Rebellion
 

@@ -2,6 +2,7 @@
 title: The importance of balance and its maintenance
 part: 2
 chapter: 13
+date: 2026-12-10T10:48:50Z
 ---
 To state that goodness requires the existence of evil is not to endorse or accept evil. It is merely to recognize a fundamental, logical reality. The goal of a moral society is not to achieve an impossible, static utopia of pure good, but to maintain a healthy and life-affirming **balance** between these opposing forces. This balance is an ongoing struggle that requires constant vigilance and courage.
 
