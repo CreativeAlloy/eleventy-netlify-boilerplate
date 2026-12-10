@@ -29,13 +29,13 @@ Cases like these are [far from rare.](https://thewaspalloy.org/posts/meta-why-is
 
 Let me make it crystal clear. If you think "being anti-Israel/anti-Zionist is not the same as being an antisemite," you are being a complete tool that's [Distinction Without a Difference](https://en.wikipedia.org/wiki/Distinction_without_a_difference) logical fallacy:
 
-1. **Major Premise:** [Israel (A) is the Jewish State (B), liberated after millenia of being enslaved.](https://pastebin.com/uTT91J3B)
+1. **Major Premise:** [Israel (A) is the Jewish State (B), liberated after millennia of being enslaved.](https://pastebin.com/uTT91J3B)
 2. **Minor Premise:** You claim to be "anti-Israel (A)."
 3. **Conclusion:** Therefore, you are **anti-Jewish State (B).**
 
 And now for one more syllogism:
 
-1. **Major Premise:** Targeted harrassment towards Jews, their culture and religion, their language, and their ancestral homeland, is antisemitism.
+1. **Major Premise:** Targeted harassment towards Jews, their culture and religion, their language, and their ancestral homeland, is antisemitism.
 2. **Minor Premise:** You are anti-Jewish State.
 3. **Conclusion:** **You are an antisemite.**
 

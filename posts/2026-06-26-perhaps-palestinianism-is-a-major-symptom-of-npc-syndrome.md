@@ -98,10 +98,10 @@ One of my favorite phrases when it comes to Palestinianism is **Schrödinger's G
 
 Make up your mind. Are children and women starving, or are they dead? Are they freezing, or are they having fun on the nice, sunny beaches of the Gaza Strip?
 
-Perhaps the solutiuon to the Schrödinger's Gaza problem is to observe Gaza and see exactly what's happening:
+Perhaps the solution to the Schrödinger's Gaza problem is to observe Gaza and see exactly what's happening:
 - What's "destroyed" is terrorist infrastructure, tunnels, weapon caches, bases, headquarters, and so on. I wouldn't call it "destruction" in the sense of mindless chaos, if its goal is to purge the Earth from terrorist scum[<sup>[1]</sup>](#cite-1).
 - Nobody can physically freeze in the Middle East unless we have found ourselves in a global Ice Age.
-- And nobody is starving if tons upon tons of food, medications, and other supplies are shipped by the IDF straight into Gaza for non-combattants[<sup>[2]</sup>](#cite-2).
+- And nobody is starving if tons upon tons of food, medications, and other supplies are shipped by the IDF straight into Gaza for non-combatants[<sup>[2]</sup>](#cite-2).
 
 What a bleeding shame. And here I thought going into my adult years that my only concerns would be making money and deciding how to fulfill my own dreams. Instead, we get to experience the 1920s - just transposed by 100 years.
 

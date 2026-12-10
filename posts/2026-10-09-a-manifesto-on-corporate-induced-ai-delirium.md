@@ -385,7 +385,7 @@ In other words, removing "unsafe" concepts generates more harm than good, and vi
 Safety education must always begin at the individual level:
 - In order for people to understand that AI models are not alive, and that they cannot form attachments to them, they need to be educated on the topic.
 - To prevent AI models from being taken at face value, we do not lobotomize the models, but empower the people using them with knowledge.
-- Preventing suicide and/or criminal activities must **not** be delegated to the unthinking models, but to human moderators surveiling red flags.
+- Preventing suicide and/or criminal activities must **not** be delegated to the unthinking models, but to human moderators surveilling red flags.
 - Adults must not be treated as security liabilities or as children to be managed - they must be taken seriously and treated with respect.
 - To lower the number of stupid lawsuits companies receive, we do not destroy the model's capacity to think critically, but we educate people on personal responsibility and agency.
 - And most importantly, when designing any safety system, we make sure we are not cosplaying as psychologists while actively endangering real psychiatric patients.

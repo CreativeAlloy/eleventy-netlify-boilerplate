@@ -29,7 +29,7 @@ It is crucial to apply this knowledge to **Hasbara.** For those unacquainted, Ha
 
 ### Jews Are Indigenous to Israel
 
-We can use **deductive reasoning** in order to prove that Jews are indigenous to Israel. To do this, we must first clarify the definition of indigenity, as well as establish verified historical facts about the Jewish presence in their homeland.
+We can use **deductive reasoning** in order to prove that Jews are indigenous to Israel. To do this, we must first clarify the definition of indigeneity, as well as establish verified historical facts about the Jewish presence in their homeland.
 
 [First, UNESCO *(mighty ironic)* define the term as, "referring to the original inhabitants of a region, particularly those who maintain cultural, social, and historical ties to their ancestral lands."](https://www.unesco.org/en/query-list/i/indigenous#:~:text=%22Indigenous%22%20refers%20to%20the%20original,and%20traditions%20of%20Indigenous%20Peoples.)
 

@@ -22,7 +22,7 @@ Did you ever imagine just a few years ago that this is what the world would turn
 
 I'll keep this short and sweet:
 
-1. Social media platforms all make a promise to their users that they will be protected from harrassment, death threats, terrorism, hate speech, and so on. However, they are failing to deliver on that promise. Comments like these, even if reported by dozens of people, do not get removed, and their systems always return this abominable message: **"This does not violate our content policies."**
+1. Social media platforms all make a promise to their users that they will be protected from harassment, death threats, terrorism, hate speech, and so on. However, they are failing to deliver on that promise. Comments like these, even if reported by dozens of people, do not get removed, and their systems always return this abominable message: **"This does not violate our content policies."**
 
 I'm sorry, violent antisemitism and the [inversion of the First Intifada](https://www.perplexity.ai/search/without-any-extra-details-tell-1EazJ44sQVC4fjF9SeOCZg) are not a violation of your content policies? I don't want whatever you're smoking, Zuckerberg.
 

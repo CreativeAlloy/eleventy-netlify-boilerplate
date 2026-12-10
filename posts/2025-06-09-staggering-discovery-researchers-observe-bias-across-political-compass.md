@@ -36,7 +36,7 @@ In recent times, left-wing politics have seen an incredibly concerning rise of c
 
 So, where is the "bias"? The "bias" is any historical fact that supports Israel's right to exist. While history and politics do intersect more often than politics and psychology, the former intersection occurs when politicians reference history to inform their present-day opinion. However, history remains a humanitarian discipline that is separate from politics, which is a branch of philosophy - not history.
 
-Similarly to how rightists label all Pro-LBTQIA+ objective arguments backed by evidence as "left-wing bias," leftists label all Pro-Israel objective arguments backed by evidence as "right-wing bias."
+Similarly to how rightists label all Pro-LGBTQIA+ objective arguments backed by evidence as "left-wing bias," leftists label all Pro-Israel objective arguments backed by evidence as "right-wing bias."
 
 ### The Consequences
 

@@ -30,7 +30,7 @@ Based on the [Eleventy Base Blog](https://github.com/11ty/eleventy-base-blog) re
 * Pre-builds and minifies your HTML too
 * Uses Markdown files for content
 * Uses Nunjucks (or Liquid) templates for layout
-* 100% Javascript framework free
+* 100% JavaScript framework free
 * Continuous Deployment workflow via Netlify
 
 ## Want to try it out now?

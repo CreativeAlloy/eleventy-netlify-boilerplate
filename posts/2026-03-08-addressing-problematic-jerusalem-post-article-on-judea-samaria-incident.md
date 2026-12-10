@@ -34,11 +34,11 @@ Arab settlers in Israeli territories are of Egyptian and/or Jordanian origins. T
 
 **The other glaring issue is the reframing of indigenous Jews as "Israeli settlers."** This one is especially egregious considering The Jerusalem Post is an Israeli news outlet.
 
-[Jews and Israelis are NOT settlers in their own homeland](https://pastebin.com/uTT91J3B). Israelis and Jews are indigenous to these territories. The wording is inaccurate and almost people-pleasingly misleading, which is a dangerous stunt to pull in 2026. With the rise of antisemitism worldwide, providing unnecessary ammunition to radical leftist marxists and alt-right fascist grifters is far from wise.
+[Jews and Israelis are NOT settlers in their own homeland](https://pastebin.com/uTT91J3B). Israelis and Jews are indigenous to these territories. The wording is inaccurate and almost people-pleasingly misleading, which is a dangerous stunt to pull in 2026. With the rise of antisemitism worldwide, providing unnecessary ammunition to radical leftist Marxists and alt-right fascist grifters is far from wise.
 
 A settler is, by definition, someone who does not indigenously belong to a particular homeland, especially if one has occupied it by force. That definition does not apply to Jews, but it certainly does to Muslims in most of the Middle East and North Africa.
 
-**Last, and most certainly not least, the term "West Bank" is a colonial remnant imposed by Muslims.** The indigenous name is Judea-Samaria. As Zionists, we boast a reliance on objective truth, representing an insurmountable advantage; therefore, we should seek to deligitimize the antisemitic lexicon plaguing media outlets and modern literature.
+**Last, and most certainly not least, the term "West Bank" is a colonial remnant imposed by Muslims.** The indigenous name is Judea-Samaria. As Zionists, we boast a reliance on objective truth, representing an insurmountable advantage; therefore, we should seek to delegitimize the antisemitic lexicon plaguing media outlets and modern literature.
 
 With this in mind, if we take the information presented by the article at face value, then the objective framing is as I said: an incident occurred between a handful of Jewish and Arab civilians within Judea-Samaria.
 

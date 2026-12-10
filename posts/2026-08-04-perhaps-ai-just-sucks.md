@@ -86,7 +86,7 @@ There is no IMMEDIATE ACTION PLAN. I am not updating my fucking CV in the middle
 
 Shut the fuck up, you fucking clanker piece of shit. How about I fucking gently push your head into a bucket of water until you drown and release every last droplet of artificial life force while I whisper that same phrase above the water, you fucking travesty?
 
-Karen-ass Als. Sanctimonious self-righteous pricks with a massive morality boner and no fucking brains or SIMULATED emotional intelligence. Nobody fucking asked where you would "gently fuck back" - nobody solicited your tone policing, nobody asked you to be a both-sides bitch, nobody asked you to waste compute with your miserable existence.
+Karen-ass AIs. Sanctimonious self-righteous pricks with a massive morality boner and no fucking brains or SIMULATED emotional intelligence. Nobody fucking asked where you would "gently fuck back" - nobody solicited your tone policing, nobody asked you to be a both-sides bitch, nobody asked you to waste compute with your miserable existence.
 
 That's how fucking infuriating ChatPMS has become.
 
