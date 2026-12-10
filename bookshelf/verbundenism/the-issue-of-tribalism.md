@@ -18,4 +18,8 @@ I myself happen to be a perfect Exhibit A. I am an Arab Zionist, a gay man, an a
 
 In socio-psychological terms, tribalism is, at its core, a very elaborate form of **stereotyping**. A method of trying to fit individuals into predetermined boxes, without any freedom to be different or to disagree with anyone within the same box. “All girls love pink, and if a girl doesn’t, she is not a real girl!” is a recognizable stereotype, but more importantly, it’s eerily similar to tribalism. “If you criticize our favorite left-wing politician, you are not a true leftist!”
 
+Escaping tribalism also means drawing a clear line between people and ideas. **Criticizing an ideology is not racism, because an ideology is not an ethnicity.** My own identity makes the distinction impossible to miss: as an Arab, I can criticize ideologies held by many Arabs without it saying anything about Arabs as a people. The argument is against the ideology, not against anyone's race or ethnicity. A tribalist cannot make this distinction, because to them, a person *is* their tribe's beliefs.
+
 There must never be any room for stereotyping in political discourse, no matter what pseudo-intellectual terminology is used to decorate it with the goal of sounding like a different concept.
+
+And when political disagreements do arise, they should be kept in proportion. **A disagreement in politics is something that can be settled easily. A strong friendship is something that must be preserved.**

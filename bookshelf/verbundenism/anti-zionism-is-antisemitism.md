@@ -16,6 +16,8 @@ Zionism is a nationalist political framework which starts and stops with the exi
 
 Contrary to popular belief, Jews have been ever-present in their homeland ever since the Roman Conquest. The same applies to Bulgaria, Greece, etc. – other nation-states that have historically faced imperialist oppression.
 
+This is also why Jews living in Judea and Samaria are not "settlers" - one cannot settle in one's own homeland. The label conveniently forgets who the actual occupier was: in 1948, Jordan seized the territory, destroyed or expelled its Jewish communities - from the Jewish Quarter of Jerusalem to Gush Etzion - and annexed it in 1950, an annexation that almost no country in the world recognized. Jews returning to the land they were expelled from are not colonizers; they are the reversal of a colonization.
+
 So, why does the West hate a freedom movement, and more importantly, why does the West accuse Israel of being apartheid and racist?
 
 The only logical explanation is the same tribalism that fuels their entire worldview. Because they cannot fathom nuance, and because their peoples have historically not had to suffer from enslavement and Dhimmi status as second-class citizens paying a blood tax to Muslim overlords, they believe that every form of nationalism – even liberation movements – all fall into the same category. Simplified, if you harbor an ounce of healthy patriotism, which is not inherently wrong whatsoever, you are “evil,” and there’s no room for negotiation whatsoever.
@@ -37,6 +39,8 @@ Zionism is not ethnonationalist, because Israel is a pluralistic democracy with 
 Zionism is not racist either. Israel’s demographic makeup is incredibly diverse, comprising multiple minorities. This is not a coincidence, and it directly reflects a government’s ethical stance on minorities’ rights.
 
 An example of a state where dissent is silenced and Islamic superiority is established is the Theocratic State of Saudi Arabia, which represents only one of fifty-seven examples of Islamic states in the world anyway.
+
+This is precisely why Israel must preserve its Jewish character. Only Israel can guarantee the safety of Jews, should anything horrific happen again. If the only Jewish state in the world loses its Jewish character in a quest to cater to everyone else, what of Jews? Which of the fifty-seven Islamic states would consider their interests? None. Israel already upholds equal rights for all of its citizens - but **equality does not require sacrificing one's own limbs until there are none left.**
 
 Romania’s population is ethnically Romanian – with roughly 89% making up the Romanian majority. Bulgaria houses a population that is about 85% Bulgarian. Greece is home to a population comprising 91.6% Greeks. None of these states are “ethnostates,” nor do they have any explicit legislation in the style of Japan related to preserving ethnic purity. For all intents and purposes, they are all pluralistic democracies and nation-states like every other in Europe.
 
