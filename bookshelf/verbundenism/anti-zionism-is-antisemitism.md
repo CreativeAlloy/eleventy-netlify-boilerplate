@@ -36,6 +36,8 @@ Zionism is therefore a liberation movement – nothing more, nothing less. It is
 
 Zionism is not ethnonationalist, because Israel is a pluralistic democracy with a considerable Arab minority making up its population of twelve million people, as well as Arab politicians being present in its government. An example of an ethnonationalist state is Japan, where 98% of the population is ethnically Japanese, and there exists explicit legislation with the goal of preserving Japan’s “ethnic purity.”
 
+Israel's pluralism has limits, as every democracy's does. Section 7A of Basic Law: The Knesset bars any party whose goals include negating Israel's existence as a Jewish and democratic state, inciting racism, or supporting armed struggle against Israel. Its racism clause was enforced against Meir Kahane's Kach party in 1988, and rightly so. Yet its clause on negating Israel as a Jewish state has never kept an anti-Zionist party out of the Knesset – every attempt to disqualify one has been overturned by the Supreme Court. One clause is applied unapologetically when the culprits are Jewish, while another is hardly applied at all. Arab politicians are not the problem. Anti-Zionist politicians are – and the law already says so.
+
 Zionism is not racist either. Israel’s demographic makeup is incredibly diverse, comprising multiple minorities. This is not a coincidence, and it directly reflects a government’s ethical stance on minorities’ rights.
 
 An example of a state where dissent is silenced and Islamic superiority is established is the Theocratic State of Saudi Arabia, which represents only one of fifty-seven examples of Islamic states in the world anyway.
