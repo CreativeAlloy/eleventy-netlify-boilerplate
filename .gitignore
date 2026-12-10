@@ -14,3 +14,4 @@ repomix.xml
 
 # Local Netlify folder
 .netlify
+.indexnow-hashes.json

@@ -63,6 +63,8 @@ module.exports = function (eleventyConfig) {
 
   // Ensure robots.txt is copied to the live site
   eleventyConfig.addPassthroughCopy("robots.txt");
+  // IndexNow key file, which proves to search engines that our submissions are ours
+  eleventyConfig.addPassthroughCopy("a6e01a8aa7c9e28f258a9c19688f5062.txt");
 
   // Configuration API: use eleventyConfig.addLayoutAlias(from, to) to add
   // layout aliases! Say you have a bunch of existing content using

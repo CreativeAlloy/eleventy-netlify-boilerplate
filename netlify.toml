@@ -2,6 +2,10 @@
   publish = "_site"
   command = "eleventy"
 
+# Submits new or changed pages to IndexNow after each production deploy
+[[plugins]]
+  package = "./netlify/plugins/indexnow"
+
 [functions]
   directory = "netlify/functions/"
   node_bundler = "esbuild"
