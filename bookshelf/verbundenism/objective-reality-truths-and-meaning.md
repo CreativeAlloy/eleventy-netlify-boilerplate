@@ -18,6 +18,14 @@ The nihilist often posits that, "Removing all subjectivity leaves the objective 
 
 To truly remove all subjectivity and opinion from the statement "Life is meaningful" or "Life isn't meaningful" is not to negate it. The result is the simple, irrefutable, objective statement: **"Life is."** That is the true lack of opinion and subjective projection. The addition of "meaningless" is an opinion, a subjective layer that nihilism falsely presents as objective fact. In doing so, nihilism exists in constant contradiction with itself, shattering right at its foundation by failing the very standard of objectivity it claims to uphold.
 
+## Disagreement Is Not Doubt
+
+Nihilism is not the only position that confuses the subjective with the objective. A common belief holds that if a question is fiercely debated, then it must not have an objective answer - that disagreement alone is proof of uncertainty. This is false. **A disagreement's existence does not mean that the other side has a point, nor does it mean that a topic is not settled.** Two plus two equals four, no matter how anyone feels about it. Homosexuality is a natural occurrence observed across the animal kingdom, and yet millions of people contest it. Their disagreement does not make it any less true, nor does it grant their objection any legitimacy.
+
+Most disagreements do not exist because reality itself is ambiguous, but because subjective interpretations, beliefs, and convictions generate them. A person who disagrees with objective reality is making an error - not because they disagree with any particular person, but because they disagree with what *is*. Laws, debates, and public opinion can all be shaped by such convictions, but none of them can change material reality.
+
+How, then, does one tell an objective conclusion apart from a stubborn opinion? By how it was reached. An opinion is simply held; an objective conclusion is arrived at - through evidence, learning, and reasoning that anyone can retrace. I have experienced this myself: a few years ago, I stood on the opposite side of a debate I now argue with conviction. My view did not change because my future self dictated it to me, but because I learned how the subject at hand actually worked, deepened my understanding of ontology and epistemology, and studied formal logic at a higher level. That is the mark of objective reasoning: a willingness to update one's knowledge when the evidence demands it, and a conviction that, once the evidence is in, does not bend to anyone's feelings.
+
 ## No Obligation, Only Interconnection
 
 Saying that life is meaningful does not mean that we were *obligated* into existence. We do not "have to" exist - we simply do. And yet, without our existence, the Universe would be meaningless. Not because this would inconvenience anybody, but because that is the raw, ontological reality: an unexperienced Universe is, functionally, no different from a non-existent one.

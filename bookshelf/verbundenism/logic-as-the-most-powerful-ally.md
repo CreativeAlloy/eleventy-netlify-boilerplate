@@ -55,6 +55,8 @@ A logical fallacy is a flaw in the structure of an argument that renders its con
 
 Mastering the identification of these fallacies is like developing an immunity to intellectual poison. It allows a critical thinker to see past the emotional noise and evaluate arguments based on their true, logical merit.
 
+Identifying fallacies in the arguments of others is only half of intellectual self-defense, however. The other half is the **Principle of Charity**: interpreting an opposing argument in its strongest reasonable form before responding to it. A thesis is not an essay, and a single sentence rarely contains every nuance its author intended. To seize on the weakest possible reading of someone's words, or to strip them of their context, is to commit the Strawman fallacy in all but name. Applying the Principle of Charity does not mean agreeing with an argument - it means defeating the argument that was actually made, which is the only victory that carries any weight.
+
 ## Abiding by Objective Ethics
 
 Mastering these logical tools is not an academic game. It is a fundamental moral duty. In order to abide by the principles of objective ethics, we must first be able to perceive reality clearly, stripped of the distortions of propaganda and flawed reasoning. Logic is the clarifying agent that allows us to do this. It is the process by which we take the raw data from our moral sense, test it for soundness and validity, and apply it to the world with confidence and precision. It is the most powerful ally we have in the fight against the chaos of nihilism and the depravity of the death cults.
