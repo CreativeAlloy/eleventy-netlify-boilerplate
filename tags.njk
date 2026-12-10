@@ -1,13 +1,8 @@
 ---
 pagination:
-  data: collections
+  data: collections.newsTags
   size: 1
   alias: tag
-  filter:
-    - all
-    - nav
-    - post
-    - posts
 permalink: /tags/{{ tag }}/
 layout: layouts/base.njk
 eleventyComputed:
@@ -23,7 +18,7 @@ eleventyComputed:
 
 {% include "components/searchbar.njk" %}
 
-{% set postslist = collections[tag] | excludeArchive %}
+{% set postslist = collections.newsTags[tag] %}
 {% include "components/postslist.njk" %}
 
 <nav class="index-nav index-nav-bottom index-nav-bottom-tags">

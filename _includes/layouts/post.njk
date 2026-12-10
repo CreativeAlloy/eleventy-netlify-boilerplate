@@ -4,7 +4,7 @@ section: post
 ---
 
 <nav class="index-nav index-nav-top index-nav-top-articles">
-  {% if archive or (tags and "archive" in tags) %}
+  {% if archive %}
     <a href="{{ '/archives/' | url }}">← Archives Index</a>
   {% else %}
     <a href="{{ '/news/' | url }}">← News Index</a>
@@ -31,12 +31,12 @@ section: post
     <h1>{{ title }}</h1>
     <p>
       <small>
-        <time datetime="{{ page.date | machineDate }}">{{ page.date | readableDate }}</time> by <a href="/authors/{{ author | slug }}/">{{ author }}</a>{% if minuteread %} · ~{{ minuteread }}-minute read{% endif %}
+        <time datetime="{{ page.date | machineDate }}">{{ page.date | readableDate }}</time> by {% if archive %}{{ author }}{% else %}<a href="/authors/{{ author | slug }}/">{{ author }}</a>{% endif %}{% if minuteread %} · ~{{ minuteread }}-minute read{% endif %}
         {% if updated %}
           <br>
           Updated on <time datetime="{{ updated | machineDate }}">{{ updated | readableDate }}</time>
           {%- if updatedauthor %} by
-            {% if updatedauthor == author -%}
+            {% if updatedauthor == author and not archive -%}
               <a href="/authors/{{ updatedauthor | slug }}/">{{ updatedauthor }}</a>
             {%- else -%}
               {{ updatedauthor }}
@@ -70,9 +70,8 @@ section: post
     {% if tags %}
       <p>
       {% for tag in tags %}
-        {%- if tag != "post" -%}
-          {% set tagUrl %}/tags/{{ tag }}/{% endset %}
-          <a href="{{ tagUrl | url }}" rel="tag">{{ tag }}</a>
+        {%- if tag != "post" and tag != "archive" -%}
+          <a href="{{ tag | tagUrl(archive) | url }}" rel="tag">{{ tag }}</a>
         {%- endif -%}
       {% endfor %}
       </p>
@@ -91,7 +90,7 @@ section: post
 </div>
 
 <nav class="index-nav index-nav-bottom">
-  {% if archive or (tags and "archive" in tags) %}
+  {% if archive %}
     <a href="{{ '/archives/' | url }}">← Archives Index</a>
   {% else %}
     <a href="{{ '/news/' | url }}">← News Index</a>

@@ -92,39 +92,32 @@ module.exports = function (eleventyConfig) {
     }, {});
   });
 
-  // Filter to completely exclude Archive posts from News
-  eleventyConfig.addFilter("excludeArchive", posts => {
-    if (!posts || !Array.isArray(posts)) return [];
-    return posts.filter(item => {
-      const tags = (item.data && item.data.tags) || item.tags || [];
-      return !tags.includes("archive");
-    });
-  });
+  // --- Sections: News and Archives ---
+  // A section is defined by the folder an entry lives in, never by its tags:
+  //   posts/*.md    -> News     (/posts/<slug>/,    tags listed under /tags/<tag>/)
+  //   archives/*.md -> Archives (/archives/<slug>/, tags listed under /archives/tags/<tag>/)
+  // Each section has its own collection and its own tag pages, so neither one has to
+  // filter the other out, and a tag link always leads to the section it came from.
+  const NEWS_GLOB = "posts/*.md";
+  const ARCHIVE_GLOB = "archives/*.md";
+  // Folder tags added by posts.json / archives.json: not shown on cards, no tag page.
+  const SECTION_TAGS = ["post", "archive"];
 
-  // Filter to extract exclusively Archive posts
-  eleventyConfig.addFilter("onlyArchive", posts => {
-    if (!posts || !Array.isArray(posts)) return [];
-    return posts.filter(item => {
-      const tags = (item.data && item.data.tags) || item.tags || [];
-      return tags.includes("archive");
-    });
-  });
+  const groupByTag = items => {
+    const map = {};
+    for (const item of items) {
+      for (const tag of item.data.tags || []) {
+        if (SECTION_TAGS.includes(tag)) continue;
+        (map[tag] = map[tag] || []).push(item);
+      }
+    }
+    return map;
+  };
 
-  // Collection for news articles (excluding archive entries)
-  eleventyConfig.addCollection("news", collection => {
-    return collection.getFilteredByTag("post").filter(item => {
-      const tags = item.data.tags || [];
-      return !tags.includes("archive");
-    });
-  });
-
-  // Collection for archive articles
-  eleventyConfig.addCollection("archives", collection => {
-    return collection.getAll().filter(item => {
-      const tags = item.data.tags || [];
-      return tags.includes("archive");
-    });
-  });
+  eleventyConfig.addCollection("news", c => c.getFilteredByGlob(NEWS_GLOB));
+  eleventyConfig.addCollection("archiveEntries", c => c.getFilteredByGlob(ARCHIVE_GLOB));
+  eleventyConfig.addCollection("newsTags", c => groupByTag(c.getFilteredByGlob(NEWS_GLOB)));
+  eleventyConfig.addCollection("archiveTags", c => groupByTag(c.getFilteredByGlob(ARCHIVE_GLOB)));
 
   // --- Custom Table Component ({% twatable %}) ---
   let twatableCounter = 0;
@@ -237,11 +230,16 @@ module.exports = function (eleventyConfig) {
     `.trim();
   });
 
-  // Tags for list cards: hide the internal "post" tag and cap how many are shown
+  // Tags for list cards: hide the section tags ("post", "archive") and cap how many are shown
   eleventyConfig.addFilter("cardTags", (tags, max = 6) => {
-    const visible = (tags || []).filter(t => t !== "post");
+    const visible = (tags || []).filter(t => !SECTION_TAGS.includes(t));
     return { shown: visible.slice(0, max), hidden: Math.max(0, visible.length - max) };
   });
+
+  // Tag page URL for the section a post belongs to: pass the post's `archive` flag
+  eleventyConfig.addFilter("tagUrl", (tag, isArchive) =>
+    isArchive ? `/archives/tags/${tag}/` : `/tags/${tag}/`
+  );
 
   // Date formatting (human readable)
   eleventyConfig.addFilter("readableDate", dateObj => {

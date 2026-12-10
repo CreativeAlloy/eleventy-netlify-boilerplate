@@ -1,0 +1,42 @@
+{#
+  Archives list — the Archives counterpart of postslist.njk.
+  Set `archivelist` to entries from collections.archiveEntries (or one archiveTags group)
+  before including this. Tag links stay inside the Archives (/archives/tags/<tag>/).
+#}
+<section class="posts-list archive-list">
+	{% for entry in archivelist | reverse %}
+		<article data-mode="ARCHIVE"{% if entry.url == page.url %} data-current="current item"{% endif %}>
+			<h3>
+				<a href="{{ entry.url | url }}">{{ entry.data.title or "Untitled" }}</a>
+			</h3>
+			{% if entry.data.summary %}
+				<p>{{ entry.data.summary }}</p>
+			{% endif %}
+			<p>
+				<small>
+					Archived <time datetime="{{ entry.date | machineDate }}">{{ entry.date | readableDate }}</time>
+					by {{ entry.data.author }}
+					{%- if entry.data.minuteread %} · ~{{ entry.data.minuteread }}-minute read{% endif %}
+				</small>
+				{% if entry.data.updated %}
+					<br>
+					<small>
+						Updated on <time datetime="{{ entry.data.updated | machineDate }}">{{ entry.data.updated | readableDate }}</time>
+						{%- if entry.data.updatedauthor %} by {{ entry.data.updatedauthor }}{% endif %}
+					</small>
+				{% endif %}
+			</p>
+			{% set tagsView = entry.data.tags | cardTags(6) %}
+			{% if tagsView.shown | length %}
+				<p>
+					{% for tag in tagsView.shown %}
+						<a href="{{ tag | tagUrl(true) | url }}" rel="tag">{{ tag }}</a>
+					{%- endfor %}
+					{%- if tagsView.hidden %} <a class="tag-more" href="{{ entry.url | url }}" aria-label="+{{ tagsView.hidden }} more tags (opens the entry)">+{{ tagsView.hidden }} more</a>{% endif %}
+				</p>
+			{% endif %}
+		</article>
+	{% else %}
+		<p>Nothing has been archived here yet.</p>
+	{% endfor %}
+</section>

@@ -33,7 +33,6 @@ collections:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Serious Post?", name: "serious", widget: "boolean", default: false, required: false }
       - { label: "Lecture Post?", name: "lecture", widget: "boolean", default: false, required: false }
-      - { label: "Archive Post?", name: "archive", widget: "boolean", default: false, required: false }
       - label: "Publish Date"
         name: "date"
         widget: "datetime"
@@ -67,6 +66,34 @@ collections:
         required: false
         media_folder: "/static/vid"
         public_folder: "/static/vid"
+      - { label: "Body", name: "body", widget: "markdown" }
+  # Archive entries (watchdog lists, legal cases, ...). They live in archives/ and never
+  # appear in the News: archives/archives.json gives them their layout, the
+  # /archives/<slug>/ URL and the Archive theme.
+  - name: "archives"
+    label: "Archive Entry"
+    label_singular: "Archive Entry"
+    folder: "archives"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - label: "Publish Date"
+        name: "date"
+        widget: "datetime"
+        format: "YYYY-MM-DDTHH:mm:ssZ"
+        picker_utc: true
+      - { label: "Author", name: "author", widget: "string", default: "Sufian M′Barki" }
+      - label: "Last Updated (leave empty if never edited)"
+        name: "updated"
+        widget: "datetime"
+        format: "YYYY-MM-DDTHH:mm:ssZ"
+        picker_utc: true
+        required: false
+      - { label: "Updated By", name: "updatedauthor", widget: "string", required: false }
+      - { label: "Minute Read", name: "minuteread", widget: "number", value_type: "int", min: 1, required: false }
+      - { label: "Summary", name: "summary", widget: "text" }
+      - { label: "Tags", name: "tags", widget: "list", default: [] }
       - { label: "Body", name: "body", widget: "markdown" }
   # Our pages e.g. About
   - name: "pages"

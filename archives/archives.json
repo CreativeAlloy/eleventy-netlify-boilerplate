@@ -1,0 +1,9 @@
+{
+  "layout": "layouts/post.njk",
+  "permalink": "/archives/{{ page.fileSlug }}/index.html",
+  "author": "Anonymous",
+  "archive": true,
+  "tags": [
+    "archive"
+  ]
+}

@@ -7,6 +7,6 @@ section: home
 
 <h2 style="margin-top: 3.5rem;">Latest Publications</h2>
 
-{% set postslist = collections.post | excludeArchive %}
+{% set postslist = collections.news %}
 {% set postslistLimit = 5 %}
 {% include "components/postslist.njk" %}

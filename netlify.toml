@@ -6,6 +6,23 @@
   directory = "netlify/functions/"
   node_bundler = "esbuild"
 
+# --- Archives split from News ---
+# Archive entries moved from /posts/ to /archives/, and their tag pages to /archives/tags/.
+[[redirects]]
+  from = "/posts/list-of-shame-those-who-desecrated-october-7th-memorials"
+  to = "/archives/list-of-shame-those-who-desecrated-october-7th-memorials/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/archive/*"
+  to = "/archives/"
+  status = 301
+
+[[redirects]]
+  from = "/tags/watchdog/*"
+  to = "/archives/tags/watchdog/"
+  status = 301
+
 # REDIRECT and HEADERS examples
 
 # Redirect rule example

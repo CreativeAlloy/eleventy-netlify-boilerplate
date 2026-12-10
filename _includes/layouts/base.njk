@@ -5,7 +5,8 @@
 
 	{% set themeClass = "rainbow-theme" %}
 
-	{% if archive or '/tags/archive/' in page.url or '/archives/' in page.url or (tags and "archive" in tags) %}
+	{# Everything in the Archives section sets `archive: true` (archives.json, archives.njk, archive-tags.njk) #}
+	{% if archive or '/archives/' in page.url %}
 		{% set themeClass = "archive-theme" %}
 
 	{% elif serious or '/tags/serious/' in page.url %}

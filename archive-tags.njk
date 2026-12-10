@@ -1,0 +1,27 @@
+---
+pagination:
+  data: collections.archiveTags
+  size: 1
+  alias: tag
+permalink: /archives/tags/{{ tag }}/
+layout: layouts/base.njk
+archive: true
+eleventyComputed:
+  title: "Archived under “{{ tag }}”"
+  metaDescription: "All Archive entries tagged with “{{ tag }}”"
+---
+
+<h1>Archived under “{{ tag }}”</h1>
+
+<nav class="index-nav index-nav-top">
+  <a href="{{ '/archives/' | url }}">← Archives Index</a>
+</nav>
+
+{% include "components/searchbar.njk" %}
+
+{% set archivelist = collections.archiveTags[tag] %}
+{% include "components/archivelist.njk" %}
+
+<nav class="index-nav index-nav-bottom index-nav-bottom-tags">
+  <a href="{{ '/archives/' | url }}">← Archives Index</a>
+</nav>
