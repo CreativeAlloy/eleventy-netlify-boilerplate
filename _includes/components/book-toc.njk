@@ -7,7 +7,7 @@
   {%- for p in bookData.parts %}
   <section class="book-toc-part">
     <h3 class="book-toc-part-title">
-      <span class="book-toc-part-num">Part {{ p.number | roman }}</span>
+      <span class="book-toc-part-num">Chapter {{ p.number | roman }}</span>
       {{ p.title }}{% if p.subtitle %} <small>({{ p.subtitle }})</small>{% endif %}
     </h3>
     <ol class="book-toc-chapters">

@@ -152,8 +152,8 @@
     const atEnd = view >= views - 1 && !nextUrl;
     [turnPrev, stepPrev].forEach(b => { b.disabled = atStart; });
     [turnNext, stepNext].forEach(b => { b.disabled = atEnd; });
-    turnPrev.setAttribute('aria-label', view === 0 && prevUrl ? 'Previous chapter' : 'Previous page');
-    turnNext.setAttribute('aria-label', view >= views - 1 && nextUrl ? 'Next chapter' : 'Next page');
+    turnPrev.setAttribute('aria-label', view === 0 && prevUrl ? 'Previous section' : 'Previous page');
+    turnNext.setAttribute('aria-label', view >= views - 1 && nextUrl ? 'Next section' : 'Next page');
 
     saveBookmark(current);
   }

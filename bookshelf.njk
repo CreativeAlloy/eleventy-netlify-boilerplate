@@ -28,7 +28,7 @@ eleventyNavigation:
       {%- if b.subtitle %}<p class="book-subtitle">{{ b.subtitle }}</p>{% endif %}
       <p class="book-byline">by {{ b.author }}</p>
       <p class="shelf-book-desc">{{ b.description }}</p>
-      <p class="shelf-book-meta">{{ b.parts | length }} parts{% if firstChapter %} · <a href="{{ firstChapter.url }}">Start reading</a>{% endif %}</p>
+      <p class="shelf-book-meta">{{ b.parts | length }} chapters{% if firstChapter %} · <a href="{{ firstChapter.url }}">Start reading</a>{% endif %}</p>
     </article>
     {%- endfor %}
   </div>

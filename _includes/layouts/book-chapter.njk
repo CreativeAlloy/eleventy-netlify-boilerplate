@@ -23,7 +23,7 @@ section: bookshelf
 
   <nav class="book-topbar" aria-label="Book">
     <a class="book-back" href="/bookshelf/{{ book }}/">← {{ bookData.title }}</a>
-    <span class="book-where">Part {{ part | roman }} · {% if chapter > 0 %}Chapter {{ chapter }}{% else %}Opening{% endif %}</span>
+    <span class="book-where">Chapter {{ part | roman }} · {% if chapter > 0 %}Section {{ chapter }}{% else %}Opening{% endif %}</span>
     <button type="button" class="book-btn book-contents-open" aria-haspopup="dialog" aria-controls="book-contents">Contents</button>
   </nav>
 
@@ -38,12 +38,12 @@ section: bookshelf
           {%- if chapter == 0 and partData.cover %}
           <figure class="book-part-cover">
             <img src="{{ partData.cover }}" width="896" height="1280"
-              alt="Cover of Part {{ part | roman }}: {{ partData.title }}">
+              alt="Cover of Chapter {{ part | roman }}: {{ partData.title }}">
           </figure>
           {%- endif %}
           <header class="book-chapter-head" id="{{ chapterAnchor }}">
             <p class="book-eyebrow">
-              Part {{ part | roman }} · {{ partData.title }}{% if chapter > 0 %} · Chapter {{ chapter }}{% endif %}
+              Chapter {{ part | roman }} · {{ partData.title }}{% if chapter > 0 %} · Section {{ chapter }}{% endif %}
             </p>
             <h1>{{ title }}</h1>
             {#- Same front matter keys as news posts: `date` (published) and `updated` -#}
@@ -62,13 +62,13 @@ section: bookshelf
             <p class="book-chapter-end-mark" aria-hidden="true">❦</p>
             {%- if around.next %}
             <p>
-              {%- if around.next.data.part != part %}End of Part {{ part | roman }}. {% endif -%}
+              {%- if around.next.data.part != part %}End of Chapter {{ part | roman }}. {% endif -%}
               Next: <a href="{{ around.next.url }}" class="book-next-link">{{ around.next.data.title }}</a>
             </p>
             {%- else %}
             <p>End of <em>{{ bookData.title }}</em>.</p>
             {%- endif %}
-            <p><a href="#comments" class="book-discuss-link">Discuss this chapter</a></p>
+            <p><a href="#comments" class="book-discuss-link">Discuss this section</a></p>
           </footer>
         </article>
       </div>
