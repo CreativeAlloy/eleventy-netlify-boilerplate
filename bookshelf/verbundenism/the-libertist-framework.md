@@ -4,7 +4,7 @@ part: 3
 chapter: 6
 date: 2026-12-10T10:48:50Z
 ---
-Libertism takes a deeply principled stance on key sectors of the state. Those are defining the government’s role, exploring healthcare options, cultural practice freedoms, and economic policy.
+Libertism takes a deeply principled stance on key sectors of the state. These are the government’s role, healthcare, cultural freedoms, and economic policy.
 
 In this context, the government's primary role is to ensure safety, justice, and order through law enforcement, a functioning legal system, and protection against threats like domestic and international terrorism, crimes, and violence. This balances the need for security with the protection of individual freedom by preventing overreach.
 
@@ -12,7 +12,7 @@ Libertism also holds a firm principle regarding legislation itself: **the existe
 
 From this principle follows the question of accountability. Tools are neutral: knives do not exist as tools for killing the innocent, even though some people use them for that. Responsibility lies with the person who uses a tool, not with the tool, and the law should punish the act and the actor rather than the instrument. Likewise, people possess the autonomy to do almost anything, but autonomy does not automatically justify every act. An act can be entirely autonomous and still be unreasonable or harmful - and it is the act that must answer to the law.
 
-Access to basic healthcare is a fundamental right. Support for systems that provide affordable healthcare for all, especially for essential services and emergencies, without creating undue financial burdens, nor unrealistic promises for a completely free healthcare system. A balance between public and private options is preferred to maintain accessibility, innovation, efficiency, and quality of care – meaning that hospitals, laboratories, and health clinics can be private or state-owned. This ensures that everyone has access to essential healthcare while preserving individual choice and promoting a competitive healthcare market.
+Access to basic healthcare is a fundamental right. Libertism supports systems that provide affordable healthcare for all, especially for essential services and emergencies, without creating undue financial burdens or making unrealistic promises of a completely free healthcare system. A balance between public and private options is preferred to maintain accessibility, innovation, efficiency, and quality of care – meaning that hospitals, laboratories, and health clinics can be private or state-owned. This ensures that everyone has access to essential healthcare while preserving individual choice and promoting a competitive healthcare market.
 
 Cultural diversity and traditions are valuable, but cultural practices must respect universal human rights. Traditions that restrict women, persecute LGBTQIA+ individuals, impose rigid family structures, or perpetuate harmful norms are opposed. Cultures should evolve to preserve their uniqueness while embracing progress and positive values.
 

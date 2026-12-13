@@ -4,7 +4,7 @@ part: 3
 chapter: 1
 date: 2026-12-10T10:48:50Z
 ---
-Aristotle’s axiom on human nature holds true across the board. However, it does not mean that all forms of politics are a sound manifestation of socialization. A significant problem in modern society, most easily observed in Western communities as of writing this, is tribalism – which can be briefly described as a framework rooted in an “us vs. them” mentality, where each “tribe” comes prepackaged with specific values and beliefs, rather than those values and beliefs existing independently of politics.
+Aristotle’s axiom on human nature holds true across the board. However, it does not mean that all forms of politics are a sound manifestation of socialization. A significant problem in modern society, most easily observed in Western communities at the time of writing, is tribalism – which can be briefly described as a framework rooted in an “us vs. them” mentality, where each “tribe” comes prepackaged with specific values and beliefs, rather than those values and beliefs existing independently of politics.
 
 One especially relevant example is the conflation of progressive values with Communism, considering the latter is anything but progressive. In a tribalist framework, if you identify as a leftist, you must therefore hate every single value not associated with the tribe in question, and you must identify with every value the tribe believes in. Criticizing a left-wing politician must therefore mean you are a rightist, or holding a single belief associated with right-wing politics must mean you are not a “true” leftist.
 
