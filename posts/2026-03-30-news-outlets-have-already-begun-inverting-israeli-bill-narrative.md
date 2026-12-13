@@ -26,15 +26,15 @@ The Jerusalem Post, [while not perfect](https://thewaspalloy.netlify.app/posts/a
 
 But PBS were quirkier and more subversive: ["Israel's parliament approves death penalty for Palestinians convicted of murdering Israelis."](https://www.pbs.org/newshour/world/israels-parliament-approves-death-penalty-for-palestinians-convicted-of-murdering-israelis)
 
-Do you notice the difference? Forget about [the non-existent "Palestinian" identity](https://pastebin.com/uTT91J3B) and imagine their headline said "Arabs" instead. If one were to believe the PBS' framing of the event, they would also be misled into believing that any Arab who has ever murdered an Israeli can now be legally executed in Israel.
+Do you notice the difference? Forget about [the non-existent "Palestinian" identity](https://pastebin.com/uTT91J3B) and imagine their headline said "Arabs" instead. If one were to believe PBS's framing of the event, they would also be misled into believing that any Arab who has ever murdered an Israeli can now be legally executed in Israel.
 
-I myself am Arab. Let's say, for example, that I am a criminal, and I murder an Israeli in a domestic incident. In PBS' framework, I would be sentenced to death. But in reality, that isn't the case, because I am not a terrorist, and I am not associated with terrorist organizations. Even if I murder an Israeli, I would be sentenced to prison - like any murderer - and not to death.
+I myself am Arab. Let's say, for example, that I am a criminal, and I murder an Israeli in a domestic incident. In PBS's framework, I would be sentenced to death. But in reality, that isn't the case, because I am not a terrorist, and I am not associated with terrorist organizations. Even if I murdered an Israeli, I would be sentenced to prison - like any murderer - and not to death.
 
 Let us please take a look at the definition of International Terrorism, [as emphasized by the FBI in the United States](https://www.fbi.gov/investigate/terrorism):
 
 **International terrorism:** Violent, criminal acts committed by individuals and/or groups who are inspired by, or associated with, designated foreign terrorist organizations or nations (state-sponsored).
 
-Convicts of the aforementioned offenses are those set to receive the death penalty, not any Arab who ever murders an Israeli. A murderer is not necessarily a terrorist. A criminal convicted of mass murder is not necessarily a terrorist. But a member of Hamas who has killed hundreds of Israelis, and has been paid a Pay-For-Slay Tax by the PA? That is a terrorist.
+Those convicted of the aforementioned offenses are the ones set to receive the death penalty, not any Arab who ever murders an Israeli. A murderer is not necessarily a terrorist. A criminal convicted of mass murder is not necessarily a terrorist. But a member of Hamas who has killed hundreds of Israelis, and has been paid a Pay-For-Slay Tax by the PA? That is a terrorist.
 
 ## Understanding Terrorist Indoctrination
 
@@ -50,13 +50,13 @@ Forcing a terrorist through cult deprogramming therapy is already impossible. Ad
 
 Cult deprogramming therapy only works on willing participants whose indoctrination started later in their life, such as late teenagerhood, early adulthood, or further into adulthood. The underlying problem is significantly different and easier to treat, because a major portion of the patient's life has been spent in reality itself. Terrorists, on the other hand, have been living and breathing from childhood to be martyrs for a radical cause, [and have been violently punished with electric cables for not obeying their masters](https://share.google/aimode/SZKaMhSLNoCmKk5I3).
 
-Mosab Hassan Yousef has been able to revert the Islamic indoctrination and become a staunch Zionist and Hasbara advocate for Israel because he never personally crossed the psychological event horizon of murdering innocent Israelis, and has purposefully converted to Christianity as part of his mental purification process. Had he crossed it, his recovery would have been unattainable.
+Mosab Hassan Yousef has been able to reverse the Islamic indoctrination and become a staunch Zionist and Hasbara advocate for Israel because he never personally crossed the psychological event horizon of murdering innocent Israelis, and has purposefully converted to Christianity as part of his mental purification process. Had he crossed it, his recovery would have been unattainable.
 
 **Death penalties for terrorists are necessary worldwide.** The only part that matters is that caution be exercised when it comes to defining terrorism. In Israel's case, terrorists are members of Hamas, PIJ, PA, PLO, and so on, which matches the definition of International Terrorism I cited above.
 
 **P.S.** The law is not limited to any ethnicity. Any terrorist, regardless of race, is subject to this bill. It even theoretically applies to Israelis. This means that if you are Israeli and you commit acts of terrorism on the territories of Israel, you get the death penalty. No more will terrorists kill our innocent children, and then eat 3-course meals in Israeli prisons. They get what their hands did to Israelis.
 
-'Tis but a simple deductive syllogism - and the study of critical thinking in logic is essential before participating in any geopolitical debate. Let's take an example individual named Hugo Samberg (Jewish, Israeli), and Faisal Al-Harbi (Arab, Yemeni).
+'Tis but a simple deductive syllogism - and the study of critical thinking in logic is essential before participating in any geopolitical debate. Let's take two example individuals: Hugo Samberg (Jewish, Israeli) and Faisal Al-Harbi (Arab, Yemeni).
 
 **Premise A:** Any terrorist, regardless of race, is subject to the death penalty bill.\
 **Premise B:** Hugo Samberg is a terrorist, and he is ethnically Jewish, from Israel.\

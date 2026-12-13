@@ -27,7 +27,7 @@ Cases like these are [far from rare.](https://thewaspalloy.org/posts/meta-why-is
 
 ## "Anti-Zionism" Is Antisemitism
 
-Let me make it crystal clear. If you think "being anti-Israel/anti-Zionist is not the same as being an antisemite," you are being a complete tool that's [Distinction Without a Difference](https://en.wikipedia.org/wiki/Distinction_without_a_difference) logical fallacy:
+Let me make it crystal clear. If you think "being anti-Israel/anti-Zionist is not the same as being an antisemite," you are being a complete tool committing the [Distinction Without a Difference](https://en.wikipedia.org/wiki/Distinction_without_a_difference) logical fallacy:
 
 1. **Major Premise:** [Israel (A) is the Jewish State (B), liberated after millennia of being enslaved.](https://pastebin.com/uTT91J3B)
 2. **Minor Premise:** You claim to be "anti-Israel (A)."
@@ -59,6 +59,6 @@ Companies are not monopolies, and Meta is most certainly next on my radar. Unacc
 
 **Get a load of this.**
 
-As long as people like me exist, and as long as Instagram and Facebook keep housing violent antisemitic content and *protecting* the users posting it, no organization can afford standing by idly while facing our legal threats. **Jews are not alone.**
+As long as people like me exist, and as long as Instagram and Facebook keep housing violent antisemitic content and *protecting* the users posting it, no organization can afford to stand by idly while facing our legal threats. **Jews are not alone.**
 
 ***Sufian M'Barki***

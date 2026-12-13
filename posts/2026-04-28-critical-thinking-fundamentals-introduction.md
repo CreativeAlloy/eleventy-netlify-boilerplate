@@ -27,7 +27,7 @@ In philosophical discourse, care must be taken to ensure every argument is suppo
 
 [Logic is the study of reasoning.](https://en.wikipedia.org/wiki/Logic) This discipline includes both a formal and an informal branch. Both branches will be explored together in the Critical Thinking Fundamentals series. **In any case, the overarching truth about logic is that it aims to teach the principles of sound reasoning.**
 
-Sound reasoning is essential across the humanities, as it determines one's credibility, which can in turn affect society on various scales - whether small or large. This is why every student of humanitarian disciplines - politicians, journalists, historians, philosophers, etc. must familiarize themselves with the concept of sound reasoning.
+Sound reasoning is essential across the humanities, as it determines one's credibility, which can in turn affect society on various scales - whether small or large. This is why every student of humanities disciplines - politicians, journalists, historians, philosophers, etc. must familiarize themselves with the concept of sound reasoning.
 
 [In a world increasingly plagued by idiotic takes on Israel](https://thewaspalloy.org/posts/debunking-%22talmud%22-antisemitic-lies/), there is no better time and place than right here and now to get started.
 

@@ -32,12 +32,12 @@ For your dedication, you shall receive a cookie: 🍪🇮🇱
 
 {% endcomment %}
 
-When it comes to the situation in the Middle East, countless possibilities have already been entertained and even attempted unsuccessfully. I believe that this prompts a much more ethically and logically rigorous proposal that carries the lowest overall risk - significantly less room for failure ascertained by adequate threat management, international cooperation and logistical relief, medical and psychotherapeutic countermeasures, verified historical precedent, and the standing of surrounding nation-states on the matter.
+When it comes to the situation in the Middle East, countless possibilities have already been entertained and even attempted unsuccessfully. I believe that this prompts a much more ethically and logically rigorous proposal that carries the lowest overall risk - significantly less room for failure ensured by adequate threat management, international cooperation and logistical relief, medical and psychotherapeutic countermeasures, verified historical precedent, and the standing of surrounding nation-states on the matter.
 
 To understand the feasibility and soundness of this proposal, as well as the exhaustive justification in favor of said proposal, we must first take a look at Israel's history.
 
 ## The British Mandate of Palestine
-Following the events of World War I, Great Britain conquered a piece of the former Ottoman Empire, which it mandated for a couple of decades.
+Following the events of World War I, Great Britain conquered a piece of the former Ottoman Empire, which it administered under a mandate for a couple of decades.
 
 A mandate is a temporary legislative structure which exists to decide the future of the territories it currently governs. Despite this, the British Mandate of Palestine did not function as a benign entity seeking to make an ethical decision for the fate of the land. Instead, Mandate Palestine functioned as yet another colonial outpost for Great Britain, making life especially difficult for Jews attempting to escape from the global rise of antisemitism, as well as the Shoah during World War II. This is to say that the British Mandate was proactively getting in the way of Jews from the Diaspora re-entering their ancestral homeland of Israel, despite the presence of Arab, Ottoman Turkic, and Muslim colonizers in general.
 
@@ -49,7 +49,7 @@ This Emirate represented [about **77%** of the territories previously controlled
 
 The local Muslim population was evidently not satisfied with receiving **77%** (a massive chunk) of the British Mandate[<sup>[1]</sup>](#cite-1). They insisted on gaining more territories because of their refusal to co-exist with Jews, as well as their perceived claim to the Land of Zion. It is for this reason that when Arabs who lived in Mandate Palestine were also referred to as "Palestinians" during that period, they openly rejected the label because "Palestinian" meant "Israeli" or "a person of the Jewish homeland."
 
-The explanation is simple. [The term "Palestine" (or "Syria-Palæstina") was invented by the Roman Empire who had colonized Israel and Judah at the time of its existence.](https://www.perplexity.ai/search/e3d6d3a4-e9f5-41c9-bdfa-524ef9bf64c3) After the Jewish Bar Kokhba Revolt in 132-136 CE, which attempted to liberate the Jewish homeland from the Romans, Emperor Hadrian renamed the entire region to "Syria-Palæstina".
+The explanation is simple. [The term "Palestine" (or "Syria-Palæstina") was invented by the Roman Empire which had colonized Israel and Judah at the time of its existence.](https://www.perplexity.ai/search/e3d6d3a4-e9f5-41c9-bdfa-524ef9bf64c3) After the Jewish Bar Kokhba Revolt in 132-136 CE, which attempted to liberate the Jewish homeland from the Romans, Emperor Hadrian renamed the entire region "Syria-Palæstina".
 
 This replaced an ethnically Jewish name (Judæa, "Land of the Jews/Judah") with a geographic term linked to the Philistines (Palæstina), Israel's ancient coastal enemies, who no longer existed as a distinct polity. [My historical research into the indigenous name of Azzah](https://thewaspalloy.org/posts/the-indigenous-name-of-the-city-of-gaza/) provides extra details on the matter, which could not be more relevant:
 
@@ -102,13 +102,13 @@ In July 2000, Israeli Prime Minister Ehud Barak convened with US President Bill 
 - A sovereign capital in Arab neighborhoods of East Jerusalem.
 - Complete administrative control over 100% of Azzah.
 - Custodianship over religious sites on the Temple Mount.
-- An international multi-billion compensation mechanism for refugees.
+- An international multi-billion-dollar compensation mechanism for refugees.
 
 The Israeli Prime Minister was ready to delegate a massive chunk of Israeli territory directly to Arab leadership in an attempt to establish regional peace.
 
 Unfortunately, Yasser Arafat not only rejected the offer outright without presenting a counter-proposal, but he returned to Ramallah and launched the **Second Intifada** - a **pre-planned, coordinated campaign of suicide bombings, bus bombings, and civilian café massacres** executed by Hamas, Palestinian Islamic Jihad, and Fatah-affiliated militias. President Clinton later placed the failure of the summit explicitly and squarely on Arafat.
 
-The events in July 2000 reveal that Arab leaders have never been interested in any solutions that involve Israel's continued existence, as well as the existence of coordinated terrorist massacres ready to be deployed if their absurdities are not satisfied.
+The events in July 2000 reveal that Arab leaders have never been interested in any solutions that involve Israel's continued existence, as well as the existence of coordinated terrorist massacres ready to be deployed if their absurd demands are not met.
 
 ### The 2001 Taba Summit & The Clinton Parameters
 Despite the raging wave of terror attacks against Israeli civilians, Israeli negotiators met again with Arab leadership at Taba in January 2001 to exhaust every diplomatic avenue. Following the Clinton Parameters, Israel offered to expand the proposed land concessions to roughly **94% to 96%** of Judea-Samaria, alongside dedicated 1-to-1 territorial swaps. 
@@ -163,7 +163,7 @@ According to the **Montevideo Convention on the Rights and Duties of States (193
 
 If the United Nations, who serve as Jihadi proxies anyway[<sup>[4]</sup>](#cite-4), intend to entertain and execute this idea at any point, then they must answer several uncomfortable questions:
 - If they are willing to recognize "Palestinian statehood" when the required infrastructure, logistics, and ethical legislative justification are completely absent, why does the State of Taiwan remain in perpetual ambiguity? Wherein lies the problem of Taiwanese statehood? The answer must be detailed *(read: there is no answer, it's just posturing and bias)*.
-- What have the United Nations done to address the verified atrocities committed by a large portion of its members?
+- What have the United Nations done to address the verified atrocities committed by a large portion of their members?
 - What are the United Nations' plans to address the tensions between Northern Ireland and the United Kingdom? What is the context, and what solution can be proposed?
 
 The case couldn't be any clearer. Pretense, people-pleasing, populism, and moral circle-jerking are prioritized in order to please a portion of the population to remain in power. There is no consideration behind the ludicrous idea of "recognizing Palestinian statehood."
@@ -171,7 +171,7 @@ The case couldn't be any clearer. Pretense, people-pleasing, populism, and moral
 ### The Fatal Flaw of the "Emirates" Alternative
 Certain political analysts have shared alternative proposals, such as dividing the population into localized "emirates" governed by prominent local Arab clans and tribal families. 
 
-While superficially pragmatic, this approach unfortunately only trades centralized terror for feudal warlordism. Nothing guarantees that these families won't harass Israelis, launch terror attacks and ambushes, or fight for dominion over the territories so one particular clan can establish full control in a similar fashion to Hamas. It would only serve as an incredibly short-term solution that will unfortunately make matters worse in the Middle East. More dangerously, it is the exact moral hazard emphasized throughout this article: this would reward nearly eight decades of violent antizionist terrorism with autonomous political enclaves.
+While superficially pragmatic, this approach unfortunately only trades centralized terror for feudal warlordism. Nothing guarantees that these families won't harass Israelis, launch terror attacks and ambushes, or fight for dominion over the territories so one particular clan can establish full control in a similar fashion to Hamas. It would only serve as an incredibly short-term solution that would unfortunately make matters worse in the Middle East. More dangerously, it is the exact moral hazard emphasized throughout this article: this would reward nearly eight decades of violent antizionist terrorism with autonomous political enclaves.
 
 Lasting peace cannot be achieved by appeasing clan chieftains and facilitating a repeat of history.
 
@@ -198,13 +198,13 @@ For the Mandate to formally launch its administrative and psychotherapeutic init
 3. The primary state sponsors of regional terror - specifically the Iranian regime's Islamic Revolutionary Guard Corps (IRGC), Qatar, and Turkish patronage networks - must have their financial pipelines fully shut down. Cut off from foreign finances, proxy terrorism collapses under its own weight.
 
 ### Multilateral Coalition Security. Counter-Insurgency
-A valid concern often raised regarding long-term stabilization is the threat of low-level guerrilla insurgency and the risk of continuous casualties among Israeli Defense Forces. 
+A valid concern often raised regarding long-term stabilization is the threat of low-level guerrilla insurgency and the risk of continuous casualties among Israel Defense Forces troops. 
 
 It must be explicitly stated that the Jewish Mandate is a multilateral burden-sharing mission, not a unilateral Israeli operation. 
 
 While the State of Israel retains supreme sovereign and legislative authority over its indigenous territory, the physical security, perimeter enforcement, and civil policing within the Mandate are to be conducted in coordination with an Allied Multinational Security Coalition (including willing NATO allies and normalizing regional partners). 
 
-Although foreign governments routinely display reluctance to participate in high-intensity urban warfare against terrorism, global precedent proves they are far more willing to commit troops, logistical assets, and civil specialists to post-combat peacekeeping and institutional rehabilitation once the primary terror apparatus has been neutralized. Israel will not and must not shoulder the human, logistical, financial, nor operational burden alone.
+Although foreign governments routinely display reluctance to participate in high-intensity urban warfare against terrorism, global precedent proves they are far more willing to commit troops, logistical assets, and civil specialists to post-combat peacekeeping and institutional rehabilitation once the primary terror apparatus has been neutralized. Israel will not and must not shoulder the human, logistical, financial, or operational burden alone.
 
 ### Cult Deprogramming Psychotherapy
 To dismantle a generational conflict rooted in ideological extremism, the problem must first be diagnosed with absolute clinical precision. The systemic refusal of peaceful coexistence among factions in Judea-Samaria and Azzah is not merely a conventional political dispute over borders or civil administration. It is evidently the direct psychological manifestation of a closed, totalitarian ideological system - **an institutionalized death cult.**
@@ -236,7 +236,7 @@ Finally, this psychological rehabilitation of the population cannot be carried o
 Cult Deprogramming Psychotherapy treats violent extremism not as an unchangeable identity, but as a severe, treatable form of psychological abuse inflicted by totalitarian leadership upon a captive populace. By healing the mind and eradicating the ideological poison at its structural root, the Jewish Mandate could establish the only viable moral and psychological foundation for enduring peace.
 
 ## Future Israeli Reclamation of Territories
-Because both Jordan and Egypt have completely abandoned any territorial claims over Judea-Samaria and Azzah, this leaves Israel with an elegant path forward.
+Since both Jordan and Egypt have completely abandoned any territorial claims over Judea-Samaria and Azzah, Israel is left with an elegant path forward.
 
 As established at the beginning of this article, a mandate's existence is merely temporary, acting as a territorial stabilizer. Once the initiative of the Jewish Mandate has been fully realized following decades of hard work, Israel can (and should) retrieve the territories for itself as part of the Jewish State of Israel, disbanding the Jewish Mandate and finally liberating all sovereign Jewish territories from foreign oppression.
 
@@ -244,9 +244,9 @@ As established at the beginning of this article, a mandate's existence is merely
 The concept might prompt readers to ask: "What about the millions of Arabs who live in these territories, even if psychologically deprogrammed from cult hatred?"
 
 Several realities arise in response to this concern:
-1. In the beginning, especially after the establishment of the Jewish Mandate, the likelihood of a big group of Arabs leaving Judea-Samaria and Azzah via established corridors and checkpoints is high, as precedented by the events in 1948, where Arabs left Israel due to their refusal to live alongside Jews. This isn't a "hope" but a prediction based on behavioral patterns, albeit a convenient one in this case.
+1. In the beginning, especially after the establishment of the Jewish Mandate, the likelihood of a big group of Arabs leaving Judea-Samaria and Azzah via established corridors and checkpoints is high, as the events of 1948 suggest, when Arabs left Israel due to their refusal to live alongside Jews. This isn't a "hope" but a prediction based on behavioral patterns, albeit a convenient one in this case.
 2. The Jewish Mandate's State-Sponsored Cult Deprogramming Psychotherapy is to be applied to residents of the would-be Jewish Mandate. All Arabs who choose to stay for any reason will receive proper care and integration into modern, healthy society.
-3. A natural consequence of nurturing ambition and pro-social existence is the rise of individual desires. Some Arabs might dream of moving to Greece, others to France, others to Germany. This could be facilitated by NATO-backed humanitarian corridors to ensure this smooth transition.
+3. A natural consequence of nurturing ambition and pro-social existence is the rise of individual desires. Some Arabs might dream of moving to Greece, others to France, others to Germany. This could be facilitated by NATO-backed humanitarian corridors to ensure a smooth transition.
 4. Following these events, the remaining Arabs who choose to stay in Israel and become Israeli citizens would likely not skew the nation's demographic character in a meaningful way.
 
 The most important part is that the acquisition of Judea-Samaria and Azzah as secure, sovereign Israeli territories means the Israeli government will be able to replace the terrorist infrastructure with thriving civilian communities, ultimately rendering the state capable of accepting more Jewish refugees from the Diaspora, or simply Jews making Aliyah.

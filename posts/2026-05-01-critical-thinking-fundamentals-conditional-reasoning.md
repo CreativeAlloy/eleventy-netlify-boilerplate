@@ -25,7 +25,7 @@ There exists another type of argumentation in the realm of critical thinking - *
 
 ## Defining Conditional Reasoning
 
-Conditional reasoning is the logic of dependency. This type of logic deals with how one established truth triggers the truthfulness of another statement.
+Conditional reasoning is the logic of dependency. This type of logic deals with how one established truth triggers the truth of another statement.
 
 A conditional statement comprises two parts:
 - **The Antecedent:** Representing the condition itself (the "if").
@@ -46,7 +46,7 @@ A Material Implication looks like this:
 
 The reason this is important is that there is a crucial axiom to remember about Modus Ponens: **the falsity of a particular antecedent does not necessarily lead to the falsity of the consequent.** Attempting to confirm the falsity of $Q$ based on the falsity of $P$ alone is known as the **Fallacy of Denying the Antecedent.**
 
-If the weather is sunny, it does not strictly mean the ground is not wet. A garden hose or a fire hydrant could easily make the ground wet. **Not-$P$ does not lead to Not-$Q$, because the truthfulness of $Q$ does not depend on the truthfulness of $P$.**
+If the weather is sunny, it does not strictly mean the ground is not wet. A garden hose or a fire hydrant could easily make the ground wet. **Not-$P$ does not lead to Not-$Q$, because the truth of $Q$ does not depend on the truth of $P$.**
 
 The only exception to this axiom is when the relationship between the prerequisite and the consequent is equivalent, going both ways.
 
@@ -118,7 +118,7 @@ Let us explore the Fallacy of Denying the Antecedent in this particular case. An
 2. **Minor Premise:** Julian is not eligible to serve in the IDF ($P$ is false).
 3. **Conclusion:** Therefore, Julian is mentally unstable ($Q$ is false).
 
-That is a [Non-Sequitur](https://dictionary.cambridge.org/dictionary/english/non-sequitur) - Julian may not be eligible to serve the IDF, but that does not strictly mean his ineligibility is caused by mental instability. Ineligibility for military service can have many different causes - chronic diseases (such as [Mediterranean Fever](https://en.wikipedia.org/wiki/Familial_Mediterranean_fever)), chronic obesity, physical injuries, disabilities, and more. From this syllogism alone, all we know for sure is that Julian is ineligible, and claiming it must be because of mental instability is an **assumption with no evidence.**
+That is a [Non-Sequitur](https://dictionary.cambridge.org/dictionary/english/non-sequitur) - Julian may not be eligible to serve in the IDF, but that does not strictly mean his ineligibility is caused by mental instability. Ineligibility for military service can have many different causes - chronic diseases (such as [Mediterranean Fever](https://en.wikipedia.org/wiki/Familial_Mediterranean_fever)), chronic obesity, physical injuries, disabilities, and more. From this syllogism alone, all we know for sure is that Julian is ineligible, and claiming it must be because of mental instability is an **assumption with no evidence.**
 
 ## Moving Forward
 Both categorical and conditional reasoning are major pillars of critical thinking. Understanding them is required in all philosophical and geopolitical discourse.

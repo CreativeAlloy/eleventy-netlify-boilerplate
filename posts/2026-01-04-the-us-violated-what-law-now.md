@@ -45,7 +45,7 @@ An International Law was violated? Which one? And more importantly, who is this 
 
 China's invasion of Taiwan **will** be a violation of international law, because they are attacking a sovereign state that **they** have been oppressing for a long time, and to which **they** pose a threat. So for all intents and purposes, if they state anything under the guise of "sovereign interests" - it is void when the outcome isn't the ethical, logical, or even legally correct thing to do. More importantly, it's completely void if the outcome **won't** be citizens screaming with joy after having their dictator taken away.
 
-US Action: Removed a Narco-Terrorist Dictator who was actively destabilizing the region, starving his people, and posing a direct threat to the US in being an ally of Iran, Russia, China, and North Korea. Outcome: Joy.
+US Action: Removed a Narco-Terrorist Dictator who was actively destabilizing the region, starving his people, and posing a direct threat to the US as an ally of Iran, Russia, China, and North Korea. Outcome: Joy.
 Chinese Threat: Invading a functional democracy (Taiwan) to impose totalitarian control, because of a false equivalence. Outcome: Subjugation.
 
 Simplified, it's okay to capture a terrorist especially if you have a good reason to do so, but it's not okay for a terrorist (China) to invade a territory it wants for itself and subjugate the people.
@@ -54,6 +54,6 @@ So, these Chinese know-it-alls are missing the nuance - a sign of their lack of 
 
 Let's get a few things straight. Sovereignty isn't promised to every nation regardless of what it does. If a state fails to protect its own people - or even worse, terrorizes them, and poses a threat to other states in the region, maybe even the entire world - then under this same "International Law," this state **voids** its sovereignty.
 
-In this case, intervention is a restoration of order. And that intervention was incredibly timely, provided that Persians are revolting and fighting to liberate their own state from the Islamic Regime (Mullahs).
+In this case, intervention is a restoration of order. And that intervention was incredibly timely, given that Persians are revolting and fighting to liberate their own state from the Islamic Regime (Mullahs).
 
 ***Sufian M'Barki***

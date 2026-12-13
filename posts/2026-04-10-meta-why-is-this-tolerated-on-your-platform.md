@@ -32,7 +32,7 @@ The part about Hitler is mostly satire, but in practice, the amount of antisemit
 
 2. This delirious woman is referring to an alleged incident with "Zionist Gangs" from some 40 years ago doing "terrible things" to Arabs. It just so happens that her period of choice coincides with the First Intifada, which was a series of mass terrorist attacks performed **on innocent Jews and Israelis.**
 
-And yes, I asked PerplexityAI to keep it strictly about the time period itself, because AI models regurgitate all the Pisslamist propaganda that exists online. If there's 133 Muslims for every 1 Jew, I think the Muzzie narrative is inevitably going to overpower the truth due to sheer numbers.
+And yes, I asked PerplexityAI to keep it strictly about the time period itself, because AI models regurgitate all the Pisslamist propaganda that exists online. If there are 133 Muslims for every 1 Jew, I think the Muzzie narrative is inevitably going to overpower the truth due to sheer numbers.
 
 Numbers are not the truth. The truth is that which objectively matches reality. It's not subject to numbers, opinions, or allegiances. Social media moderators should learn this.
 

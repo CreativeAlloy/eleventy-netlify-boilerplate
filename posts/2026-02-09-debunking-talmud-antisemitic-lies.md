@@ -37,9 +37,9 @@ Like the quote above states, the Talmud is a Medieval library of rabbinical lega
 
 Recorded debates are, by definition, not religious texts, and should not be treated as such. They are thoughts, and readers can interpret them however they want. As I have mentioned before online, most Jews have never even read it, and those who have read it do not necessarily subscribe to its contents.
 
-The most important point to make is that the original, untranslated Talmud does not even contain the supposed "morally reprehensible" teachings that so many people clutch their pearls about. The parties responsible for this particular antisemitic blood libel are primarily propagandists from Nazi Germany, i.e. fraudster August Rohling writing a deeply mistranslated version called "Der Talmudjude" in German, later adopted by Hitler and his Nazi followers to commit genocide against Jews last century.
+The most important point to make is that the original, untranslated Talmud does not even contain the supposed "morally reprehensible" teachings that so many people clutch their pearls about. The parties responsible for this particular antisemitic blood libel are primarily propagandists from Nazi Germany, e.g. fraudster August Rohling writing a deeply mistranslated version called "Der Talmudjude" in German, later adopted by Hitler and his Nazi followers to commit genocide against Jews last century.
 
-Soviet Russia & Islamist regimes are not innocent either because of their joint effort to eradicate Jews, which has led to the production of the propaganda book known as "The Protocols of The Elders of Zion" among many other atrocities across the 20th and 21st century.
+Soviet Russia & Islamist regimes are not innocent either because of their joint effort to eradicate Jews, which has led to the production of the propaganda book known as "The Protocols of The Elders of Zion" among many other atrocities across the 20th and 21st centuries.
 
 > ## The Slavery Equation
 >
@@ -51,11 +51,11 @@ Soviet Russia & Islamist regimes are not innocent either because of their joint 
 >
 > **The Conclusion:** Claiming "Jews ran the slave trade" is like claiming a man with one penny "runs the global economy." It is a mathematical hallucination.
 
-Part of the propaganda surrounding the infamous Talmud is the alleged "significant participation" of Jews in historical slave trades. However, reputable sources I have linked in the PDF, and will link down below as well, have cited real historical data, confirming that roughly 98.5% of slave owners were Christian European, and only about 1.5% were Jewish. And those 1.5% of Jews represent **only 0.12% of the Western Jewish merchant class *alone***, and a mere 0.012% of the global Jewish population.
+Part of the propaganda surrounding the infamous Talmud is the alleged "significant participation" of Jews in historical slave trades. However, reputable sources I have linked in the PDF, and will link down below as well, have cited real historical data, confirming that roughly 98.5% of slave owners were Christian Europeans, and only about 1.5% were Jewish. And those 1.5% of Jews represent **only 0.12% of the Western Jewish merchant class *alone***, and a mere 0.012% of the global Jewish population.
 
-Following basic arithmetical logic, the conclusion is that **99.988% of Jews never had any sort of participation in slave trade.** The antisemitic claim becomes mathematically *laughable* when you do the calculations. You cannot condemn an entire group of people for the actions of a few isolated individuals. It's a complete slap in the face of justice, and incredibly racist.
+Following basic arithmetical logic, the conclusion is that **99.988% of Jews never had any sort of participation in the slave trade.** The antisemitic claim becomes mathematically *laughable* when you do the calculations. You cannot condemn an entire group of people for the actions of a few isolated individuals. It's a complete slap in the face of justice, and incredibly racist.
 
-To provide a different analogy **for the sake of argument**, this is like positing that one or two Spanish criminals makes **all Spaniards criminals, even if 99.9% of Spaniards don't engage in criminal activity, ever.**
+To provide a different analogy **for the sake of argument**, this is like positing that one or two Spanish criminals make **all Spaniards criminals, even if 99.9% of Spaniards don't engage in criminal activity, ever.**
 
 > ## Does the Talmud actually contain the nefarious things Rohling claimed?
 >
@@ -71,11 +71,11 @@ To provide a different analogy **for the sake of argument**, this is like positi
 
 Propagandists often use a manipulative tactic where they purposefully omit the context of this scenario. First, the fact this question is nothing more than a theoretical legal debate is completely gone in their rhetoric. Secondly, regardless of what the original text even explores, crucial data is completely removed or even rewritten to support a fabricated conclusion - that the Talmud encourages Jews to steal from non-Jews.
 
-In terms of logic, several logical fallacies work in tandem to construct this narrative. **The Strawman Fallacy** is the primary driver, where a non-existing statement is being criticized by antisemites. The debate seeks to argue whether a Jew would be liable if their ox killed a pagan's ox. The strawman, which represents the false caricature of this question, posits that Jews justify and endorse theft from non-Jews.
+In terms of logic, several logical fallacies work in tandem to construct this narrative. **The Strawman Fallacy** is the primary driver, where a non-existent statement is being criticized by antisemites. The debate seeks to argue whether a Jew would be liable if their ox killed a pagan's ox. The strawman, which represents the false caricature of this question, posits that Jews justify and endorse theft from non-Jews.
 
 The second logical fallacy at work is **Uncharitable Interpretation.** In debating, there is a principle where one must assume the most charitable interpretation of the argument or statement their opponent is making. Jumping to the conclusion that Jews encourage theft, when the original question was about a hypothetical scenario where an animal belonging to a Jew kills another animal belonging to a pagan, is textbook uncharitable interpretation. The worst assumption is made for the sake of confirming antisemitic biases.
 
-Not to mention that some of the accusations are straight-up lies. There is nothing about ritual murder, commanding theft, nor killing Christians in the original Talmud. This is pure disinformation.
+Not to mention that some of the accusations are straight-up lies. There is nothing about ritual murder, commanding theft, or killing Christians in the original Talmud. This is pure disinformation.
 
 > ## Why are English and Arabic speakers quoting a 19th-century German book?
 >

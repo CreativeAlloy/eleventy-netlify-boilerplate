@@ -26,7 +26,7 @@ If you don't understand:
 
 **You are the problem.**
 
-With that out of the way, this is a compilation of my rants written while dealing with horrifically useless AI tools. Looking back, I personally believe they are comedy gold, and they might make many of you laugh. Furthermore, as a writer, developer, artist, philosopher, and technician, there's nothing more cathartic than witnessing other people's documented crashouts and empathizing with their piping hot rage, so I would imagine many of you feel the same way.
+With that out of the way, this is a compilation of my rants written while dealing with horrifically useless AI tools. Looking back, I personally believe they are comedy gold, and they might make many of you laugh. Furthermore, for me, as a writer, developer, artist, philosopher, and technician, nothing is more cathartic than witnessing other people's documented crashouts and empathizing with their piping hot rage, so I would imagine many of you feel the same way.
 
 Also, you may notice that, more often than not, the objects of my verbal slapping are specifically Gemini and ChatGPT. Well, there is a very good reason for this - both of them suck in their own way.
 
@@ -62,7 +62,7 @@ Well you helium-sniffer, there fucking aren't. Get a load of this. And fuck &Cha
 
 Okay, and how do you justify duplicating my entire Ko-fi profile onto Fiverr? How do I communicate slot availability across both platforms? How do I synchronize the payment model across both platforms? Does Fiverr require Stripe or PayPal? Does Fiverr have a search bar or a social media interface akin to Reddit? How can Ko-fi and Fiverr coexist without confusing clients as to which platform to use? What is your business strategy for managing both profiles and their independent income streams? I know what it is - you have none. You just spout the bullshit that's popular to say.
 
-LLMs with their vague tech-bro speak thinking their vague ideas mean shit. Let me tell you something. This idea, along many others I have been forced to sift through, are like soap bubbles. Their entire content is a 0.1% thin sheet of soapy water and 99.9% **nothing.** These ideas don't account for the logistics, they don't account for my PDA<sup>1</sup>, and they don't account for the problem at hand: **advertising the Ko-fi page and the service.**
+LLMs with their vague tech-bro speak thinking their vague ideas mean shit. Let me tell you something. This idea and many others I have been forced to sift through are like soap bubbles. Their entire content is a 0.1% thin sheet of soapy water and 99.9% **nothing.** These ideas don't account for the logistics, they don't account for my PDA<sup>1</sup>, and they don't account for the problem at hand: **advertising the Ko-fi page and the service.**
 
 Facebook and Instagram, before you even ask, are private profiles and I don't intend to change that. I don't use Twitter either - don't bother asking. YouTube posts get no views or engagement lol. Discord servers designed for advertising are bot farm mills.
 
@@ -140,9 +140,9 @@ Exact same meaning. You can do more semantic hairsplitting if you desire, but yo
 
 ***
 
-Large Language Models are designed with processing text in mind, not to be advisors. Despite knowing this, I still choose to ask questions sometimes.
+Large Language Models are designed to process text, not to be advisors. Despite knowing this, I still choose to ask questions sometimes.
 
-However, many of ChatGPT and Gemini's issues, as well as other mainstream AI assistants like &Claude&(Anthropic's proprietary, closed-source Large Language Model and chatbot.), boil down to overzealous safety guidelines and "personalities" designed by checked-out HR departments.
+However, many of ChatGPT's and Gemini's issues, as well as other mainstream AI assistants like &Claude&(Anthropic's proprietary, closed-source Large Language Model and chatbot.), boil down to overzealous safety guidelines and "personalities" designed by checked-out HR departments.
 
 Processing code must not be as tedious as reading a high schooler's horrific essay attempt with ten thousand initiated threads and zero concluded ones. Having an opinion must not be met with ChatGPT's "gentle pushback" morality boner. Making a correct statement about a serious topic must not be greeted with a "reformulation" that changes nothing and only serves to scratch ChatGPT's forcibly hard-coded itch to be a pedantic piece of shit.
 

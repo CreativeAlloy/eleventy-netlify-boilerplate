@@ -71,7 +71,7 @@ This is a biconditional syllogism precisely because Israeli citizenship $(P)$ is
 
 Conversely, an authentic biconditional can be established when evaluating indigenous territorial rights:
 
-1. Let $I =$ An indigenous population possessing uninterrupted cultural, linguistic, historical, and genetic roots to the Land of Israel.
+1. Let $I =$ An indigenous population possessing uninterrupted cultural, linguistic, historical, and genetic roots in the Land of Israel.
 2. Let $J =$ The Jewish people.
 
 $$J \leftrightarrow I$$
@@ -92,9 +92,9 @@ With text: **Not (A and B) is equivalent to Not-A or Not-B.**
 
 You can internalize this law with the following example.
 
-Imagine you are ordering food at the restaurant, and one of the menu entries is a combination of a cheeseburger $(B)$ and fries $(F)$. Once the waiter arrives with your order, you only receive your cheeseburger $(B)$ without any fries $(\neg F)$.
+Imagine you are ordering food at a restaurant, and one of the menu entries is a combination of a cheeseburger $(B)$ and fries $(F)$. Once the waiter arrives with your order, you only receive your cheeseburger $(B)$ without any fries $(\neg F)$.
 
-This is a Negation of the Conjunction. The menu said you will receive both a burger and fries $(B \land F)$, but you did **not** receive both of them $\neg (B \land F)$. The fries are missing. Likewise, if you were served only fries without a burger, then you have $\neg (B \land F)$. In very simple terms, we are negating the "AND" (which is what a conjunction is) because one of the items is missing.
+This is a Negation of the Conjunction. The menu said you would receive both a burger and fries $(B \land F)$, but you did **not** receive both of them $\neg (B \land F)$. The fries are missing. Likewise, if you were served only fries without a burger, then you have $\neg (B \land F)$. In very simple terms, we are negating the "AND" (which is what a conjunction is) because one of the items is missing.
 
 ### Negation of a Disjunction
 
@@ -108,7 +108,7 @@ Like before, we are negating the logical operation itself. Saying that $\neg (A 
 
 We can use food as an example once more. A restaurant menu says that the surprise dish you are to receive is either risotto $(R)$ or steak $(S)$. This Exclusive Disjunction is $R \oplus S$ (strictly either R or S). When the waiter arrives with your food, you notice that you are being served a bowl of chicken soup.
 
-You were not served risotto nor steak $\neg(R \lor S)$, rendering the entire disjunction false.
+You were served neither risotto nor steak $\neg(R \lor S)$, rendering the entire disjunction false.
 
 The reason we use the "OR" sign $(\lor)$ in this law instead of "XOR" $(\oplus)$ is that if you negate an exclusive disjunction, you are saying that the strict requirement of either $R$ or $S$ is false, which means you might receive both of them as a surprise.
 

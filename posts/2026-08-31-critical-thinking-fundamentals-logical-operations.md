@@ -20,20 +20,20 @@ tags:
 
 The principles of categorical reasoning demonstrated the nature of deductive argumentation - where a conclusion about the particular follows from the whole. Conditional reasoning, on the other hand, showcased that oftentimes, consequents can only be true when one or more antecedents (prerequisites) are true as well.
 
-[In the last seminar,](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#logical-operations-in-conditional-syllogisms) we explored two logical operations in conditional syllogisms - conjunctions and inclusive disjunctions. This time, we are going to take a look at additional operations, continuing off disjunctions.
+[In the last seminar,](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#logical-operations-in-conditional-syllogisms) we explored two logical operations in conditional syllogisms - conjunctions and inclusive disjunctions. This time, we are going to take a look at additional operations, picking up from disjunctions.
 
 ## Inclusive and Exclusive Disjunctions
 
 ### Inclusive Disjunctions
 
-As established before, **Inclusive Disjunctions** are a type of logical operation where only one of multiple sufficient conditions need to be true in order for their associated consequent to be true.
+As established before, **Inclusive Disjunctions** are a type of logical operation where only one of multiple sufficient conditions needs to be true in order for their associated consequent to be true.
 
 1. **Major Premise:** Expressing hatred toward Jewish traditions $(A)$ is antisemitism $(Q)$.
 2. **Major Premise:** Excluding Jewish people from events or activities on grounds of their ethnicity and religion $(B)$ is antisemitism $(Q)$.
 3. **Minor Premise:** Julian did not invite Lior to his party because the latter is Jewish ($B$ is true).
 4. **Conclusion: Julian is antisemitic ($Q$ is true).**
 
-In this syllogism, we can see that the truthfulness of only one of these two sufficient conditions - $B$ - leads to the consequent $Q$ of antisemitism. The same would be the case if $A$ were true:
+In this syllogism, we can see that the truth of only one of these two sufficient conditions - $B$ - leads to the consequent $Q$ of antisemitism. The same would be the case if $A$ were true:
 1. **Minor Premise:** Julian ridiculed Lior for wearing his Kippah, comparing it to an "ugly hat." ($A$ is true).
 2. **Conclusion: Julian is antisemitic ($Q$ is true).**
 
@@ -59,7 +59,7 @@ For our first example, we will take a look at military logic:
 2. **Minor Premise:** An armed, masked individual in [Azzah](https://thewaspalloy.org/posts/the-indigenous-name-of-the-city-of-gaza/) is shooting at IDF soldiers ($C$ is true).
 3. **Conclusion: The masked individual is not a civilian non-combatant $(\neg N)$.**
 
-It does not matter what the masked person's affiliation is - whether they are a Hamas terrorist, a PIJ terrorist, an actor from another terrorist faction, or a private fringe individual. They are not a civilian non-combatant if they open fire at the Israel Defense Forces.
+It does not matter what the masked person's affiliation is - whether they are a Hamas terrorist, a PIJ terrorist, an actor from another terrorist faction, or a private fringe individual. They are not a civilian non-combatant if they open fire on the Israel Defense Forces.
 
 The formula is:
 $$C \rightarrow \neg N$$
@@ -79,7 +79,7 @@ In text: **If H leads to Q, and T leads to W, and strictly either H or T occurs 
 
 This exclusive disjunction has two conditions leading to two different results, neither of which can ever exist simultaneously. You have only one condition, and strictly only one result.
 
-If both $H$ and $T$ are false, you cannot get $Q$ nor $W$ as a result:
+If both $H$ and $T$ are false, you cannot get either $Q$ or $W$ as a result:
 
 $$\neg H \land \neg T \rightarrow \neg Q \land \neg W$$
 
@@ -87,7 +87,7 @@ Or:
 
 $$\neg (H \lor T) \rightarrow \neg (Q \lor W)$$
 
-Both formulas here are correct and communicate the same idea: **If H and T are both false simultaneously (if neither H nor T occurs), then they will not result in Q nor W.**
+Both formulas here are correct and communicate the same idea: **If H and T are both false simultaneously (if neither H nor T occurs), then they will not result in either Q or W.**
 
 ## Logical Contradictions
 

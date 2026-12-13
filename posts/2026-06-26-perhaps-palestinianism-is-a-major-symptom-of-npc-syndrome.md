@@ -33,7 +33,7 @@ Knee-Jerk Antisemitism is quite amusing, apart from always making me feel **abso
 
 At this point, scientists need to study why propally death cultists actually behave like shitty Python scripts, designed to fire off like blunt early 2000s software upon seeing vague preset markers **anywhere:** an Israeli flag in your nickname, or an openly Zionist profile bio, a symbol of Judaism, or any Hebrew word, perhaps even being brown-skinned at this point or having the color blue anywhere on your profile (who knows).
 
-I have decided to extract every single repetitive talking point in a short list. Normally, this is the part where I would say, "Have fun," but I don't think degenerates spilling acid into our eyes is entertaining:
+I have decided to extract every single repetitive talking point into a short list. Normally, this is the part where I would say, "Have fun," but I don't think degenerates spilling acid into our eyes is entertaining:
 
 <table class="npc-talking-points-table" style="width: 100%; border-collapse: collapse; margin: 20px 0; text-align: left;">
   <thead>
@@ -99,7 +99,7 @@ One of my favorite phrases when it comes to Palestinianism is **Schrödinger's G
 Make up your mind. Are children and women starving, or are they dead? Are they freezing, or are they having fun on the nice, sunny beaches of the Gaza Strip?
 
 Perhaps the solution to the Schrödinger's Gaza problem is to observe Gaza and see exactly what's happening:
-- What's "destroyed" is terrorist infrastructure, tunnels, weapon caches, bases, headquarters, and so on. I wouldn't call it "destruction" in the sense of mindless chaos, if its goal is to purge the Earth from terrorist scum[<sup>[1]</sup>](#cite-1).
+- What's "destroyed" is terrorist infrastructure, tunnels, weapon caches, bases, headquarters, and so on. I wouldn't call it "destruction" in the sense of mindless chaos, if its goal is to purge the Earth of terrorist scum[<sup>[1]</sup>](#cite-1).
 - Nobody can physically freeze in the Middle East unless we have found ourselves in a global Ice Age.
 - And nobody is starving if tons upon tons of food, medications, and other supplies are shipped by the IDF straight into Gaza for non-combatants[<sup>[2]</sup>](#cite-2).
 

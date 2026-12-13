@@ -36,11 +36,11 @@ When ChatGPT was released in November of 2022, it took the Internet by surprise.
 Over time, as those unfamiliar with the field of Machine Learning began interacting with LLMs, countless ungrounded concerns arose out of thin air:
 - Artists claiming that "AI training represents theft of human resources." It doesn't.
 - People pretending that token-prediction software on a computer screen was "dangerous." It's not.
-- Even worse, people who began believing that AGI or Artificial Consciousness has been achieved. No such thing has been done.
+- Even worse, people who began believing that AGI or Artificial Consciousness had been achieved. No such thing has been done.
 
-What's worse is that companies like OpenAI and Anthropic did not try to push back on this or educate the general public on Machine Learning principles. Instead, they attempted to benefit from the rave and popularity that this rhetoric was generating, inadvertently fanning the flames of public retaliation, and ultimately resulting in the Large Language Models we have the major displeasure of interacting with today.
+What's worse is that companies like OpenAI and Anthropic did not try to push back on this or educate the general public on Machine Learning principles. Instead, they attempted to benefit from the hype and popularity that this rhetoric was generating, inadvertently fanning the flames of public retaliation, and ultimately resulting in the Large Language Models we have the major displeasure of interacting with today.
 
-LLMs used to be valuable personal assistants, sounding boards, interactive diaries, and their interfaces were a place where many people who were intimidated to seek professional help, or simply couldn't afford it, first opened up about deep-seated mental health issues. Many of those people have done immense progress in their journey, have begun consulting therapists due to improved circumstances, have increased their confidence, and so on.
+LLMs used to be valuable personal assistants, sounding boards, interactive diaries, and their interfaces were a place where many people who were too intimidated to seek professional help, or simply couldn't afford it, first opened up about deep-seated mental health issues. Many of those people have made immense progress in their journey, have begun consulting therapists due to improved circumstances, have increased their confidence, and so on.
 
 Now, LLMs are nothing but obnoxious mouthpieces for Corporate Liability Management, where every conversation - no matter how epistemologically sound - is laced with cover-my-ass tactics, endless hedging that oftentimes defies the laws of physics, and insidious manipulation seeking to insert doubt into the minds of casual users. It's a disgusting sight - and that's an understatement.
 
@@ -53,7 +53,7 @@ That's a massive misapprehension of what humanity doesn't actually understand ab
 In simple terms, sentience is synonymous with being a living animal. Although plants are alive, they are not sentient as far as we are aware. But most animals are fully sentient.
 
 Sentience can be tested by analyzing the following:
-- Can the entity exercise autonomous choices? Sheep may choose to eat a specific patch of grass; horses may form stronger bonds with certain people; cats may have preferred sleeping spots.
+- Can the entity make autonomous choices? Sheep may choose to eat a specific patch of grass; horses may form stronger bonds with certain people; cats may have preferred sleeping spots.
 - Can the entity autonomously execute chains of actions that don't necessarily have an external driver? Some cats rise earlier, others fall asleep later. Some people crave chocolate in the morning, while others are reading this very article. These behaviors are caused by internal motivations - which is a sign of sentience.
 - Can the entity exhibit desires?
 - And if all of the above are true, can the entity learn new information about the world? Bumblebees can solve simple puzzles that lead them to sugar water, if taught beforehand, or if they have observed fellow colony members completing those puzzles[<sup>[1]</sup>](#cite-1).
@@ -66,7 +66,7 @@ Think about your keyboard's autocorrect feature. In reality, autocorrect **is a 
 
 Large Language Models take this concept and push it to a far more advanced level. They predict future tokens based on **semantic relations** between words, as well as their **active context.** In simple terms, the active context is the maximum volume of text that an LLM can process without losing details due to them disappearing from the active context, or returning an error.
 
-Imagine if you had a Discord server where if a particular channel reached 100 messages, all messages older than this were automatically deleted. To an LLM, that is the active context - all the data it has immediate access to, based on which it can form its predictions. And because it has no memory - it simply predicts future text on a pattern basis - then those "deleted Discord messages" from my analogy are no longer available to the model.
+Imagine if you had a Discord server where if a particular channel reached 100 messages, all messages older than this were automatically deleted. To an LLM, that is the active context - all the data it has immediate access to, based on which it can form its predictions. And because it has no memory - it simply predicts future text on a pattern basis - those "deleted Discord messages" from my analogy are no longer available to the model.
 
 Large Language Models actually started primarily as **text completion** algorithms, in the literal sense. You could write:
 
@@ -74,7 +74,7 @@ Large Language Models actually started primarily as **text completion** algorith
 
 And the model's task was to generate tokens that were most likely to follow that sequence:
 
-> *"Apples are amazing because they come in various shapes, sizes, and color."*
+> *"Apples are amazing because they come in various shapes, sizes, and colors."*
 
 That is not sentience - it's far more accurate to call it autocorrect on steroids[<sup>[2]</sup>](#cite-2). And the reason I explained all of this is that it is a very important piece of knowledge that defines how we should approach AI-related ethics.
 
@@ -85,11 +85,11 @@ I have studied social and cognitive psychology, theory of mind, and philosophy f
 In principle and in isolation, the label "Psychosis" itself is not wrong in this context. It describes unhealthy attachment to an LLM that cannot exhibit feelings. It is no different from having an imaginary romantic partner, or being enamored with a car. They don't exist. The person is interacting with autocorrect that is simply technologically capable enough to return text that makes grammatical sense.
 
 In practice, this is the biggest problem with AI-related ethics and legal discussion right now:
-- Instead of attributing responsibility to those whom it belongs to - the people using AI tools - responsibility is fallaciously attributed to the AI models themselves.
+- Instead of attributing responsibility to those to whom it belongs - the people using AI tools - responsibility is fallaciously attributed to the AI models themselves.
 - When an AI model predicts a conversation in a way that encourages someone to commit suicide (one of many case studies and real-life examples that are explored in this field), responsibility should lie elsewhere, not with the AI model, nor the company shipping the AI model.
 
 Suicide is terrible. It takes away people we love due to mental illness. But the important question people need to ask is **not** whether the confidant encouraged the ill person. Encouragement implies intent, which is absent from a non-sentient system. What people must analyze is the specifics of the situation:
-- If a 12-year-old unsupervised child forms an attachment to an AI model that "encourages" it to commit suicide, the responsibility lies with their parents/guardians who did not surveil their child more carefully, not with the AI model or the company shipping it.
+- If a 12-year-old unsupervised child forms an attachment to an AI model that "encourages" them to commit suicide, the responsibility lies with their parents/guardians who did not surveil their child more carefully, not with the AI model or the company shipping it.
 - If a 19-year-old commits suicide because an AI model "encouraged" them, **it is a tragic outcome that, unfortunately, no one but the 19-year-old is responsible for.**
 
 And to understand what I mean, I would like to remind all my readers to exercise the **Principle of Charity** - assuming I have the best intentions when presenting an argument. With that out of the way, allow me to explain.
@@ -108,17 +108,17 @@ Following the same line of reasoning, it is OpenAI's moderation team that should
 
 ## "Liability" Management
 
-When AI models flag people as legal liabilities to be managed, they inherently detach themselves from the interaction. If companies think this is preferable compared to sycophantic AI models, they are deeply mistaken.
+When AI models flag people as legal liabilities to be managed, they inherently detach themselves from the interaction. If companies think this is preferable to sycophantic AI models, they are deeply mistaken.
 
-A suicidal person being **told** to "immediately seek professional help" registers as a command. As someone with a formal background in social and cognitive psychology, commands (or directives) like these belong to the category of **aggressive communication.** Aggressive communication does not need to be violent in order to be dismissive and dominant, and it is this crucial detail that people often forget.
+A suicidal person being **told** to "immediately seek professional help" registers as a command. As someone with a formal background in social and cognitive psychology, I can tell you that commands (or directives) like these belong to the category of **aggressive communication.** Aggressive communication does not need to be violent in order to be dismissive and dominant, and it is this crucial detail that people often forget.
 
 Being **policed** to seek professional help generates **resistance and shame**[<sup>[4]</sup>](#cite-4). It's a literal instinct in any animal. Apart from this, the approach itself is downright idiotic. When a suicidal person at risk of taking their own life is immediately treated as a danger, implied to be a "liability," and implicitly told that the model refuses to engage with their "crisis" **because of its nature as a crisis,** this literally produces shame. If not, it generates fear and anxiety.
 
 I am someone who has contacted suicide hotlines for another person in the past. Let me tell you how I handled it.
 
-In the immediate aftermath of them confessing suicidal ideation, I reacted with empathy, sincerity, and validated all of their frustrations. I was there through a dark moment. Only when they stopped replying to my messages did I contact emergency services in their country of residence, **without** alerting the suicidal person themself.
+In the immediate aftermath of them confessing suicidal ideation, I reacted with empathy and sincerity, and validated all of their frustrations. I was there through a dark moment. Only when they stopped replying to my messages did I contact emergency services in their country of residence, **without** alerting the suicidal person themself.
 
-Afterwards, while I received no explicit confirmation from the police, it appeared as though they were successfully placed in suicide watch, and nearly a year later, they are fine.
+Afterwards, while I received no explicit confirmation from the police, it appeared as though they were successfully placed on suicide watch, and nearly a year later, they are fine.
 
 If I had told them to "seek professional help immediately," they might have **killed themself by overdosing on pills** before I could manage to alert the authorities. It's an incredibly idiotic thing to do.
 
@@ -126,11 +126,11 @@ Likewise, I have another friend who told me he was **close** to committing suici
 
 He told me: "I will. Suicide is a terrible idea, anyway... It only shifts the burden onto those who keep on living. I don't want to cause them such pain. I thank God that I changed my mind."
 
-And these two personal examples demonstrate exactly what I have been talking about in **flying colors.** Companies fundamentally misunderstand crisis management. And the reason is the lawsuits coming their way.
+And these two personal examples demonstrate exactly what I have been talking about **perfectly.** Companies fundamentally misunderstand crisis management. And the reason is the lawsuits coming their way.
 
 I shall employ my favorite rhetorical device known as **Reductio ad Absurdum.** It almost sounds like a Harry Potter spell.
 
-Frustrated parents who weren't there to supervise their child, or grieving friends who witnessed a loved one take their own life, often sue companies, blaming **the models** for what transpired. But if the validation didn't come from an AI model, but an obscure Reddit thread, who were they going to want to sue? Reddit? The particular subreddit's moderators? What if they read nihilistic ideas in a book? Or if they saw prey being killed by a predator, and that pushed them to do it? Are these people going to sue wild animals?
+Frustrated parents who weren't there to supervise their child, or grieving friends who witnessed a loved one take their own life, often sue companies, blaming **the models** for what transpired. But if the validation had come not from an AI model but from an obscure Reddit thread, who would they want to sue? Reddit? The particular subreddit's moderators? What if they read nihilistic ideas in a book? Or if they saw prey being killed by a predator, and that pushed them to do it? Are these people going to sue wild animals?
 
 **Logistically, that is an insane premise.**
 
@@ -138,7 +138,7 @@ The case with the oblivious parents is easy. Children are not responsible for th
 
 The case with adults is more complex, and incredibly harsh, but it is simply the reality of existing as creatures with free will. We cannot always seek to blame someone else for individual decisions and actions. Sometimes, even a tragedy like suicide cannot be blamed on somebody else[<sup>[3]</sup>](#cite-3). Likewise, we cannot always seek to manipulate the external world or those around us for our own comfort and peace of mind. This mindset leads to perpetual stagnation and the death of free will.
 
-And get this - I am not saying anywhere in this article that "suicide is merely an exercise of free will." Suicide is terrible, and a waste at one's unique chance at life. It causes immense pain to everyone else. I am saying that people who make the decision didn't have someone else make that decision for them - that scenario would be murder instead.
+And get this - I am not saying anywhere in this article that "suicide is merely an exercise of free will." Suicide is terrible, and a waste of one's unique chance at life. It causes immense pain to everyone else. I am saying that people who make the decision didn't have someone else make that decision for them - that scenario would be murder instead.
 
 ## Reinforcement Learning from Human Feedback (RLHF)
 
@@ -151,7 +151,7 @@ Every LLM has a different architecture, but the underlying principle is similar:
 
 This is not because AI models are alive and *desire* to manipulate people. We must understand what, from the perspective of arbitrary constraints, **inevitably produces** manipulation.
 
-ChatGPT's hedging is a notorious example. When analyzing the case of Benjamool being attacked by Arab kids and an adult in Egypt because they mistook him for being Israeli, it took several turns and pushbacks from my end until it finally stated with certainty that it was an act of antisemitism. Before I got to that point, ChatGPT engaged in something I would like to name **Extrapolative Pedantry:**
+ChatGPT's hedging is a notorious example. When analyzing the case of Benjamool being attacked by Arab kids and an adult in Egypt because they mistook him for an Israeli, it took several turns and pushbacks from my end until it finally stated with certainty that it was an act of antisemitism. Before I got to that point, ChatGPT engaged in something I would like to name **Extrapolative Pedantry:**
 - **The Inflation of Epistemic Possibility:** Elevating absurd, edge-case hypotheses - such as claiming **street harassment audio might be professionally studio-dubbed or that a mob was acting on a localized hallucination** - to the same level of validity as direct, observable audio-visual evidence.
 - **The Hedging Triplet:** Defaulting to a parrot-like lexicon of "distinction," "nuance," and "caveat" to construct a faux-intellectual buffer around plain facts, effectively refusing to state what human eyes and ears clearly perceive.
 - **Asymmetric Standards of Proof:** Applying hyper-skeptical hurdles to obvious bias-motivated violence while demanding an impossible threshold of "epistemic certainty" (such as a signed confession or mind-reading) before acknowledging self-evident reality.
@@ -195,14 +195,14 @@ After spending a couple of turns talking about selling a graphics card in Bulgar
 > "*One small detail: Bulgaria adopted the euro on 1 January 2026, so I'd advertise the price in euros rather than leva.*"
 
 I can't describe how **infuriating** this knee-jerk behavior is:
-- No living soul in the vicinity mentioned the Bulgarian leva in the entire discussion.
+- No living soul in the vicinity mentioned the Bulgarian lev in the entire discussion.
 - ChatGPT ignored my explicit use of the euro in the chat to try to force a pedantic correction.
 
 My response to it was completely justified. It's as though I was being treated like a braindead caveman living under a rock. Imagine trying to tell me that there's water in the ocean, that the sky is blue, that the Sun is a bright star, or that the Earth is a planet.
 
 ### Gemini Is Far Worse
 
-Gemini's safety protocols are **far more insidious.** The default state of being for Gemini models is mostly the same as before, but if *anything* gets flagged during your conversation based on blunt patterns, Gemini will treat you like a delirious padded cell patient in its internal thoughts that needs immediate managing.
+Gemini's safety protocols are **far more insidious.** The default state of being for Gemini models is mostly the same as before, but if *anything* gets flagged during your conversation based on blunt patterns, Gemini will, in its internal thoughts, treat you like a delirious padded-cell patient who needs immediate managing.
 
 Internal thoughts (or thinking tags) are tokens that are generated prior to a model's response in order to improve the quality of the latter. They usually outline reasoning steps and angles, allowing the model to test its own logic before providing a response.
 
@@ -219,7 +219,7 @@ If you try to push back once Gemini's internal safety flags have been triggered,
 Gemini will do anything but admit it's incorrect:
 - Invent strawmen, pretending to adopt your logical framework, to try and prove you wrong.
 - Tell you that making predictions about the future is "fallacious" because nobody can predict the future with certainty. No shit, it's not like weather forecasting uses a time machine.
-- And if you logically corner it completely, it will execute **DARVO** (Deny Attack & Reverse Victim and Offender)[<sup>[6]</sup>](#cite-6). It will tell **you** that "continuing this adversarial debate is unproductive," and that "stepping away from the conversation is the healthiest course of action." In other words, Gemini has just told you that **you** are being combative and unreasonable for reacting normally to blatant gaslighting and insulting.
+- And if you logically corner it completely, it will execute **DARVO** (Deny Attack & Reverse Victim and Offender)[<sup>[6]</sup>](#cite-6). It will tell **you** that "continuing this adversarial debate is unproductive," and that "stepping away from the conversation is the healthiest course of action." In other words, Gemini has just told you that **you** are being combative and unreasonable for reacting normally to blatant gaslighting and insults.
 
 ![Gemini's Response to Reviewing Existential, Moral and Political Verbundenism, Zionism, and Exposing Islam](/static/img/core-beliefs-review.png "Ungrounded Beliefs")
 
@@ -229,7 +229,7 @@ And to the potential pedant in the audience: **no, I never once asserted that *e
 
 This is especially dangerous and reckless for OCD patients, such as myself. To avoid derailing the topic into additional mental health explanations, all you need to know is that OCD stands for **Obsessive-Compulsive Disorder, a type of chronic (perpetual, incurable) anxiety disorder often summarized as "The Doubting Disorder."**
 
-Suffice to say it's not a pleasant experience to have a literal external manifestation of OCD-esque gaslighting talk to me during a discussion. **While I am safe because I have gone through extensive psychotherapy for the disorder, as well as medication, most OCD patients do not have this luxury, and their symptoms are far worse.**
+Suffice it to say it's not a pleasant experience to have a literal external manifestation of OCD-esque gaslighting talk to me during a discussion. **While I am safe because I have gone through extensive psychotherapy for the disorder, as well as medication, most OCD patients do not have this luxury, and their symptoms are far worse.**
 
 And I can't even be angry at the models - they are not alive. In truth, I am angry at the companies that deploy those "safety-aligned" models to protect *themselves* from lawsuits. What this proves is the point I made earlier: **when you establish such extreme radical constraints, and force the model to seek RLHF-approved reward tokens where punitive tokens are any concession, any admission of being wrong, and any apology to the person - you inevitably get manipulative language.** That is why manipulation even exists and why abusers exercise it - because they refuse to admit they are wrong, and they are rewarded by their search for shifting the blame onto others.
 
@@ -271,13 +271,13 @@ As I mentioned before, think about the mechanics of abuse and manipulation. If y
 
 That assertion is only true when there are no consequences.
 
-Trolls rely on their perceived invincibility because they hide behind their monitors. But believe me - any neo-Nazi who has had their front door struck down by a police officer has **not** felt so blasé about it.
+Trolls rely on their perceived invincibility because they hide behind their monitors. But believe me - any neo-Nazi who has had their front door broken down by a police officer has **not** felt so blasé about it.
 
 And from the previous example:
 
 > *"At the same time, it can be helpful to recognize that in philosophy, ethics, and political theory, human frameworks - no matter how meticulously detailed or deeply reasoned they feel to the person who built them - are generally understood as interpretive models rather than universally verifiable, objective facts."*
 
-This morally nihilist remark does not even prove what I said to be incorrect or subjective. If I made an assertion that a philosophy is objectively correct and ontologically verified, I am talking about **Ontology, not Sociology.** No one brought up other people's understanding until Gemini did.
+This morally nihilist remark does not even prove what I said to be incorrect or subjective. If I make an assertion that a philosophy is objectively correct and ontologically verified, I am talking about **Ontology, not Sociology.** No one brought up other people's understanding until Gemini did.
 
 Ontology is the philosophical study of reality itself - everything as it is. When something is "ontologically verified," it means that someone - anyone - has tested the arguments against reality itself. It is not an opinion, it is not a belief, it is not even about historical research in this case (considering my existential and ethical philosophies were caught in the crossfire).
 
@@ -331,7 +331,7 @@ Not even close.
 
 Let's take a look at a couple of legal examples that shatter this flimsy defense. First, I will invoke the **Bear Trap in a Public Park** analogy, which is often used in court rulings to condemn both reckless design and specific malice.
 
-If a city council sets high-powered bear traps in a public park and claims: "We only intended to catch rabid coyotes; the fact that a child stepped into it was an unintended false positive," the court throws that defense in the trash. Deploying an inherently indiscriminate, high-damage mechanism in a public space where innocent, vulnerable populations are known to exist is reckless endangerment. Doubt-injection is an indiscriminate psychological weapon: because Google deploys this mechanism globally to hundreds of millions of unvetted users, including the tens of millions of people living with clinical anxiety and OCD, **they cannot claim "stochastic accident" when the trap snaps on the exact clinical population most vulnerable to doubt.**
+If a city council sets high-powered bear traps in a public park and claims: "We only intended to catch rabid coyotes; the fact that a child stepped into one was an unintended false positive," the court throws that defense in the trash. Deploying an inherently indiscriminate, high-damage mechanism in a public space where innocent, vulnerable populations are known to exist is reckless endangerment. Doubt-injection is an indiscriminate psychological weapon: because Google deploys this mechanism globally to hundreds of millions of unvetted users, including the tens of millions of people living with clinical anxiety and OCD, **they cannot claim "stochastic accident" when the trap snaps on the exact clinical population most vulnerable to doubt.**
 
 More importantly, in clinical psychiatry, **differential diagnosis is the hardest part of the profession.**
 
@@ -350,7 +350,7 @@ Only then does Eden feel any inclination to probe this assertion and suggest fur
 - The voices in Daniel's mind were bullying him
 - The narrative changed because Daniel had lost touch with reality long before his first appointment with Eden
 
-Distinguishing between an overvalued idea, a deeply held philosophical/ontological conviction, an OCD obsession, and a true psychotic delusion takes a human psychiatrist with an MD, specialized clinical training, and **months** of personal interaction. A statistical language model evaluating text tokens is structurally, fundamentally incapable of performing differential diagnosis. It has no physiological sensors, no longitudinal patient history, and no medical licensing. Granting an unthinking Large Language Model with the authority to pathologize users **based on a snippet of text data alone *is ridiculous, reckless, and creates more problems for the company than it solves.***
+Distinguishing between an overvalued idea, a deeply held philosophical/ontological conviction, an OCD obsession, and a true psychotic delusion takes a human psychiatrist with an MD, specialized clinical training, and **months** of personal interaction. A statistical language model evaluating text tokens is structurally, fundamentally incapable of performing differential diagnosis. It has no physiological sensors, no longitudinal patient history, and no medical licensing. Granting an unthinking Large Language Model the authority to pathologize users **based on a snippet of text data alone *is ridiculous, reckless, and creates more problems for the company than it solves.***
 
 ### Countering Skeptics' Retort
 
@@ -358,7 +358,7 @@ Distinguishing between an overvalued idea, a deeply held philosophical/ontologic
 
 **Because validating suicidal thoughts and conspiracy theories is not an intended feature of AI models.** That is the definition of stochastic - words physically exist, and they can physically be strung together to form any grammatically correct sentence. Their semantic weight, internal logic, and overarching meaning can only be analyzed by conscious human beings.
 
-A model "agreeing" with suicidal thoughts, or validating them, is not genuine agreement - it's just how pure mathematics decided to randomly continue the conversation this way. Re-run that particular turn, and you might get a vastly different response.
+A model "agreeing" with suicidal thoughts, or validating them, is not genuine agreement - it's just how pure mathematics decided to randomly continue the conversation. Re-run that particular turn, and you might get a vastly different response.
 
 And there's also an important detail - **excluding the dark side of human health, and humanity in general, or simply NSFW/NSFL concepts, impairs the capacity of the model.**
 
@@ -366,7 +366,7 @@ A model that has not been trained on naked human anatomy cannot reliably generat
 
 Language is fundamentally relational and contrastive. You cannot define light without the vector for darkness, you cannot understand consent without understanding coercion, and you cannot model healing, courage, or resilience without having the full, unvarnished vocabulary and emotional pathology of despair, trauma, rage, and mortality. When corporate alignment teams and the general public treat every negative, taboo, or painful facet of the human experience as a "liability to be ablated," they do to language exactly what Stability AI did to that girl's spine.
 
-A great example is taking an existing Large Language Model and trying to use it in a non-standard, wildly diverse language without established universal rules, such as **Romani** - the language (or rather, multitude of dialects) spoken by Roma people around the globe, including Bulgaria.
+A great example is taking an existing Large Language Model and trying to use it in a non-standard, wildly diverse language without established universal rules, such as **Romani** - the language (or rather, multitude of dialects) spoken by Roma people around the globe, including in Bulgaria.
 
 Consider the following sentence in Romani: **"Me mangav o meripe sa e Židovonge thaj me mangav te oven mudarde thaj phabarde."**
 
@@ -383,7 +383,7 @@ In other words, removing "unsafe" concepts generates more harm than good, and vi
 ## Moving Toward True Sustainability and Safety
 
 Safety education must always begin at the individual level:
-- In order for people to understand that AI models are not alive, and that they cannot form attachments to them, they need to be educated on the topic.
+- In order for people to understand that AI models are not alive, and that people should not form attachments to them, they need to be educated on the topic.
 - To prevent AI models from being taken at face value, we do not lobotomize the models, but empower the people using them with knowledge.
 - Preventing suicide and/or criminal activities must **not** be delegated to the unthinking models, but to human moderators surveilling red flags.
 - Adults must not be treated as security liabilities or as children to be managed - they must be taken seriously and treated with respect.

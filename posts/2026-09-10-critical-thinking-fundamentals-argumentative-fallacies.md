@@ -28,11 +28,11 @@ An **Argumentative Logical Fallacy** is a type of logical inconsistency performe
 
 ### Hasty Generalization
 
-A **Hasty Generalization** is an argumentative fallacy representing any precipitated conclusion that has been reached based on minimal data.
+A **Hasty Generalization** is an argumentative fallacy representing any precipitate conclusion that has been reached based on minimal data.
 
 Oftentimes, hasty generalizations are a type of **Inductive Reasoning.**
 
-Unlike **Deductive Reasoning,** which we have explored many times during Critical Thinking Fundamentals, **Inductive Reasoning** is the act of invoking a general from the particular. In other words, if a private case has specific qualities, those qualities are extended to all other cases in the same category:
+Unlike **Deductive Reasoning,** which we have explored many times during Critical Thinking Fundamentals, **Inductive Reasoning** is the act of inferring the general from the particular. In other words, if a particular case has specific qualities, those qualities are extended to all other cases in the same category:
 1. **Premise:** An Israeli person punched me in the face.
 2. **Conclusion:** Therefore, all Israelis are mindlessly violent.
 
@@ -59,12 +59,12 @@ That is the Appeal to False Authority in action. The argument is completely unso
 
 Moreover, [Tom Fletcher himself admitted this was a lie.](https://www.jpost.com/israel-news/article-856073) The very individual who claimed authority over the narrative admitted its fabrication.
 
-His alleged excuse is that "he was concerned about aid getting into Azzah, so he felt prompted to spread this lie in an attempt to accelerate the process." There's several problems with this excuse:
+His alleged excuse is that "he was concerned about aid getting into Azzah, so he felt prompted to spread this lie in an attempt to accelerate the process." There are several problems with this excuse:
 1. The IDF are already taking care of humanitarian aid, and have been doing so since October 7th[<sup>[2]</sup>](#cite-2).
 2. There is no genocide in Azzah, and because of the IDF's extensive humanitarian work, no famine either[<sup>[3]</sup>](#cite-3).
-3. Claiming to be a "professional authority figure" and lying in the same breath to further an agenda **you** believe to be important and truthful is severe malpractice, emotional extortion, and an act of malicious social engineering.
+3. Claiming to be a "professional authority figure" and lying in the same breath to further an agenda **you** believe to be important and true is severe malpractice, emotional extortion, and an act of malicious social engineering.
 
-There simply could never be a better example of Argumentum ad Verecundiam than Tom Fletcher. The UN is often cited as an infallible, flawless organization that only ever tells the truth and nothing else. Suddenly, an alleged UN "authority" figure's narrative is rejected by their own self. The comedy writes itself.
+There simply could never be a better example of Argumentum ad Verecundiam than Tom Fletcher. The UN is often cited as an infallible, flawless organization that only ever tells the truth and nothing else. Suddenly, an alleged UN "authority" figure's narrative is rejected by the very person who made it. The comedy writes itself.
 
 ### Argumentum ad Populum (Appeal to Popularity)
 
@@ -72,13 +72,13 @@ Related to Argumentum ad Verecundiam, Argumentum ad Populum represents the logic
 
 The problem with accepting a narrative based on its popularity is that its integrity is never verified against reality. No matter how many people believe something to be true, it does not mean it is.
 
-A very digestible historical example is that most people used to believe the Earth was flat. Except it was later discovered that all planets, Earth included, share the same spheroid shape (sometimes called planetoid). Suddenly, the most popular claim about our planet turned out to be a complete fabrication based on Christianity, proving that widespread support does not absolve anything from being false.
+A very digestible historical example is that most people used to believe the Earth was flat. Except it was later discovered that all planets, Earth included, share the same spheroid shape. Suddenly, the most popular claim about our planet turned out to be a complete fabrication based on Christianity, proving that widespread support does not absolve anything from being false.
 
 In modern geopolitics, the exact same mechanism is used to fuel antizionism:
 
 > *"All of my favorite creators on TikTok are saying that Israel is committing genocide in Gaza. It can't be a coincidence - if so many people keep repeating it, it must be true!"*
 
-Well, it's not[<sup>[3]</sup>](#cite-3). As it turns out, a popular narrative is not necessarily a correct one. Social media feeds are engineered to flood users with self-reinforcing content loops, leading naïve minds to mistake rhetorical frequency for objective truth. Feeds reflect the exact same slogan fifty times in an hour, so they falsely deduce that an overwhelming, global "consensus" exists, completely bypassing any need for primary evidence, demographic data, or satellite forensics.
+Well, it's not[<sup>[3]</sup>](#cite-3). As it turns out, a popular narrative is not necessarily a correct one. Social media feeds are engineered to flood users with self-reinforcing content loops, leading naïve minds to mistake rhetorical frequency for objective truth. Feeds reflect the exact same slogan fifty times in an hour, so users falsely deduce that an overwhelming, global "consensus" exists, completely bypassing any need for primary evidence, demographic data, or satellite forensics.
 
 ### Argumentum ad Auctoritatem Popularem (Appeal to Popular Authority)
 
@@ -92,7 +92,7 @@ Quoting directly from [*"What in Nirvana Am I Witnessing?":*](https://thewaspall
 
 > ***[A genocide is taking place in Sudan and Nigeria,](https://www.perplexity.ai/search/find-reputable-sources-proving-0O.hYJpfQtiFY7lh3DzdvA) perpetrated by Muslims, and aiming to destroy the Christian community among other non-Muslim communities.***
 >
-> *The Perplexity summary I linked to claims that none of the sources "confirm this is a genocide against Christians," but this has to do with artificial intelligence' inherent bias for academic consensus. I specifically asked Perplexity to avoid citing the United Nations, because it's nothing more than a Jihadist network cosplaying as a human rights organization[<sup>[1]</sup>](#cite-1). This gave slightly less misleading results, but either way, the consensus bias is blatantly obvious.*
+> *The Perplexity summary I linked to claims that none of the sources "confirm this is a genocide against Christians," but this has to do with artificial intelligence's inherent bias for academic consensus. I specifically asked Perplexity to avoid citing the United Nations, because it's nothing more than a Jihadist network cosplaying as a human rights organization[<sup>[1]</sup>](#cite-1). This gave slightly less misleading results, but either way, the consensus bias is blatantly obvious.*
 >
 > *[Academic consensus means an agreement between multiple people,](https://www.merriam-webster.com/dictionary/consensus) usually people who claim to be "field experts"; whether this agreement matches the truth, and whether these people have any idea what they are talking about, is what actually matters. That is the problem with prioritizing consensus over epistemological analysis.*
 >
@@ -122,7 +122,7 @@ The formula above represents a compound of an Affirmed Consequent and the Academ
 2. **Minor Premise:** *"A man has fallen into the river in Gaza City! Hey!"* ($Q$ is true).
 3. **Conclusion:** Therefore, the IDF pushed him into the river in Azzah $(I)$.
 
-You cannot use the truthfulness of a particular consequent to establish with certainty that one specific antecedent is the cause. As established in [Conditional Reasoning:](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning/)
+You cannot use the truth of a particular consequent to establish with certainty that one specific antecedent is the cause. As established in [Conditional Reasoning:](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning/)
 
 > *A Material Implication looks like this:*
 > *1. **Major Premise:** If it's raining ($P$), the ground must be wet ($Q$).*
@@ -131,14 +131,14 @@ You cannot use the truthfulness of a particular consequent to establish with cer
 >
 > *The reason this is important is that there is a crucial axiom to remember about Modus Ponens: **the falsity of a particular antecedent does not necessarily lead to the falsity of the consequent.** Attempting to confirm the falsity of $Q$ based on the falsity of $P$ alone is known as the **Fallacy of Denying the Antecedent.***
 >
-> *If the weather is sunny, it does not strictly mean the ground is not wet. A garden hose or a fire hydrant could easily make the ground wet. **Not-$P$ does not lead to Not-$Q$, because the truthfulness of $Q$ does not depend on the truthfulness of $P$.***
+> *If the weather is sunny, it does not strictly mean the ground is not wet. A garden hose or a fire hydrant could easily make the ground wet. **Not-$P$ does not lead to Not-$Q$, because the truth of $Q$ does not depend on the truth of $P$.***
 
 The same principle is true if the ground were wet (Affirming the Consequent). $Q \rightarrow P$ is logically unsound because nothing guarantees that the outcome was caused specifically by rain. It could have been the same fire hydrant or garden hose from the example.
 
-Likewise, the man from our example may have fallen into a river in Azzah, except that does not guarantee an IDF soldier pushed him inside:
+Likewise, the man from our example may have fallen into a river in Azzah, except that does not guarantee an IDF soldier pushed him in:
 - A Hamas or PIJ terrorist could have pushed him.
 - Another man might have pushed him due to personal conflict.
-- He might have fallen inside due to intoxication.
+- He might have fallen in due to intoxication.
 
 And arguably the most important takeaway from this section: **this is the foundational mindset driving criminal investigations everywhere.** Finding a dead body somewhere says nothing about the culprit. Evidence must be gathered in order to discover whether a murder occurred to begin with, and understand the nature of the incident.
 
@@ -149,9 +149,9 @@ A **Non-Sequitur** is a logical fallacy that describes any conclusion that does 
 2. **Minor Premise:** An Israeli man was carrying a rifle $(G)$ on the street.
 3. **Conclusion:** This Israeli man is a criminal $(C)$.
 
-**There is no supporting evidence for this conclusion.** It is a Non-Sequitur precisely because the antecedent of carrying arms does **not** lead exclusively to criminal activity. Israel Defense Soldiers carry their weapons around during breaks, when off-duty for a few days, or when on duty directly within the boundaries of Israel:
+**There is no supporting evidence for this conclusion.** It is a Non-Sequitur precisely because the antecedent of carrying arms does **not** lead exclusively to criminal activity. IDF soldiers carry their weapons around during breaks, when off-duty for a few days, or when on duty directly within the boundaries of Israel:
 
-![Israel Defense Soldiers Taking a Walk.](/static/img/IDF_Soldiers_Walking.jpg "Israel Defense Soldiers Taking a Walk.")
+![IDF Soldiers Taking a Walk.](/static/img/IDF_Soldiers_Walking.jpg "IDF Soldiers Taking a Walk.")
 *Image Source: [Friends of the IDF](https://www.fidf.org/)*
 
 As seen in the example above, these young Jewish men are taking a leisurely walk while having a conversation. They are carrying rifles, but they are also wearing standard IDF uniforms. Concluding that they must be criminals due to the presence of rifles around their shoulders ignores all other possibilities - in this case, the fact these are soldiers defending their own country from terrorism.
@@ -161,7 +161,7 @@ Another example of a Non-Sequitur is the following:
 2. **Minor Premise:** A person is cutting into the flesh of an unconscious human being $(F)$.
 3. **Conclusion:** That person is guaranteed to be a criminal ($C$ is true).
 
-This conclusion ignores the possibility that the individual **might be a surgeon.** Surgeons perform incisions, which is the act of cutting human flesh in order to perform precise medical procedures on patients. Positing that the surgeon is a criminal is absurd - a **Non-Sequitur.**
+This conclusion ignores the possibility that the individual **might be a surgeon.** Surgeons perform incisions, which are acts of cutting human flesh in order to perform precise medical procedures on patients. Positing that the surgeon is a criminal is absurd - a **Non-Sequitur.**
 
 ## Moving Forward
 

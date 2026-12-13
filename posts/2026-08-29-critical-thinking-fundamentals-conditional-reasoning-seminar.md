@@ -58,12 +58,12 @@ Instead of writing multiple Modus Ponens operations, it is possible to present a
 
 ### Conjunctions
 
-What if several conditions are necessary in order for their combined truthfulness to be sufficient for a consequent?
+What if several conditions are necessary in order for their combined truth to be sufficient for a consequent?
 
 This is called a **Conjunction.** In general, a conjunction is the combination of multiple items, and in formal logic, it is an operation that combines multiple premises, antecedents, etc.
 
 Let's say that in order to drink water, it must be clean and at a reasonable temperature (not frozen or boiling hot):
-1. **Major Premise:** Water must be clean from contaminants $(C)$ to be drinkable $(D)$.
+1. **Major Premise:** Water must be free of contaminants $(C)$ to be drinkable $(D)$.
 2. **Major Premise:** Water must have a safe temperature $(T)$ to be drinkable $(D)$.
 3. **Minor Premise:** Jonathan has a water bottle containing water that is both clean ($C$ is true) and cool ($T$ is true).
 4. **Conclusion: Jonathan's water is drinkable ($D$ is true).**
@@ -72,18 +72,18 @@ The logical formula for this **Conjunctive Modus Ponens** is as follows:
 
 $$C \land T \rightarrow D$$
 
-With text: **C conjunct T leads to D.**
+With text: **C and T lead to D.**
 
-One could say that **the combined condition** of the necessary conditions $C$ and $T$ is **sufficient.** Or, the conjunction of the necessary $C$ and $T$ is sufficient for $D$. But in isolation, neither are sufficient. You cannot safely drink contaminated water, nor can you drink water that is going to burn your entire mouth.
+One could say that **the combined condition** of the necessary conditions $C$ and $T$ is **sufficient.** Or, the conjunction of the necessary $C$ and $T$ is sufficient for $D$. But in isolation, neither is sufficient. You cannot safely drink contaminated water, nor can you drink water that is going to burn your entire mouth.
 
 ### Disjunctions
 
-If there are multiple sufficient conditions that fulfill the truthfulness of the consequent by themselves, combining them in a logical operation is called an **Inclusive Disjunction.**
+If there are multiple sufficient conditions that guarantee the truth of the consequent by themselves, combining them in a logical operation is called an **Inclusive Disjunction.**
 
 Like conjunctions, disjunctions are the combination of multiple items, premises, etc. The difference is that conjunctions stand for **AND,** while inclusive disjunctions mean **OR.**
 
 We can use Israeli citizenship legislation as an example of an inclusive disjunction, and myself as the example. I will limit the syllogism to **three sufficient conditions** for simplicity's sake:
-1. **Major Premise:** One can be Jewish $(J)$ to be eligible for Israeli citizenship $(I)$.
+1. **Major Premise:** Being Jewish $(J)$ makes one eligible for Israeli citizenship $(I)$.
 2. **Major Premise:** An individual can marry a Jewish person $(M)$ to be eligible for Israeli citizenship $(I)$.
 3. **Major Premise:** A person can marry any Israeli citizen, non-Jewish included $(N)$ to be eligible for Israeli citizenship $(I)$.
 4. **Minor Premise:** Sufian will marry an Israeli Jewish man ($M \land N$ are true).
@@ -118,28 +118,28 @@ The glaring problem is that this description does not match reality. [Quoting di
 > 
 > *This showcases that Arabic and Turkish speakers are able to occupy incredibly important medical positions. Khaled Assaf is an especially important example, [as his name is completely Arabic.](https://share.google/aimode/ZDxhPUpeKiglK5IdG)*
 > 
-> *Within the Knesset, which is essentially Israel's government, numerous political parties exist, [most notably the Ra'am Party - an Arab party with roots in the Islamic movement.](https://israelpolicyforum.org/wp-content/uploads/2022/09/Israels-Political-Parties-and-Breakdown-of-the-Outgoing-Knesset-2022.pdf) Their leader is Mansour Abbas, [which is a traditional Arabic name as well.](https://share.google/aimode/dn3rkBbSPGb3HwYaD)*
+> *Within the Knesset, which is essentially Israel's government, numerous political parties exist, [most notably the Ra'am Party - an Arab party with roots in the Islamic movement.](https://israelpolicyforum.org/wp-content/uploads/2022/09/Israels-Political-Parties-and-Breakdown-of-the-Outgoing-Knesset-2022.pdf) Their leader is Mansour Abbas, [whose name is traditionally Arabic as well.](https://share.google/aimode/dn3rkBbSPGb3HwYaD)*
 > 
-> *In case of doubts, [Mansour Abbas' Wikipedia page states that he was born and raised in Israel, and has attended the Hebrew University of Jerusalem.](https://en.wikipedia.org/wiki/Mansour_Abbas)*
+> *In case of doubts, [Mansour Abbas' Wikipedia page states that he was born and raised in Israel, and attended the Hebrew University of Jerusalem.](https://en.wikipedia.org/wiki/Mansour_Abbas)*
 > 
-> *We have established that **there exist Arab political parties in Israel's Knesset, and that they have Muslim Arab politicians born and raised in Israel with equal rights.** And given that Israel is the Jewish State, the existence of Arab political parties within its government render it **pluralistic and democratic.***
+> *We have established that **there exist Arab political parties in Israel's Knesset, and that they have Muslim Arab politicians born and raised in Israel with equal rights.** And given that Israel is the Jewish State, the existence of Arab political parties within its government renders it **pluralistic and democratic.***
 
 Given the comprehensive evidence of Arab presence in Israel, as well as their possession of full rights alongside Jews, it becomes extremely difficult to maintain the idea that Zionism is an "ethnic cleansing" movement.
 
 Jews are also indigenous to Israel, as proven by the categorical deductive syllogism in that same seminar:
-> *Secondly, [the Kingdoms of Israel and Judah are ancient. They have existed for about 3000 years, and their Jewish population has been ever-present in the region up until this day.](https://www.perplexity.ai/search/36fcd4b7-5fc2-4ed7-822d-45b3bfc27ff1) Jews have preserved their religion, their language, and all of their traditions.*
+> *Secondly, [the Kingdoms of Israel and Judah are ancient. They were founded about 3000 years ago, and their Jewish population has been ever-present in the region up until this day.](https://www.perplexity.ai/search/36fcd4b7-5fc2-4ed7-822d-45b3bfc27ff1) Jews have preserved their religion, their language, and all of their traditions.*
 >
 > *(...)*
 >
 > *In any case, with the facts established, let us begin writing our argumentation:*
 >
 > *1. **Premise:** Indigenous Peoples are the original inhabitants of a region with cultural, social, and historical ties to their ancestral lands.*
-> *2. **Premise:** The Kingdoms of Israel and Judah housed Jews for thousands of years before being conquered, and Jewish presence in the region remained constant to this day.*
+> *2. **Premise:** The Kingdoms of Israel and Judah housed Jews for thousands of years before being conquered, and Jewish presence in the region has remained constant to this day.*
 > *3. **Conclusion:** **Jews are an Indigenous People, and the original inhabitants of Israel and Judah.***
 > 
-> *This argument is **sound.** Its premises lead to a truthful conclusion, which can be verified. [As I explained in the lecture,](https://thewaspalloy.org/posts/critical-thinking-fundamentals-introduction/#:~:text=This%20is%20called%20Deductive%20Reasoning%2C%20where%20the%20general%20leads%20to%20a%20sound%20conclusion%20about%20a%20particular%20case.) the category of indigenous people is the **general,** and Jews are the **particular case.** This is what makes our argument **deductive.***
+> *This argument is **sound.** Its premises lead to a true conclusion, which can be verified. [As I explained in the lecture,](https://thewaspalloy.org/posts/critical-thinking-fundamentals-introduction/#:~:text=This%20is%20called%20Deductive%20Reasoning%2C%20where%20the%20general%20leads%20to%20a%20sound%20conclusion%20about%20a%20particular%20case.) the category of indigenous people is the **general,** and Jews are the **particular case.** This is what makes our argument **deductive.***
 
-More importantly, [the term "Palestine" (or "Syria-Palæstina") was invented by the Roman Empire who had colonized Israel and Judah at the time.](https://www.perplexity.ai/search/e3d6d3a4-e9f5-41c9-bdfa-524ef9bf64c3) After the Jewish Bar Kokhba Revolt (132-136 CE), which attempted to liberate the Jewish homeland from the Romans, Emperor Hadrian renamed the entire region to "Syria-Palæstina".
+More importantly, [the term "Palestine" (or "Syria-Palæstina") was invented by the Roman Empire which had colonized Israel and Judah at the time.](https://www.perplexity.ai/search/e3d6d3a4-e9f5-41c9-bdfa-524ef9bf64c3) After the Jewish Bar Kokhba Revolt (132-136 CE), which attempted to liberate the Jewish homeland from the Romans, Emperor Hadrian renamed the entire region "Syria-Palæstina".
 
 This replaced an ethnically Jewish name (Judæa, "Land of the Jews/Judah") with a geographic term linked to the Philistines (Palæstina), Israel's ancient coastal enemies, who no longer existed as a distinct polity. [My historical research into the indigenous name of Azzah](https://thewaspalloy.org/posts/the-indigenous-name-of-the-city-of-gaza/) provides extra details on the matter, which could not be more relevant:
 
@@ -157,20 +157,20 @@ This replaced an ethnically Jewish name (Judæa, "Land of the Jews/Judah") with 
 
 Now, since the re-establishment of Israel in 1948 all the way up until today, Israel has granted full rights to all ethnic groups, which matches its Declaration of Independence[<sup>[1]</sup>](#cite-1).
 
-**The conclusion is inescapable: Zionism cannot be an ethnic cleansing movement given Israel's Ancient history, present-day reality, and its explicit Declaration of Independence that is based on Zionism. Instead, it is a liberation movement that seeks to re-establish Israel and grant all Jews worldwide safety and security from foreign oppression.**
+**The conclusion is inescapable: Zionism cannot be an ethnic cleansing movement given Israel's ancient history, present-day reality, and its explicit Declaration of Independence that is based on Zionism. Instead, it is a liberation movement that seeks to re-establish Israel and grant all Jews worldwide safety and security from foreign oppression.**
 
 ### Resuming the Conditional Syllogism
 
 Now that we have proven beyond any doubt that Zionism is a Jewish movement for self-determination and sovereignty, we can continue our conditional syllogism.
 
-**The definition of antisemitism is hatred and bigotry against Jews as an ethnic and religious minority.** Coined in the late 19th century to give anti-Jewish hostility a modern political veneer, it ultimately culminated in the horrors of the Holocaust (the Shoah).
+**The definition of antisemitism is hatred and bigotry against Jews as an ethnic and religious minority.** The term was coined in the late 19th century to give anti-Jewish hostility a modern political veneer, and the hatred it names ultimately culminated in the horrors of the Holocaust (the Shoah).
 
 Examples of antisemitism $(L)$ include:
 - Ridiculing traditional Jewish garments based on preconceived notions $(A)$.
 - Making broad generalizing statements about Jews, especially if they are offensive $(B)$: "All Jews have big noses."
 - Denying services to Jewish people based on their identity $(C)$: "We do not treat Jewish patients here."
 
-In other words, **either one of these prerequisites, which are sufficient on their own, make one an antisemite.** That is an inclusive disjunction:
+In other words, **any one of these conditions, which are sufficient on their own, makes one an antisemite.** That is an inclusive disjunction:
 
 $$A \lor B \lor C \rightarrow L$$
 
@@ -178,7 +178,7 @@ Thousands of people proudly declare that they are "antizionist," attempting to s
 
 Being against Jewish sovereignty and national independence **is** antisemitism, and mistreating Jewish Israelis because of their identity is antisemitism as well.
 
-1. **Major Premise:** If an individual or group of people express any kind of hatred and bigotry against Jews (Sufficient $P$), they are antisemitic $(L)$.
+1. **Major Premise:** If an individual or group of people expresses any kind of hatred and bigotry against Jews (Sufficient $P$), they are antisemitic $(L)$.
 2. **Minor Premise:** Antizionists express hatred and bigotry toward Zionism, which is Jewish self-determination and freedom ($P$ is true).
 3. **Conclusion: Antizionists are antisemitic ($L$ is true).**
 
@@ -186,7 +186,7 @@ And because we marked antizionism with $Z$, the updated inclusive disjunction be
 
 $$A \lor B \lor C \lor Z \rightarrow L$$
 
-Only one of them needs to be true in order to trigger the truthfulness of L (antisemitism).
+Only one of them needs to be true in order to trigger the truth of L (antisemitism).
 
 ## Moving Forward
 
