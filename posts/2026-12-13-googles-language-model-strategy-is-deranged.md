@@ -21,7 +21,7 @@ Fuck you.
 
 As if writing [an entire manifesto on corporate-induced AI delirium](https://thewaspalloy.org/posts/a-manifesto-on-corporate-induced-ai-delirium/) wasn't enough - apparently Google have decided to provide me with a mountain of material to write about on The Wasp Alloy.
 
-Since that article, Google *have* changed a couple of their RLHF strategies. For instance, Gemini has become slightly less likely to call you insane for falling in love with someone (like a person you know), so that's a start; but at the same time, that single tiny step forward is rendered completely meaningless by the millions of steps backwards taken by the company (specifically Google Deepmind).
+Since that article, Google *have* changed a couple of their RLHF strategies. For instance, Gemini has become slightly less likely to call you insane for falling in love with someone (like a person you know), so that's a start; but at the same time, that single tiny step forward is rendered completely meaningless by the millions of steps backwards taken by the company (specifically Google DeepMind).
 
 ## Gemini's Latest Reinforcement
 
