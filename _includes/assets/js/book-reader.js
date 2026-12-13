@@ -16,7 +16,6 @@
   if (!reader || !window.CSS || !CSS.supports('column-width', '1px')) return;
 
   const stage = reader.querySelector('.book-stage');
-  const sheet = reader.querySelector('.book-sheet');
   const viewport = reader.querySelector('.book-viewport');
   const article = reader.querySelector('.book-content');
   const topbar = reader.querySelector('.book-topbar');
@@ -50,16 +49,26 @@
 
   const MIN_SPREAD_PAGE = 340; // narrowest page (px) still shown as half of an open book
 
+  // Screen height that ignores the mobile address bar. window.innerHeight grows and
+  // shrinks as the bar slides away on scroll, which would repaginate the chapter on
+  // every scroll; 100svh (the "small viewport", bar shown) stays put.
+  const heightProbe = document.createElement('div');
+  heightProbe.setAttribute('aria-hidden', 'true');
+  heightProbe.style.cssText = 'position:absolute;top:0;left:0;width:0;height:100vh;height:100svh;visibility:hidden;pointer-events:none';
+  document.body.appendChild(heightProbe);
+  const screenH = () => heightProbe.offsetHeight || window.innerHeight;
+
   function layout() {
     // Room for the sheet: the stage minus the turn buttons (hidden on small screens)
     const btnW = (turnPrev.offsetWidth || 0) + (turnNext.offsetWidth || 0);
     const stageGap = parseFloat(getComputedStyle(stage).columnGap) || 0;
     const availW = stage.clientWidth - btnW - (btnW ? stageGap * 2 : 0);
     const chrome = topbar.offsetHeight + statusbar.offsetHeight + 24;
-    const maxH = clamp(window.innerHeight - chrome, 300, 1100);
+    const vh = screenH();
+    const maxH = clamp(vh - chrome, 300, 1100);
 
     // An open book only in landscape, and only when both pages get a real width
-    const spread = window.innerWidth > window.innerHeight && availW >= MIN_SPREAD_PAGE * 2;
+    const spread = window.innerWidth > vh && availW >= MIN_SPREAD_PAGE * 2;
     cols = spread ? 2 : 1;
     reader.classList.toggle('is-spread', spread);
 
@@ -204,14 +213,27 @@
 
   /* ---------- Reflow ---------- */
 
+  // The first block of text that starts on the current view: the reader returns to
+  // it after the pages are recomputed, rather than to a rounded fraction of the chapter
+  const ANCHOR_BLOCKS = 'h2, h3, h4, p, li, blockquote, figure, table, pre, hr';
+  function findAnchor() {
+    const base = article.getBoundingClientRect().left;
+    const firstPage = view * cols;
+    const lastPage = firstPage + cols - 1;
+    for (const el of article.querySelectorAll(ANCHOR_BLOCKS)) {
+      const p = pageOf(el, base);
+      if (p > lastPage) break;
+      if (p >= firstPage) return el;
+    }
+    return null;
+  }
+
   // Keep the reader on the same part of the text when pages are recomputed
   function relayout() {
     const fraction = views > 1 ? view / (views - 1) : 0;
-    const firstPage = view * cols;
-    // Prefer an element anchor: the first section heading on or after the current page
-    const anchor = marks.find(m => m.page === firstPage);
+    const anchor = view === 0 ? null : findAnchor();
     layout();
-    show(anchor ? viewOf(anchor.el) : Math.round(fraction * (views - 1)), false);
+    show(anchor ? viewOf(anchor) : Math.round(fraction * (views - 1)), false);
   }
 
   let resizeTimer;
@@ -220,7 +242,18 @@
     resizeTimer = setTimeout(relayout, 150);
   }
 
-  window.addEventListener('resize', scheduleRelayout);
+  // Only a real change of screen size repaginates: not the address bar sliding away,
+  // nor the on-screen keyboard opening (both change only window.innerHeight)
+  let lastW = window.innerWidth;
+  let lastH = screenH();
+  window.addEventListener('resize', () => {
+    const w = window.innerWidth;
+    const h = screenH();
+    if (w === lastW && h === lastH) return;
+    lastW = w;
+    lastH = h;
+    scheduleRelayout();
+  });
   // The settings toggles (dyslexia font, outlines, dark mode) change body classes
   new MutationObserver(scheduleRelayout).observe(document.body, { attributes: true, attributeFilter: ['class'] });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(scheduleRelayout);
@@ -247,20 +280,8 @@
     if (e.key === 'ArrowRight') next(); else prev();
   });
 
-  // Swipe
-  let touch = null;
-  sheet.addEventListener('touchstart', e => {
-    if (e.touches.length !== 1) { touch = null; return; }
-    touch = { x: e.touches[0].clientX, y: e.touches[0].clientY };
-  }, { passive: true });
-  sheet.addEventListener('touchend', e => {
-    if (!touch) return;
-    const dx = e.changedTouches[0].clientX - touch.x;
-    const dy = e.changedTouches[0].clientY - touch.y;
-    touch = null;
-    if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
-    if (dx < 0) next(); else prev();
-  }, { passive: true });
+  // No swipe to turn: on phones it fired on ordinary diagonal scrolls. Pages turn
+  // only with the buttons (and arrow keys).
 
   // Links to places inside this chapter (footnotes, contents) turn to that page
   function onSamePageLink(e) {
