@@ -1,5 +1,6 @@
 {
   "ltex.dictionary": {
     "en-US": [":ltex-dictionary.txt"]
-  }
+  },
+  "ltex.additionalRules.enablePickyRules": true
 }
