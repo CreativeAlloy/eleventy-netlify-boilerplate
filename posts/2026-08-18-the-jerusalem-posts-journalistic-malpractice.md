@@ -5,8 +5,8 @@ lecture: false
 date: 2026-08-18T14:43:00Z
 author: Sufian M′Barki
 minuteread: 5
-updated:
-updatedauthor:
+updated: 2026-12-14T20:35:00Z
+updatedauthor: Sufian M′Barki
 summary: The Jerusalem Post's recent articles have been written in bad faith,
   planting implications of alleged IDF misconduct and "settler" violence.
 tags:
@@ -59,7 +59,7 @@ Without these crucial details, the claim is meaningless performative [hedging](h
 
 Sovereignty isn't promised to everyone without any regard for what they do. If a governing body fails to protect its own people - or even worse, terrorizes them, and poses a threat to other states in the region, or even the entire world - then under this same "International Law," this body voids its sovereignty.
 
-[The Palestinian Authority, Hamas, Palestinian Islamic Jihad - they are foreign invaders in Judea-Samaria and in Azzah.](https://pastebin.com/uTT91J3B) They are illegally occupying indigenous Israeli territories which were only ever ["granted" as a **ransom.**](https://pastebin.com/uTT91J3B#:~:text=In%202005%2C%20Israel%20unilaterally%20disengaged%20from%20the%20Gaza%20Strip%2C%20forcibly%20removing%20over%208000%20Israeli%20citizens%20and%20all%20military%20presence%20in%20a%20bid%20for%20peace%2E) Pointing a gun at someone's forehead to steal a chunk of their land is **not** an act of charity, nor is it a nice, sanitized, and safe "negotiation." Likewise, signing some "peace treaties" with Jordan and Egypt, because they would otherwise not cease their mindless terrorism, is **not** diplomacy.
+[The Palestinian Authority, Hamas, Palestinian Islamic Jihad - they are foreign invaders in Judea-Samaria and in Azzah.](https://pastebin.com/uTT91J3B) They are illegally occupying indigenous Israeli territories which were only ever ["granted" as a **ransom.**](https://pastebin.com/uTT91J3B#:~:text=In%202005%2C%20Israel%20unilaterally%20disengaged%20from%20the%20Gaza%20Strip%2C%20forcibly%20removing%20over%208000%20Israeli%20citizens%20and%20all%20military%20presence%20in%20a%20bid%20for%20peace%2E) Pointing a gun at someone's forehead to steal a chunk of their land is **not** an act of charity, nor is it a nice, sanitized, and safe "negotiation." Likewise, peace treaties signed under the threat of continued terrorism, such as those with Jordan and Egypt, are **not** diplomacy.
 
 Even worse, the PA directly and unapologetically fund antisemitic terrorism via their Pay-for-Slay framework. In other words, the governing body illegally occupying these territories has not only violated Israel's sovereignty, but has clearly presented a **complete lack of desire to prevent antisemitic terrorism.** The PA, therefore, forfeit any right to "law enforcement" within Israel's indigenous territories.
 

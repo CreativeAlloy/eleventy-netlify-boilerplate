@@ -5,8 +5,8 @@ lecture: true
 date: 2026-04-29T11:13:00Z
 author: Sufian M′Barki
 minuteread: 7
-updated:
-updatedauthor:
+updated: 2026-12-14T20:35:00Z
+updatedauthor: Sufian M′Barki
 summary: Following the introduction of the fundamentals of critical thinking, we
   will now explore several examples as part of a seminar.
 tags:
@@ -35,7 +35,7 @@ We can use **deductive reasoning** in order to prove that Jews are indigenous to
 
 Secondly, [the Kingdoms of Israel and Judah are ancient. They were founded about 3000 years ago, and their Jewish population has been ever-present in the region up until this day.](https://www.perplexity.ai/search/36fcd4b7-5fc2-4ed7-822d-45b3bfc27ff1) Jews have preserved their religion, their language, and all of their traditions.
 
-Historically, there is a simple explanation for the preservation of Jewish culture, and I will explore it in detail in a future lecture. But in short, the principle is that peoples with unique languages and scripts, religions, and customs, are far more likely to resist assimilation than those without. There are many examples of this apart from Jews, such as Bulgarians.
+Historically, there is a simple explanation for the preservation of Jewish culture. In short, the principle is that peoples with unique languages and scripts, religions, and customs, are far more likely to resist assimilation than those without. There are many examples of this apart from Jews, such as Bulgarians.
 
 In any case, with the facts established, let us begin writing our argumentation:
 

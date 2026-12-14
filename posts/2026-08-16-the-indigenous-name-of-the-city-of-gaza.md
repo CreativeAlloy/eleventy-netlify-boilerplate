@@ -5,8 +5,8 @@ lecture: false
 date: 2026-08-16T21:09:00.000Z
 author: Sufian M′Barki
 minuteread: 5
-updated:
-updatedauthor:
+updated: 2026-12-14T20:35:00Z
+updatedauthor: Sufian M′Barki
 summary: Historical data paints a very clear picture as to who called the city
   "Gaza" - and who didn't.
 tags:
@@ -40,7 +40,7 @@ Before you ask, Ancient Israel as an established nation is older than Ancient Ar
 
 Once David defeated Goliath in battle, [the Israelites managed to retrieve the small piece of land previously occupied by Philistines,](https://en.wikipedia.org/wiki/Ancient_Israel_and_Judah#/media/File:Edward_Weller,_The_Kingdoms_of_Judah_and_Israel_(FL36012236_3897579)_(cropped).jpg) defeating their ancient adversary.
 
-Following Israel's liberation from colonial and genocidal oppression in 1948, the Six-Day War between Israel and Egypt led to the Jewish state retrieving the "Gaza" Strip and establishing control over it for a very similar reason - one, to stop foreign invaders from trying to destroy Jews, and two, to liberate the Jewish homeland. Even so, the Philistines were not suicide bombers and martyrs who killed innocent people in the name of their abstract Islamic god, but that only makes the events in the 20th century all the more crucial.
+Following Israel's liberation from colonial and genocidal oppression in 1948, the Six-Day War between Israel and Egypt, Syria, and Jordan led to the Jewish state retrieving the "Gaza" Strip and establishing control over it for a very similar reason - one, to stop foreign invaders from trying to destroy Jews, and two, to liberate the Jewish homeland. Even so, the Philistines were not suicide bombers and martyrs who killed innocent people in the name of their abstract Islamic god, but that only makes the events in the 20th century all the more crucial.
 
 Let's make something crystal clear. [Israel's disengagement from Gaza in 2005](https://pastebin.com/uTT91J3B) was not a random gesture of goodwill, but a panicked reaction to the Second Intifada. In a desperate attempt to make Muslims stop terrorizing Israel, the Jewish state gave away a portion of its homeland, removing all Jewish-Israeli families living there. 
 
@@ -48,7 +48,7 @@ Needless to say, the terrorism did not stop.
 
 When a mugger demands that you give them your wallet and belongings at gunpoint, compliance is hardly an act of charity from your end. Doing so is a survival instinct. And yet, despite this, many muggers still choose to shoot their victims to death after stealing their possessions. This analogy brilliantly summarizes the conflict perpetuated by Islamists against Israel.
 
-In any case, if the city has been Israeli three times in history and for similar reasons, this raises the question of why popular media still refers to it by its Greek name instead of the Hebrew one, and which civilization resided there first.
+In any case, if the city has been Israeli three times in history - first as an Ancient Canaanite (Israelite) city, then after David defeated the Philistines, and again after the Six-Day War in 1967 - and for similar reasons, this raises the question of why popular media still refers to it by its Greek name instead of the Hebrew one, and which civilization resided there first.
 
 ## The City of Azzah
 The erasure of Jewish history is a disturbing and revolting phenomenon. To understand Azzah vs. Gaza, we need to explore the etymological history of the name itself, as well as analyze the Israelite and Greek perspectives. This is **Applied Epistemology** in practice, which I will talk about in my future [**Critical Thinking Fundamentals**](https://thewaspalloy.org/posts/critical-thinking-fundamentals-introduction/) lectures.

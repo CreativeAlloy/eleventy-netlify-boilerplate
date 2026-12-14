@@ -5,8 +5,8 @@ lecture: false
 date: 2026-09-15T16:30:00Z
 author: Sufian M′Barki
 minuteread: 22
-updated:
-updatedauthor:
+updated: 2026-12-14T20:35:00Z
+updatedauthor: Sufian M′Barki
 summary: In what I believe to be my most ambitious published work yet, we are
   going to take a look at my proposal for a solution that is most likely to
   ensure lasting peace in the Middle East.
@@ -71,7 +71,7 @@ Despite this self-evident truth, another solution was proposed - a unified landm
 
 When the problem was instead transferred to the United Nations, their final proposal was yet another two-state solution. This was **the Second Two-State Solution (the UN Partition of 1947),** which would have resulted in one Jewish state and two Islamic states originating from the British Mandate.
 
-Despite this deeply unfair offer, Jews accepted it unanimously. However, Muslims were still dissatisfied, and they rejected the UN Partition as well.
+Despite this deeply unfair offer, the mainstream Jewish leadership accepted it unanimously. However, Muslims were still dissatisfied, and they rejected the UN Partition as well.
 
 Due to the growing unrest in the Land of Zion, and the existential necessity for security after the most brutal genocide committed against Jews in history, the Jewish underground and populace mounted unified resistance against British administrative blockades. On May 14, 1948, as the Mandate expired, the Jewish State formally declared its independence, receiving immediate recognition from global powers. 
 
@@ -82,9 +82,9 @@ A great number of Arabs left the territory due to their refusal to co-exist with
 Israel successfully repelled the multi-front assault, securing its sovereignty in the 1948-1949 War of Independence. Arab discourse came to define this defeat as the "Nakba" (Arabic for "Catastrophe"). The Arab residents who remained within Israel's borders were integrated as citizens with equal legal rights, formally invited by Israel's foundational charter to participate in the construction of the state[<sup>[2]</sup>](#cite-2).
 
 ## Israel's Proposed Two-State Solutions
-A common narrative manufactured by antizionist propaganda claims that Israel is an obstructionist power opposing regional peace. The historical and diplomatic record proves the exact opposite: on every single occasion where an opportunity for a negotiated resolution arose, the State of Israel extended extraordinary, sweeping territorial concessions in exchange for genuine peace and recognition. 
+A common narrative manufactured by antizionist propaganda claims that Israel is an obstructionist power opposing regional peace. The historical and diplomatic record proves the exact opposite: on every single occasion where an opportunity for a negotiated resolution arose, the State of Israel was pressured into offering sweeping territorial concessions in exchange for an end to the terror waged against its citizens.
 
-Every single olive branch was met with categorical rejection, increased violence, and the systematic escalation of Islamic terrorism against the citizens of Israel.
+Every single one of these offers was met with categorical rejection, increased violence, and the systematic escalation of Islamic terrorism against the citizens of Israel.
 
 ### The 1967 Khartoum Resolution: The "Three Nos"
 Immediately following the defensive victory of the Six-Day War in June 1967 - wherein Israel pre-empted an existential annihilation campaign spearheaded by Egypt, Syria, and Jordan - Israel's national unity government made direct diplomatic overtures. Israel signaled its willingness to return righteously captured territories in exchange for formal peace treaties, defensible borders, and regional recognition.
@@ -102,9 +102,9 @@ In July 2000, Israeli Prime Minister Ehud Barak convened with US President Bill 
 - A sovereign capital in Arab neighborhoods of East Jerusalem.
 - Complete administrative control over 100% of Azzah.
 - Custodianship over religious sites on the Temple Mount.
-- An international multi-billion-dollar compensation mechanism for refugees.
+- An international multi-billion-dollar financing mechanism for all Arabs who left Israel in 1948.
 
-The Israeli Prime Minister was ready to delegate a massive chunk of Israeli territory directly to Arab leadership in an attempt to establish regional peace.
+The Israeli Prime Minister was ready to delegate a massive chunk of Israeli territory directly to Arab leadership in an attempt to stop the bloodshed.
 
 Unfortunately, Yasser Arafat not only rejected the offer outright without presenting a counter-proposal, but he returned to Ramallah and launched the **Second Intifada** - a **pre-planned, coordinated campaign of suicide bombings, bus bombings, and civilian café massacres** executed by Hamas, Palestinian Islamic Jihad, and Fatah-affiliated militias. President Clinton later placed the failure of the summit explicitly and squarely on Arafat.
 
@@ -116,7 +116,7 @@ Despite the raging wave of terror attacks against Israeli civilians, Israeli neg
 Once again, the Palestinian Authority leadership walked away, choosing the continuation of suicide bombings over statehood and compromise.
 
 ### The 2005 Unilateral Disengagement from Azzah
-To definitively test the principle of "Land for Peace" without waiting for an elusive negotiating partner, Israeli Prime Minister Ariel Sharon executed the **Unilateral Disengagement from Azzah** in August 2005[<sup>[3]</sup>](#cite-3). 
+In August 2005, Israeli Prime Minister Ariel Sharon executed the **Unilateral Disengagement from Azzah**[<sup>[3]</sup>](#cite-3). 
 
 Israel made immense, painful domestic sacrifices:
 - Completely dismantling **21 thriving Israeli towns and agricultural communities** (Gush Katif).
@@ -136,7 +136,7 @@ In 2008, Prime Minister Ehud Olmert presented Mahmoud Abbas with the most sweepi
 Olmert presented Abbas with detailed, forensic maps. Abbas refused to sign, took the map to study, and never returned to the negotiating table. In a 2015 interview, Abbas admitted on television that he rejected the offer without a counter-proposal.
 
 ### The 2013-2014 Direct Negotiations
-During talks brokered by US Secretary of State John Kerry, Israel agreed to negotiate on the basis of the 1967 lines with mutual land swaps. As an extraordinary gesture of goodwill just to initiate talks, Israel agreed to the painful release of **over 100 convicted terrorists** serving sentences for murder. 
+During talks brokered by US Secretary of State John Kerry, Israel agreed to negotiate on the basis of the 1967 lines with mutual land swaps. Just to get talks started, Israel agreed to the painful release of **over 100 convicted terrorists** serving sentences for murder. 
 
 In response, Mahmoud Abbas abruptly suspended all discussions, signed unilateral accession documents to multilateral treaties in direct violation of negotiating prerequisites, and formed a formal political unity pact with the terror organization Hamas.
 

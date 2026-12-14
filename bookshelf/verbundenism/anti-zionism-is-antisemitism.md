@@ -3,6 +3,7 @@ title: Anti-Zionism is Antisemitism. The Jewish State of Israel
 part: 3
 chapter: 4
 date: 2026-12-10T10:48:50Z
+updated: 2026-12-14T20:35:00Z
 ---
 It takes no investigator to notice the narratives being perpetuated regarding Israel’s right to exist. One of the accusations Israelis unfortunately face on a daily basis is the fallacious, imaginary “distinction” between Zionism and Judaism.
 
@@ -24,13 +25,7 @@ The only logical explanation is the same tribalism that fuels their entire world
 
 Israel’s population comprises 20.9% Arabs. This means that Arab Israelis, with Israeli citizenship, are a recognized ethnic minority and citizens of Israel with full rights and freedoms. There are no differences between one and the other, and the proof is, in all honesty, right under the noses of Western propagandists. The Knesset, which is Israel’s democratic government, houses political parties founded by Arab politicians. This alone completely obliterates the blood libel about being “apartheid” or “racist,” and renders Israel a pluralistic democracy, which places it in the same category as most European countries, as well as Canada and the United States.
 
-This is not a history book, so a deep dive into Israeli and Jewish history would be out of place; but in short: following Israel’s liberation in 1948, it was Arab leaders – both external and internal – who started a violent war. Their explicit goal was to “drive all the Jews into the sea.” Following their defeat, expulsions were hardly the reason why many Arabs left. They were a minuscule part of the equation, and were only done in extreme circumstances where certain villages represented a credible existential threat to Jews. In other words, **as rare as expulsions even were**, only Arabs who were confirmed co-conspirators in the violent war against Jews and Israel were rightfully expelled.
-
-It was not expulsions that led to the decrease in Arab population following Israel’s victory in the war. It was the Arabs themselves leaving unprompted, or **even under direct orders** from Arab leaders, who urged them to leave Israel, promising to destroy it. Much to their dismay, this plan did not work, and Israel successfully regained its independent status in 1948. You may recognize this event as what Muslims call “Nakba,” synonymous with, “The day when our Islamic oppression and antisemitic genocidal movement didn’t work, and we decided to pretend to be victims instead.”
-
-The truth is, no single person ever stopped any of the Arabs from returning to Israel as Arab Israeli citizens. However, all neighboring Islamic states closed their borders to any Arabs in order to fabricate a “Refugee Crisis.” It’s the only Refugee status in the entire history of humanity to be inheritable. As soon as any individual has permanent accommodation, residency and children, they are not refugees – but logic is not part of this anti-Zionist equation after all.
-
-The only Refugee Crisis that has historically taken place is the Jewish Refugee Crisis, where nearly one million Jews were expelled from Islamic states following the re-establishment of Israel and its declaration of independence.
+This is not a history book, so a deep dive into Israeli and Jewish history would be out of place. In short: following Israel’s liberation in 1948, it was Arab leaders – both external and internal – who started a violent war. Their explicit goal was to “drive all the Jews into the sea.” The full history of the war, the Arab flight, the expulsions, and the manufactured “Refugee Crisis” is covered in my article [An Overview of Israel's History](https://thewaspalloy.org/posts/an-overview-of-israels-history/#the-un-partition-and-israel's-independence-(1947-1949)).
 
 Zionism is therefore a liberation movement – nothing more, nothing less. It is no different from the Bulgarian National Liberation Movement. Tribalist ways of thinking may pretend that all forms of nationalism must be rotten to the core, but, much to their dismay, reality is not interested in lying. When someone states that they are “not antisemitic, but simply anti-Zionist,” **they are in fact antisemitic**. Openly admitting that they do not support the existence of a Jewish State is an antisemitic statement, period. Whatever tactic they decide to pull out in the moment cannot withstand the weight of a mere dust particle, let alone true epistemic rigor.
 
