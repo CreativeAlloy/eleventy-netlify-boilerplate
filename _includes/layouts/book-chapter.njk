@@ -11,19 +11,21 @@ section: bookshelf
 {%- set bookChapterList = collections.bookChapters | chaptersOf(book) %}
 {%- set around = bookChapterList | chapterNeighbors(page.url) %}
 {%- set partData = bookData.parts[part - 1] %}
+{#- One-part books (one cover) leave out the "Chapter I" labels -#}
+{%- set singlePart = (bookData.parts | length) == 1 %}
 {%- set chapterAnchor = part | sectionId(chapter) %}
 
 <div class="book-reader" id="book-reader"
   data-book="{{ book }}"
   data-chapter-id="{{ chapterAnchor }}"
   data-chapter-title="{{ title }}"
-  data-chapter-label="{{ part | sectionLabel(chapter) }}"
+  data-chapter-label="{{ part | sectionLabel(chapter, 0, singlePart) }}"
   data-prev="{{ around.prev.url if around.prev else '' }}"
   data-next="{{ around.next.url if around.next else '' }}">
 
   <nav class="book-topbar" aria-label="Book">
     <a class="book-back" href="/bookshelf/{{ book }}/">← {{ bookData.title }}</a>
-    <span class="book-where">Chapter {{ part | roman }} · {% if chapter > 0 %}Section {{ chapter }}{% else %}Opening{% endif %}</span>
+    <span class="book-where">{% if not singlePart %}Chapter {{ part | roman }} · {% endif %}{% if chapter > 0 %}Section {{ chapter }}{% else %}Opening{% endif %}</span>
     <button type="button" class="book-btn book-contents-open" aria-haspopup="dialog" aria-controls="book-contents">Contents</button>
   </nav>
 
@@ -38,12 +40,12 @@ section: bookshelf
           {%- if chapter == 0 and partData.cover %}
           <figure class="book-part-cover">
             <img src="{{ partData.cover }}" width="896" height="1280"
-              alt="Cover of Chapter {{ part | roman }}: {{ partData.title }}">
+              alt="{% if singlePart %}Cover of {{ bookData.title }}{% else %}Cover of Chapter {{ part | roman }}: {{ partData.title }}{% endif %}">
           </figure>
           {%- endif %}
           <header class="book-chapter-head" id="{{ chapterAnchor }}">
             <p class="book-eyebrow">
-              Chapter {{ part | roman }} · {{ partData.title }}{% if chapter > 0 %} · Section {{ chapter }}{% endif %}
+              {%- if singlePart %}{{ bookData.title }}{% else %}Chapter {{ part | roman }} · {{ partData.title }}{% endif %}{% if chapter > 0 %} · Section {{ chapter }}{% endif %}
             </p>
             <h1>{{ title }}</h1>
             {#- Same front matter keys as news posts: `date` (published) and `updated` -#}
@@ -56,7 +58,7 @@ section: bookshelf
             {%- endif %}
           </header>
 
-          {{ content | bookSections(part, chapter) | safe }}
+          {{ content | bookSections(part, chapter, singlePart) | safe }}
 
           <footer class="book-chapter-end">
             <p class="book-chapter-end-mark" aria-hidden="true">❦</p>

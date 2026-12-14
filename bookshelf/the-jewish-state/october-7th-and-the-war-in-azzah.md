@@ -1,0 +1,45 @@
+---
+title: October 7th and the War in Azzah
+part: 1
+chapter: 10
+date: 2026-12-14T18:47:00Z
+---
+October 7th, 2023, is an incredibly dark day in modern history. The sadistic massacre perpetrated by Hamas terrorists - involving rape, torture, immolation, and the slaughter of innocent men, women, and children - was an act of absolute, unambiguous evil. To belittle, deny, or decontextualize this Israeli suffering is a cruel and willful blindness to the atrocities that Hamas, Palestinian Islamic Jihad, Hezbollah, the Houthis, and their state sponsors have committed and continue to commit against Jews and Israelis.
+
+On that day, over 200 civilians were brutally kidnapped and dragged into Gaza as hostages. The IDF's subsequent military operation represents a **proportional action** to a catastrophic violation of Israel's most fundamental birthrights. By performing this massive terrorist attack, Hamas violated Israel's right to security, peace, and self-defense, as well as the safety of thousands of families - and this was not the first time in its history of relentless aggression. The state's primary moral obligation, as established by the principle of self-defense, is to protect the lives and freedom of its citizens. The IDF's response was not an act of aggression, but a necessary and morally righteous fulfillment of that sacred duty - **an act of self-defense**.
+
+In carrying out this duty, the IDF operates under a strict code of conduct that is unparalleled in its efforts to minimize civilian harm, especially when fighting an enemy that deliberately embeds itself within a civilian population. These are not just claims - they are observable, documented procedures. Before conducting strikes on legitimate military targets that have been illegally placed in civilian areas by Hamas, the IDF employs numerous warning methods, including dropping leaflets, making phone calls, and sending text messages to urge non-combatants to evacuate. This profound commitment to ethical conduct stands in stark contrast to the war crimes of their enemies.
+
+This operational reality decisively refutes the malicious and baseless allegations of "genocide" or "deliberate famine." The IDF actively establishes humanitarian corridors and safe zones to facilitate the movement of civilians away from combat areas. Furthermore, the very definition of genocide - a term coined to describe the systematic annihilation of the Jewish people during the Holocaust - involves the intent to destroy a population. Not only is this intent completely absent from Israeli doctrine, but the empirical data proves the opposite: the population in the Gaza Strip has significantly risen in the last few decades.
+
+Hamas's entire strategy is built upon the cynical and disgusting war crime of using human shields. Human shields, in this context, refers both to the deliberate misplacement of civilians in dangerous zones, as well as the underground tunnels running throughout the entire Gaza Strip, hidden underneath buildings where civilians live.
+
+Israel has, in fact, attempted a strategy of counter-terrorist containment before - an equivalent to controlling a raging fire, in the hopes that it would one day be extinguished, where the fire represents Hamas and their terrorism. But October 7th proved beyond any doubt that the fire was never controlled - the entire building had been burning this whole time.
+
+Terrorist organizations like Hamas, Palestinian Islamic Jihad, and their ilk do not function like political parties or "national liberation movements" (a lie so ridiculously absurd it's almost hilarious). They function as **death cults**. Their worldview is not built on a desire to improve life for anybody, but on a fanatical, nihilistic obsession with death, martyrdom, and the annihilation of their perceived enemies. This is not a hyperbolic accusation. It is a direct reading of their own charters, their public statements, and the indoctrination they feed to their children from birth. They celebrate death - both their own and their enemy's - with a fervor that is completely alien and **inhuman** to a life-affirming civilization.
+
+The core verdict and **axiom** that follows from all of this is that the IDF and Israel **are taking the path of least suffering for everyone who is a victim of Hamas' terrorism and oppression.** This is a truth acknowledged by many Arabs living in the Gaza Strip themselves, who have been documented on video thanking the IDF for their liberation and blaming Hamas for every single problem and tragedy they have endured.
+
+*Sources: [Verbundenism - Applying Moral Verbundenism to Modern Military Operations](https://thewaspalloy.org/bookshelf/verbundenism/moral-verbundenism-and-modern-military-operations/), [Verbundenism - The Psychology of Terrorism](https://thewaspalloy.org/bookshelf/verbundenism/the-psychology-of-terrorism/)*
+
+One of my favorite phrases when it comes to Palestinianism is **Schrödinger's Gaza.** Both destroyed and genocided, and thriving in a brand new, atrocious "Nova Restaurant"[<sup>[6]</sup>](/bookshelf/the-jewish-state/citations/#cite-6) (the equivalent of calling your Green Deli "Holocaust Deli"). Both an open-air prison, and a "culturally rich haven" that you can allegedly access via a mere boat (you can't, unless you want to be arrested for breaking a military blockade; and it is not an open-air prison).
+
+Perhaps the solution to the Schrödinger's Gaza problem is to observe Gaza and see exactly what's happening:
+- What's "destroyed" is terrorist infrastructure, tunnels, weapon caches, bases, headquarters, and so on. I wouldn't call it "destruction" in the sense of mindless chaos, if its goal is to purge the Earth of terrorist scum[<sup>[4]</sup>](/bookshelf/the-jewish-state/citations/#cite-4).
+- Nobody can physically freeze in the Middle East unless we have found ourselves in a global Ice Age.
+- And nobody is starving if tons upon tons of food, medications, and other supplies are shipped by the IDF straight into Gaza for non-combatants[<sup>[5]</sup>](/bookshelf/the-jewish-state/citations/#cite-5).
+
+The actual truth is that a large portion of the Northern Azzah Strip is destroyed. However, what people tend to withhold from the public is that the IDF are actually **demolishing terrorist infrastructure,** not your average civilian settlements[<sup>[4]</sup>](/bookshelf/the-jewish-state/citations/#cite-4)[<sup>[5]</sup>](/bookshelf/the-jewish-state/citations/#cite-5). Deleting terrorists and their bases while actively saving civilians and providing them with humanitarian aid is not "genocide," nor is it indiscriminate "destruction."
+
+Tom Fletcher is part of the United Nations, taking on the role of an Aid Chief. He claimed that 14000 babies would starve within 48 hours in Azzah because of the IDF. The United Nations may be an international organization, but they are certainly **not** an exception when it comes to spreading antisemitic narratives. On the contrary, they actively do so on a regular basis[<sup>[7]</sup>](/bookshelf/the-jewish-state/citations/#cite-7).
+
+Moreover, [Tom Fletcher himself admitted this was a lie.](https://www.jpost.com/israel-news/article-856073) The very individual who claimed authority over the narrative admitted its fabrication.
+
+His alleged excuse is that "he was concerned about aid getting into Azzah, so he felt prompted to spread this lie in an attempt to accelerate the process." There are several problems with this excuse:
+1. The IDF are already taking care of humanitarian aid, and have been doing so since October 7th[<sup>[5]</sup>](/bookshelf/the-jewish-state/citations/#cite-5).
+2. There is no genocide in Azzah, and because of the IDF's extensive humanitarian work, no famine either[<sup>[4]</sup>](/bookshelf/the-jewish-state/citations/#cite-4).
+3. Claiming to be a "professional authority figure" and lying in the same breath to further an agenda **you** believe to be important and true is severe malpractice, emotional extortion, and an act of malicious social engineering.
+
+We have countless Gaza flotillas with literal terrorists and their apologists on them[<sup>[8]</sup>](/bookshelf/the-jewish-state/citations/#cite-8). And while these clowns are busy dressing up as terrorists doing provocative TikTok dances, and in general attempting to breach an internationally legal Israeli water blockade multiple times, they haven't exhaled so much as a single breath in solidarity with all the African people being slaughtered.
+
+*Sources: [Perhaps Palestinianism Is a Major Symptom of NPC Syndrome](https://thewaspalloy.org/posts/perhaps-palestinianism-is-a-major-symptom-of-npc-syndrome/), [Critical Thinking Fundamentals - Logical Operations](https://thewaspalloy.org/posts/critical-thinking-fundamentals-logical-operations/), [Critical Thinking Fundamentals - Argumentative Fallacies](https://thewaspalloy.org/posts/critical-thinking-fundamentals-argumentative-fallacies/), [What in Nirvana Am I Witnessing?](https://thewaspalloy.org/posts/what-in-nirvana-am-i-witnessing/)*

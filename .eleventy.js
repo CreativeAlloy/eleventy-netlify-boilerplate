@@ -150,9 +150,11 @@ module.exports = function (eleventyConfig) {
     };
   });
 
-  // Section anchors: §1.4.2 -> id "s1-4-2"
+  // Section anchors: §1.4.2 -> id "s1-4-2". Single-part books drop the part from the label
+  // (§4.2) but keep it in the id, so anchors look the same in every book.
   const sectionId = (part, chapter, n) => `s${part}-${chapter}${n ? `-${n}` : ""}`;
-  const sectionLabel = (part, chapter, n) => `§${part}.${chapter}${n ? `.${n}` : ""}`;
+  const sectionLabel = (part, chapter, n, singlePart) =>
+    `§${singlePart ? "" : `${part}.`}${chapter}${n ? `.${n}` : ""}`;
   eleventyConfig.addFilter("sectionId", sectionId);
   eleventyConfig.addFilter("sectionLabel", sectionLabel);
 
@@ -169,15 +171,20 @@ module.exports = function (eleventyConfig) {
   });
 
   // Number a rendered chapter's <h2> sections and give them stable ids (s<part>-<chapter>-<n>)
-  eleventyConfig.addFilter("bookSections", (html, part, chapter) => {
+  eleventyConfig.addFilter("bookSections", (html, part, chapter, singlePart) => {
     let n = 0;
     return String(html || "").replace(/<h2\b([^>]*)>([\s\S]*?)<\/h2>/g, (m, attrs, inner) => {
       n++;
       const rest = attrs.replace(/\s*id="[^"]*"/, "");
       return `<h2 id="${sectionId(part, chapter, n)}" class="book-section"${rest}>` +
-        `<span class="book-section-num">${sectionLabel(part, chapter, n)}</span> ${inner}</h2>`;
+        `<span class="book-section-num">${sectionLabel(part, chapter, n, singlePart)}</span> ${inner}</h2>`;
     });
   });
+
+  // Numbered sections of a book (its chapters minus the unnumbered openers), for the shelf
+  eleventyConfig.addFilter("sectionCount", chapters =>
+    (chapters || []).filter(ch => ch.data.chapter > 0).length
+  );
 
   // Roman numerals for part numbers (Part I, II, III, ...)
   eleventyConfig.addFilter("roman", num => {

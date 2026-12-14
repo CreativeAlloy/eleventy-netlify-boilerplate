@@ -23,5 +23,19 @@
         "cover": "/static/img/books/verbundenism/3-state-verbundenism.webp"
       }
     ]
+  },
+  "the-jewish-state": {
+    "title": "The Jewish State",
+    "subtitle": "Overview of Israel and Zionism",
+    "author": "Sufian M′Barki",
+    "order": 2,
+    "description": "The history of Israel and Zionism in one volume, from the ancient Kingdoms of Israel and Judah to the present day, compiled from Sufian M′Barki's writing across The Wasp Alloy.",
+    "parts": [
+      {
+        "number": 1,
+        "title": "Overview of Israel and Zionism",
+        "cover": "/static/img/books/the-jewish-state/the-jewish-state.webp"
+      }
+    ]
   }
 }

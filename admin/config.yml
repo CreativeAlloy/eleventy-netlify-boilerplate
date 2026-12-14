@@ -122,6 +122,31 @@ collections:
         picker_utc: true
         required: false
       - { label: "Body", name: "body", widget: "markdown" }
+  - name: "book-the-jewish-state"
+    label: "Book: The Jewish State"
+    label_singular: "The Jewish State Section"
+    folder: "bookshelf/the-jewish-state"
+    create: true
+    slug: "{{slug}}"
+    summary: "{{chapter}} · {{title}}"
+    sortable_fields: ["chapter", "title"]
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Part (always 1: this book has one part)", name: "part", widget: "hidden", default: 1 }
+      - { label: "Section (0 = the Foreword)", name: "chapter", widget: "number", value_type: "int", min: 0 }
+      - label: "Publish Date (leave empty to hide)"
+        name: "date"
+        widget: "datetime"
+        format: "YYYY-MM-DDTHH:mm:ssZ"
+        picker_utc: true
+        required: false
+      - label: "Last Updated (leave empty if never edited)"
+        name: "updated"
+        widget: "datetime"
+        format: "YYYY-MM-DDTHH:mm:ssZ"
+        picker_utc: true
+        required: false
+      - { label: "Body", name: "body", widget: "markdown" }
   # Our pages e.g. About
   - name: "pages"
     label: "Page"
