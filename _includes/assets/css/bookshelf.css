@@ -26,14 +26,23 @@
 	transition: transform 0.3s ease;
 }
 
-.book-fan img:nth-child(1) { z-index: 3; transform: rotate(-6deg); }
-.book-fan img:nth-child(2) { z-index: 2; transform: translateX(14%) rotate(2deg); }
-.book-fan img:nth-child(3) { z-index: 1; transform: translateX(28%) rotate(9deg); }
+/* The fanned, animated stack is for books with several covers */
+.book-fan:not(.book-fan-single) img:nth-child(1) { z-index: 3; transform: rotate(-6deg); }
+.book-fan:not(.book-fan-single) img:nth-child(2) { z-index: 2; transform: translateX(14%) rotate(2deg); }
+.book-fan:not(.book-fan-single) img:nth-child(3) { z-index: 1; transform: translateX(28%) rotate(9deg); }
 
-.shelf-book-link:hover .book-fan img:nth-child(1),
-.book-landing-intro:hover .book-fan img:nth-child(1) { transform: translateX(-2%) rotate(-8deg); }
-.shelf-book-link:hover .book-fan img:nth-child(3),
-.book-landing-intro:hover .book-fan img:nth-child(3) { transform: translateX(33%) rotate(12deg); }
+.shelf-book-link:hover .book-fan:not(.book-fan-single) img:nth-child(1),
+.book-landing-intro:hover .book-fan:not(.book-fan-single) img:nth-child(1) { transform: translateX(-2%) rotate(-8deg); }
+.shelf-book-link:hover .book-fan:not(.book-fan-single) img:nth-child(3),
+.book-landing-intro:hover .book-fan:not(.book-fan-single) img:nth-child(3) { transform: translateX(33%) rotate(12deg); }
+
+/* A single cover stands upright, centered in the same box, so titles line up across a shelf row */
+.book-fan-single img { left: 22.5%; transform-origin: 50% 50%; }
+
+/* ...and gently zooms in on hover, as feedback that it can be opened */
+.shelf-book-link:hover .book-fan-single img,
+.shelf-book-link:focus-visible .book-fan-single img,
+.book-landing-intro:hover .book-fan-single img { transform: scale(1.05); }
 
 @media (prefers-reduced-motion: reduce) {
 	.book-fan img { transition: none; }
@@ -42,6 +51,13 @@
 /* ---------- Shelf page ---------- */
 
 .bookshelf-lead { margin-bottom: 2rem; }
+
+/* main is capped at 37.5em, which leaves room for one book per row; widen it on the shelf
+   so books sit side by side when they fit (the grid still falls back to one column) */
+main:has(.bookshelf) {
+	width: 100%;
+	max-width: min(52em, 100%);
+}
 
 .shelf {
 	display: grid;
