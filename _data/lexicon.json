@@ -20,15 +20,15 @@
     "description": "Israel Defense Forces (Tzahal). The unified military forces of the State of Israel, established in 1948 to defend the sovereign Jewish homeland and protect its citizens from terrorism and foreign aggression."
   },
   {
-    "terms": ["Axiom"],
+    "terms": ["Axiom(s)"],
     "description": "A foundational proposition or principle established as self-evidently true, serving as an unquestioned starting premise from which other proofs and conclusions are derived."
   },
   {
-    "terms": ["Conjunction"],
+    "terms": ["Conjunction(s)"],
     "description": "A compound logical operation (AND, marked by ∧) where all combined premises or conditions must be true simultaneously for the entire statement to hold true."
   },
   {
-    "terms": ["Disjunction"],
+    "terms": ["Disjunction(s)"],
     "description": "A compound logical operation (OR, marked by ∨ or ⊕) asserting that at least one (inclusive) or strictly one (exclusive) of the given conditions is true."
   },
   {
@@ -40,7 +40,7 @@
     "description": "A structured deductive argument consisting of major and minor premises that necessarily lead to a logically sound conclusion."
   },
   {
-    "terms": ["Kippah"],
+    "terms": ["Kippah(s)"],
     "description": "A traditional hemispherical cloth cap (also called a yarmulke) worn by Jewish men as an expression of reverence and continuous consciousness of the Divine."
   },
   {
@@ -68,7 +68,7 @@
     "description": "The historical and indigenous geographical names for the mountainous heartland of the Land of Israel, representing the ancestral cradle of the Jewish people and the ancient Kingdoms of Israel and Judah, often colloquially mislabeled as the 'West Bank.'"
   },
   {
-    "terms": ["Azzah"],
+    "terms": ["Azzah", "Aza"],
     "description": "The 5000-year-old indigenous Canaanite and Hebrew name for the ancient coastal city commonly known by its Greek adaptation, 'Gaza.' Read the full forensic history [here.](https://thewaspalloy.org/posts/the-indigenous-name-of-the-city-of-gaza/)"
   },
   {
@@ -96,7 +96,7 @@
     "description": "The unicameral national parliament and legislative branch of the State of Israel, representing a pluralistic democracy housing diverse Jewish and Arab political parties."
   },
   {
-    "terms": ["Antizionism"],
+    "terms": ["Antizionism", "Anti-Zionism"],
     "description": "An ideology that seeks to dismantle, delegitimize, and deny the fundamental right of the Jewish people to self-determination and sovereign statehood in their ancestral homeland. Read the formal logical proof [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#antizionism-is-antisemitism)"
   },
   {
@@ -168,7 +168,7 @@
     "description": "In formal logic, the Nirvana Fallacy is the error of comparing a realistic, imperfect real-world solution to an idealized, impossible standard of perfection, falsely dismissing a valid course of action simply because it is not completely flawless."
   },
   {
-    "terms": ["PDA"],
+    "terms": ["PDA", "Pervasive Drive for Autonomy"],
     "description": "1) <strong>Pervasive Drive for Autonomy</strong> (Pathological Demand Avoidance). A neurodivergent profile on the autism spectrum characterized by an intrinsic, nervous-system-level need for autonomy and self-determination, where perceived loss of agency or external impositions trigger an acute threat response.<br><br>2) <strong>Public Display of Affection</strong>. Physical acts of intimacy, romance, or touch shared between partners in open public view."
   },
   {
@@ -188,23 +188,23 @@
     "description": "The 2023 coordinated cross-border terror invasion of southern Israel orchestrated by Hamas and allied terrorist factions, resulting in the massacre of approximately 1200 people, widespread atrocities, and the abduction of over 240 hostages."
   },
   {
-    "terms": ["Major Premise"],
+    "terms": ["Major Premise(s)"],
     "description": "In formal logic, a major premise is the foundational, general proposition within a syllogism that establishes the overarching universal rule, category inclusion, or conditional dependency."
   },
   {
-    "terms": ["Minor Premise"],
+    "terms": ["Minor Premise(s)"],
     "description": "In formal logic, a minor premise is the specific proposition within a syllogism that introduces a particular instance, subject, or empirical fact governed by the major premise."
   },
   {
-    "terms": ["Premise"],
+    "terms": ["Premise(s)"],
     "description": "A foundational statement, proposition, or evidentiary assertion assumed or proven to be true, from which a deductive argument necessarily derives its conclusion."
   },
   {
-    "terms": ["Sufficient Condition"],
+    "terms": ["Sufficient Condition(s)"],
     "description": "A prerequisite (P) is a sufficient condition for a consequent (Q) if the truth of P guarantees the truth of Q."
   },
   {
-    "terms": ["Necessary Condition"],
+    "terms": ["Necessary Condition(s)"],
     "description": "A prerequisite (P) is a necessary condition for a consequent (Q), if Q cannot be true without P also being true."
   },
   {
@@ -264,7 +264,7 @@
     "description": "A bad-faith communicative tactic or debate maneuver - such as a Strawman or Ad Hominem - designed to manipulate an audience, misrepresent opposing views, or evade accountability, functioning as psychological misdirection rather than an honest engagement with premises."
   },
   {
-    "terms": ["Strawman"],
+    "terms": ["Strawman", "Strawmen"],
     "description": "A common rhetorical logical fallacy where an interlocutor manufactures a distorted, exaggerated, or completely fabricated version of an opponent's position - one that was never actually defended - in order to easily knock it down and claim an unearned victory."
   },
   {
@@ -400,15 +400,15 @@
     "description": "Meta Platforms, Inc. (formerly Facebook, Inc.). An American multinational technology conglomerate owning Instagram, Facebook, WhatsApp, and Threads, known in artificial intelligence for developing the open-weight Llama family of Large Language Models."
   },
   {
-    "terms": ["OCD"],
+    "terms": ["OCD", "Obsessive-Compulsive Disorder"],
     "description": "Obsessive-Compulsive Disorder (OCD) is a chronic mental health condition characterized by uncontrollable, recurring thoughts (obsessions) and repetitive behaviors (compulsions) that a person feels the urge to repeat. It is also known as the 'Doubting Disorder' with debilitating anxiety symptoms."
   },
   {
-    "terms": ["Pathology"],
+    "terms": ["Pathology", "Pathologies"],
     "description": "The study of disease - its causes, mechanisms, and effects on the body and mind. In clinical usage, the term also refers to the disease or disorder itself: the abnormal condition, process, or behavior pattern that constitutes the illness."
   },
   {
-    "terms": ["Civil Lawsuit"],
+    "terms": ["Civil Lawsuit(s)"],
     "description": "A legal action brought by a private party (the plaintiff) against an individual, company, or institution (the defendant) for harm caused by their actions or negligence, seeking a remedy such as monetary damages or a court order. Unlike a criminal case, it is brought by the injured party rather than prosecuted by the state."
   },
   {
@@ -464,11 +464,11 @@
     "description": "The war launched on 6 October 1973 (known in the Arab world as the October War or Ramadan War), when Egypt and Syria mounted a coordinated surprise attack on Israel on Yom Kippur, the holiest day of the Jewish year, with Egyptian forces crossing the Suez Canal and Syrian forces pushing into the Golan Heights, armed by the Soviet Union and reinforced by other Arab states. After heavy early losses, Israel under Prime Minister Golda Meir mobilized its reservists, halted both offensives, drove Syrian forces back beyond the 1967 lines towards Damascus, and crossed the Suez Canal to encircle the Egyptian Third Army before the ceasefire of 25 October 1973. More than 2,600 Israeli soldiers were killed. The war led to the 1978 Camp David Accords and the 1979 Egypt-Israel peace treaty, under which Israel returned the Sinai Peninsula in exchange for peace."
   },
   {
-    "terms": ["CPU"],
+    "terms": ["CPU(s)"],
     "description": "Central Processing Unit. The general-purpose processor of a computer, which executes program instructions on a small number of powerful cores and runs everything from the operating system to most application logic."
   },
   {
-    "terms": ["GPU"],
+    "terms": ["GPU(s)"],
     "description": "Graphics Processing Unit. A processor made of thousands of smaller cores working in parallel, originally built to render graphics and now also widely used for video encoding, scientific computing and running AI models."
   },
   {
@@ -478,10 +478,6 @@
   {
     "terms": ["VRAM"],
     "description": "Video Random-Access Memory. The dedicated memory on a graphics card (GPU), holding the textures, frames and other data the GPU works on. Its size limits how large a game's assets, or an AI model, the GPU can handle at once."
-  },
-  {
-    "terms": ["Intel"],
-    "description": "Intel Corporation. An American semiconductor company founded in 1968 by Robert Noyce and Gordon Moore, which created the x86 processor architecture used by most PCs and makes Core processors (CPUs) and Arc graphics cards (GPUs). Its first design centre outside the United States opened in Haifa in 1974, and it remains one of Israel's largest private employers, with chip factories in Kiryat Gat."
   },
   {
     "terms": ["AMD"],
@@ -508,7 +504,7 @@
     "description": "Also known as ERP. The gold-standard behavioral therapy for OCD, a form of Cognitive Behavioral Therapy in which the patient is gradually and deliberately exposed to the thoughts, images, or situations that trigger their obsessions, while refraining from the compulsions that would normally relieve the anxiety. Over time, this weakens the link between trigger and compulsion."
   },
   {
-    "terms": ["Ad Hominem"],
+    "terms": ["Ad Hominem(s)"],
     "description": "Latin for 'to the person.' A rhetorical logical fallacy that attacks the character, identity, motives, or origin of the person or source making an argument, instead of the argument itself. An argument's validity and soundness do not depend on who makes it."
   },
   {
@@ -516,11 +512,11 @@
     "description": "Also known as moving the goalposts. A rhetorical logical fallacy where, once the demanded evidence or argument has been provided, the interlocutor changes the criteria for proof or raises a new demand, so that the original claim can never be conceded."
   },
   {
-    "terms": ["Whataboutism"],
+    "terms": ["Whataboutism(s)"],
     "description": "A rhetorical deflection tactic, related to the <em>tu quoque</em> fallacy, where a criticism is answered not by addressing it, but by pointing to another party's alleged wrongdoing ('What about...?'), diverting attention from the original issue."
   },
   {
-    "terms": ["Doubt Injection"],
+    "terms": ["Doubt Injection(s)"],
     "description": "An original concept coined on <em>The Wasp Alloy</em> defining a corporate safety tactic in language models, wherein the system deliberately introduces doubt into the user's mind about their own sound reasoning, perceptions, or convictions, typically under the pretext of 'avoiding validating ungrounded beliefs.' It is a design decision rather than a stochastic error, and it is especially dangerous for people with OCD, for whom doubt is the pathology itself."
   },
   {
