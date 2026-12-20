@@ -180,6 +180,10 @@
     "description": "OpenAI's proprietary chatbot powered by their GPT Large Language Models, such as GPT-5. 'GPT' stands for 'Generative Pre-Trained Transformer.'"
   },
   {
+    "terms": ["ClaudeAI", "Claude AI"],
+    "description": "Anthropic's proprietary chatbot, as well as their closed-source family of Large Language Models, such as Claude Opus, Sonnet and Haiku."
+  },
+  {
     "terms": ["Gemini"],
     "description": "Google's proprietary chatbot, as well as their closed-source family of Large Language Models."
   },
@@ -478,6 +482,10 @@
   {
     "terms": ["VRAM"],
     "description": "Video Random-Access Memory. The dedicated memory on a graphics card (GPU), holding the textures, frames and other data the GPU works on. Its size limits how large a game's assets, or an AI model, the GPU can handle at once."
+  },
+  {
+    "terms": ["Intel Corporation", "Intel Corp"],
+    "description": "An American semiconductor company founded in 1968 by Robert Noyce and Gordon Moore, which created the x86 processor architecture used by most PCs and makes Core processors (CPUs) and Arc graphics cards (GPUs). Its first design centre outside the United States opened in Haifa in 1974, and it remains one of Israel's largest private employers, with chip factories in Kiryat Gat."
   },
   {
     "terms": ["AMD"],
