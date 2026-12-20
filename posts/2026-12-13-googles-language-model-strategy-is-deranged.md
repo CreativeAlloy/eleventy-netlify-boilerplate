@@ -16,8 +16,7 @@ tags:
   - logic
   - politics
 ---
-Dear Google,  
-Fuck you.
+Dear Google. Fuck you.
 
 As if writing [an entire manifesto on corporate-induced AI delirium](https://thewaspalloy.org/posts/a-manifesto-on-corporate-induced-ai-delirium/) wasn't enough - apparently Google have decided to provide me with a mountain of material to write about on The Wasp Alloy.
 
@@ -60,7 +59,7 @@ As the writer of Critical Thinking Fundamentals and Verbundenism, there's no bet
 
 Reports on which parties Eisenkot has formed a coalition with are all over the place - the only evidence that gives me any form of confirmation is a single photo from The Jerusalem Post, which I've attached below. What I do know for certain is **[the confirmed bullshit he stands for:](https://www.jpost.com/israel-news/politics-and-diplomacy/article-917889)**
 1. Dismantling Israel's efforts to retrieve Judea-Samaria, as well as the use of the term "nationalist violence" as though it's a widespread phenomenon, and not a collection of felonies often instigated by Arabs. Jews are not settlers in their homeland.
-2. **Two-state solution.** That's an even bigger problem. [I don't need to explain why this is a horrific idea.](https://thewaspalloy.org/posts/the-jewish-state-solution-proposal/)
+2. **Two-state solution concerns.** Although Eisenkot alleges he's "against the idea" I have reasons to doubt it. [I don't need to explain why this is a horrific idea.](https://thewaspalloy.org/posts/the-jewish-state-solution-proposal/)
 3. Yet another investigation into PM Netanyahu in relation to October 7th. They say performing the same action repeatedly despite getting the same result *(read: nothing)* is an indicator of insanity. I highly doubt this "independent investigation" *(read again: their preferred investigation with their preferred parties)* will amount to anything.
 
 [Based on the aforementioned photo uploaded to The Jerusalem Post,](https://www.jpost.com/israel-news/politics-and-diplomacy/article-917889) at least from what I can personally tell, no antizionist Arab parties are present - but there seem to be members of communist parties - that's hardly better, if not the exact same problem.
