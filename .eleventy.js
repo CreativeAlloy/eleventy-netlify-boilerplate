@@ -25,6 +25,41 @@ function loadJson(file) {
 // Escape a string for literal use inside a RegExp
 const escapeRe = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 
+// Turn _data/lexicon.json into a flat list of { term, title, definition }, one per spelling.
+// Format: [{ "terms": ["Large Language Model(s)", "LLM(s)"], "description": "..." }, ...]
+//   - "(s)" means "match both with and without the s": "LLM(s)" matches LLM and LLMs.
+//   - The first term (without "(s)") is the popup title for every spelling of the entry.
+// The old { "Term": "description" } format is still accepted.
+function expandLexicon(data) {
+  const entries = Array.isArray(data)
+    ? data
+    : Object.entries(data || {}).map(([term, description]) => ({ terms: [term], description }));
+
+  const variants = [];
+  for (const entry of entries) {
+    const terms = Array.isArray(entry.terms) ? entry.terms : [entry.terms];
+    if (!terms.length || !terms[0] || !entry.description) continue;
+    const title = terms[0].replace(/\(s\)/g, "");
+    for (const term of terms) {
+      const spellings = term.includes("(s)")
+        ? [term.replace(/\(s\)/g, ""), term.replace(/\(s\)/g, "s")]
+        : [term];
+      for (const spelling of spellings) variants.push({ term: spelling, title, definition: entry.description });
+    }
+  }
+  return variants;
+}
+
+// Build the RegExp source for one lexicon spelling, as it appears in rendered HTML:
+// "&" is written "&amp;" there, and a space or a hyphen matches either one.
+function lexiconPattern(term) {
+  return term
+    .replace(/&amp;/g, "&")
+    .split(/[ -]/)
+    .map(part => escapeRe(part).replace(/&/g, "&amp;"))
+    .join("[ -]");
+}
+
 module.exports = function (eleventyConfig) {
 
   // Reset cached JSON data at the start of every (re)build
@@ -365,24 +400,25 @@ module.exports = function (eleventyConfig) {
     // Posts (post-main-content) and book chapters (book-content) get lexicon tooltips
     if (outputPath && outputPath.endsWith(".html") && /<article class="(?:post-main-content|book-content)"/.test(content)) {
 
-      const currentLexicon = loadJson("./_data/lexicon.json");
+      const lexicon = expandLexicon(loadJson("./_data/lexicon.json"));
 
       return content.replace(/(<article class="(?:post-main-content|book-content)">)([\s\S]*?)(<\/article>)/, (match, openTag, body, closeTag) => {
         let updatedBody = body;
 
-        // 1. Sort entries by length descending so longest compound phrases match first
-        const sortedEntries = Object.entries(currentLexicon).sort((a, b) => b[0].length - a[0].length);
+        // 1. Sort spellings by length descending so longest compound phrases match first
+        const sortedEntries = [...lexicon].sort((a, b) => b.term.length - a.term.length);
 
-        for (const [term, definition] of sortedEntries) {
+        for (const { term, title, definition } of sortedEntries) {
           const safeDef = definition.replace(/"/g, '&quot;');
+          const safeTitle = title.replace(/"/g, '&quot;');
 
           // 2. Protect existing <a>, <h1-6>, <pre>, <code>, and ALREADY WRAPPED .lexicon-term spans
-          const regex = new RegExp(`(<a\\b[^>]*>[\\s\\S]*?<\\/a>|<span\\b[^>]*class="[^"]*lexicon-term[^"]*"[^>]*>[\\s\\S]*?<\\/span>|<h[1-6]\\b[^>]*>[\\s\\S]*?<\\/h[1-6]>|<pre\\b[^>]*>[\\s\\S]*?<\\/pre>|<code\\b[^>]*>[\\s\\S]*?<\\/code>|<script\\b[^>]*>[\\s\\S]*?<\\/script>|<style\\b[^>]*>[\\s\\S]*?<\\/style>|<textarea\\b[^>]*>[\\s\\S]*?<\\/textarea>|<[^>]+>)|\\b(${escapeRe(term)})\\b`, "gi");
+          const regex = new RegExp(`(<a\\b[^>]*>[\\s\\S]*?<\\/a>|<span\\b[^>]*class="[^"]*lexicon-term[^"]*"[^>]*>[\\s\\S]*?<\\/span>|<h[1-6]\\b[^>]*>[\\s\\S]*?<\\/h[1-6]>|<pre\\b[^>]*>[\\s\\S]*?<\\/pre>|<code\\b[^>]*>[\\s\\S]*?<\\/code>|<script\\b[^>]*>[\\s\\S]*?<\\/script>|<style\\b[^>]*>[\\s\\S]*?<\\/style>|<textarea\\b[^>]*>[\\s\\S]*?<\\/textarea>|<[^>]+>)|\\b(${lexiconPattern(term)})\\b`, "gi");
 
           updatedBody = updatedBody.replace(regex, (m, tag, word) => {
             // If it matched any protected tag or an already-wrapped span, leave it untouched
             if (tag) return tag;
-            return `<span class="lexicon-term" data-term="${term}" data-definition="${safeDef}" tabindex="0">${word}</span>`;
+            return `<span class="lexicon-term" data-term="${safeTitle}" data-definition="${safeDef}" tabindex="0">${word}</span>`;
           });
         }
 

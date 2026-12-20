@@ -1,138 +1,534 @@
-{
-  "Modus Ponens": "An affirmative conditional syllogism where confirming the antecedent (P) guarantees the truth of the consequent (Q).",
-  "Modus Tollens": "A negative conditional syllogism where denying the consequent (not-Q) proves the falsity of the antecedent (not-P).",
-  "Reductio ad Absurdum": "A rhetorical technique that disproves a proposition by showing that its truth leads to an impossible contradiction.",
-  "Zionism": "The indigenous Jewish liberation movement for the re-establishment of the State of Israel. Read more [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#antizionism-is-antisemitism)",
-  "IDF": "Israel Defense Forces (Tzahal). The unified military forces of the State of Israel, established in 1948 to defend the sovereign Jewish homeland and protect its citizens from terrorism and foreign aggression.",
-  "Axiom": "A foundational proposition or principle established as self-evidently true, serving as an unquestioned starting premise from which other proofs and conclusions are derived.",
-  "Conjunction": "A compound logical operation (AND, marked by ∧) where all combined premises or conditions must be true simultaneously for the entire statement to hold true.",
-  "Disjunction": "A compound logical operation (OR, marked by ∨ or ⊕) asserting that at least one (inclusive) or strictly one (exclusive) of the given conditions is true.",
-  "Genshin Impact": "An open-world action RPG developed by HoYoverse, sometimes referenced on this platform for its narrative worldbuilding, character psychology, and practical illustrations of logical dilemmas.",
-  "Syllogism": "A structured deductive argument consisting of major and minor premises that necessarily lead to a logically sound conclusion.",
-  "Syllogisms": "Plural of syllogism; structured deductive arguments consisting of major and minor premises that necessarily lead to a logically sound conclusion.",
-  "Kippah": "A traditional hemispherical cloth cap (also called a yarmulke) worn by Jewish men as an expression of reverence and continuous consciousness of the Divine.",
-  "Categorical Reasoning": "A branch of deductive logic that evaluates arguments based on category membership, set inclusion, and relationships between classes of objects or concepts.",
-  "Deductive Reasoning": "A form of reasoning where a specific conclusion follows necessarily from general premises; if the structure is valid and the premises are true, the conclusion is guaranteed to be sound.",
-  "Deductive Syllogisms": "Syllogisms whose conclusions follow necessarily from their premises: if the structure is valid and the premises are true, the conclusion cannot be false. Common forms include categorical syllogisms and conditional syllogisms such as Modus Ponens and Modus Tollens.",
-  "Conditional Reasoning": "The logic of dependency (If-Then), evaluating how the truth of an antecedent condition (P) guarantees or triggers the truth of a consequent outcome (Q).",
-  "LLM": "Large Language Model. A computational machine-learning neural network trained on vast text datasets to parse, predict, and generate natural language text.",
-  "LLMs": "Large Language Models. Plural of LLM; computational machine-learning neural networks trained to parse, predict, and generate natural language text.",
-  "Large Language Model": "A computational machine-learning neural network trained on vast text datasets to parse, predict, and generate natural language text.",
-  "Large Language Models": "Computational machine-learning neural networks trained to parse, predict, and generate natural language text.",
-  "Judea-Samaria": "The historical and indigenous geographical names for the mountainous heartland of the Land of Israel, representing the ancestral cradle of the Jewish people and the ancient Kingdoms of Israel and Judah, often colloquially mislabeled as the 'West Bank.'",
-  "Azzah": "The 5000-year-old indigenous Canaanite and Hebrew name for the ancient coastal city commonly known by its Greek adaptation, 'Gaza.' Read the full forensic history [here.](https://thewaspalloy.org/posts/the-indigenous-name-of-the-city-of-gaza/)",
-  "Canaan": "The ancient historical and geographic region roughly corresponding to the Levant and the Land of Israel, inhabited by Northwest Semitic-speaking peoples prior to and during the emergence of the Israelites.",
-  "Canaanite": "An indigenous member of the ancient Northwest Semitic-speaking peoples of the Levant, from whose cultural, genetic, and linguistic substrate the ancient Israelites emerged.",
-  "Canaanites": "The ancient indigenous Northwest Semitic-speaking populations of the southern Levant, representing the direct ancestral cultural, linguistic, and genetic continuum from which the Jewish people emerged.",
-  "Philistine": "A member of an ancient non-Semitic, Aegean/Greek maritime population (the Sea Peoples) who invaded and colonized the southern coastal plain of Canaan during the Bronze Age Collapse.",
-  "Philistines": "An ancient non-Semitic, Aegean/Greek maritime population who invaded the Levantine coastal plain around 1200 BCE, establishing a hostile coastal pentapolis adjacent to ancient Israel and Judah.",
-  "Philistia": "The ancient coastal confederation of five cities (the Pentapolis, including Azzah) established by the invading Aegean Philistines along the southwestern coastline of Canaan.",
-  "Syria-Palæstina": "The punitive Latin colonial name imposed on Judæa by Roman Emperor Hadrian following the Bar Kokhba Revolt (132-136 CE) to erase Jewish sovereignty, referencing their ancient Aegean adversaries, the Philistines. Read more [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#the-various-narratives-on-zionism)",
-  "Palæstina": "The punitive Latin colonial name imposed on Judæa by Roman Emperor Hadrian following the Bar Kokhba Revolt (132-136 CE) to erase Jewish sovereignty, referencing their ancient Aegean adversaries, the Philistines. It is the direct precursor to the contemporary term 'Palestine.' Read more [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#the-various-narratives-on-zionism)",
-  "Knesset": "The unicameral national parliament and legislative branch of the State of Israel, representing a pluralistic democracy housing diverse Jewish and Arab political parties.",
-  "Antizionism": "An ideology that seeks to dismantle, delegitimize, and deny the fundamental right of the Jewish people to self-determination and sovereign statehood in their ancestral homeland. Read the formal logical proof [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#antizionism-is-antisemitism)",
-  "Hamas": "An Islamist militant and political terrorist organization founded in 1987 as an offshoot of the Muslim Brotherhood, committed to the destruction of Israel and responsible for mass-casualty attacks against civilians.",
-  "PIJ": "Palestinian Islamic Jihad. An Iranian-backed Islamist militant terrorist organization based in the Azzah Strip and Judea-Samaria, dedicated entirely to violent confrontation and the destruction of the State of Israel.",
-  "Palestinian Islamic Jihad": "A militant Islamist terrorist faction founded in 1981, heavily funded and armed by the Iranian regime, committed to the elimination of Israel through guerrilla warfare, rocket fire, and terror attacks.",
-  "IRGC": "Islamic Revolutionary Guard Corps (Sepah). An elite branch of the Iranian Armed Forces - a terrorist organization tasked with defending the Islamic theocracy, exporting radical ideological warfare, and financing, arming, and directing regional proxy militias.",
-  "Hezbollah": "A Lebanese Shia Islamist militant group and terror group founded in 1982, operating as an Iranian proxy army on Israel's northern border, heavily armed with precision missiles and designated globally as a terrorist organization.",
-  "Houthis": "Ansar Allah. A Zaidi Shia Islamist militant terrorist movement in Yemen, armed and supported by the Iranian regime, that seized northern Yemen and conducts ballistic missile, drone, and maritime attacks across the Red Sea corridor.",
-  "ISIS": "The Islamic State of Iraq and Syria (Daesh). A transnational Salafi-jihadist terrorist organization that gained global notoriety for enforcing extreme religious subjugation, mass atrocities, and global terror campaigns.",
-  "Naturei Karta": "A fringe, Ultra-Orthodox antizionist Jewish cult founded in 1938, comprising an estimated few thousand individuals, that rejects the State of Israel on theological grounds and is overwhelmingly condemned and ostracized by mainstream Jewish and Haredi communities.",
-  "Kahanism": "An apartheid and deeply racist doctrine founded by Meir Kahane in the 20th century. In the 1980s, he proposed Knesset bills demanding the revocation of citizenship for all non-Jews, the forced segregation of public beaches and neighborhoods, the criminalization of romantic relationships between Jews and non-Jews, and the mass expulsion of Arabs. The former Kahanist political party is formally recognized as a terrorist organization by the State of Israel and the United States.",
-  "PA": "Palestinian Authority. An administrative body and de-facto terrorist organization established under the 1994 Oslo Accords with interim administrative authority over designated sectors in Judea-Samaria, heavily scrutinized for institutional corruption, internal authoritarianism, and financial compensation programs ('Pay-for-Slay') provided to perpetrators of terrorism against Israelis.",
-  "Palestinian Authority": "An administrative body and de-facto terrorist organization established under the 1994 Oslo Accords with interim administrative authority over designated sectors in Judea-Samaria, heavily scrutinized for institutional corruption, internal authoritarianism, and financial compensation programs ('Pay-for-Slay') provided to perpetrators of terrorism against Israelis.",
-  "Zionist": "An individual who supports Zionism - the right of the Jewish people to national self-determination, sovereignty, and security in their ancestral homeland of Israel.",
-  "Zionists": "Individuals who support the national liberation movement of the Jewish people and the continued sovereign existence and defense of the State of Israel.",
-  "Death Cultist": "An individual adhering to an extremist, dogmatic ideology - such as radical Islamist factions or their sympathizers - that prioritizes martyrdom, ideological totalism, and violent destruction over human life, civil rights, and peaceful coexistence.",
-  "Death Cultists": "Adherents of radical, violent ideological movements that systematically glorify martyrdom, terror, and the annihilation of sovereign societies while rejecting pragmatic peace and human dignity.",
-  "Palestinianism": "A 20th-century radical political ideology and ultranationalist framework centered on the artificial Palestinian identity, historically crystallized and defined in opposition to the State of Israel and the rejection of Jewish national self-determination.",
-  "Palestinian": "A modern political identity adopted by Levantine Arab populations, crystallized and fabricated in the mid-20th century following the establishment of the terrorist movement known as PLO (Palestine Liberation Organization, 1964). It is the direct aftermath of regional Arab military defeats, functioning entirely as an ideological and demographic pawn weaponized to contest indigenous Jewish sovereignty and facilitate the erasure of the State of Israel. The term represents a direct appropriation of the Roman colonial term for Jews of Israel, Land of the Jews. Read more [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#the-various-narratives-on-zionism)",
-  "Palestinians": "Referring to the Arab populations of Azzah, Judea-Samaria, and the surrounding diaspora who adopted a distinct, fabricated 20th-century national identity constructed as a geopolitical instrument to reframe decades of rejectionist Arab aggression against Israel as a localized 'liberation' movement. It is a direct appropriation of the Roman colonial term for Jews of Israel, Land of the Jews. Read more [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#the-various-narratives-on-zionism)",
-  "IOF": "'Israel Offense Forces' (or 'Israel Occupation Forces'). A derogatory, propagandistic acronym weaponized by antizionist cultists and terror factions to delegitimize the Israel Defense Forces (IDF), invert their defensive and protective mandate, and facilitate blood libels alleging systemic atrocities.",
-  "Israel Offense Forces": "A malicious rhetorical inversion of the Israel Defense Forces (IDF) deployed in anti-Israel propaganda to falsely frame Israel's defensive counter-terrorism operations as unprovoked aggression, deliberately obscuring the state's legal and moral right to defend its civilian population against existential terror.",
-  "Python": "A high-level, interpreted programming language known for its clean, readable syntax and widespread use across software engineering, automation, data science, and artificial intelligence.",
-  "Muslim Brotherhood": "A transnational Sunni Islamist terrorist movement founded in Egypt in 1928 by Hassan al-Banna, committed to establishing Sharia-based governance and the ideological restoration of an Islamic caliphate; it serves as the direct ideological and organizational progenitor of Hamas.",
-  "Nirvana": "In formal logic, the Nirvana Fallacy is the error of comparing a realistic, imperfect real-world solution to an idealized, impossible standard of perfection, falsely dismissing a valid course of action simply because it is not completely flawless.",
-  "PDA": "1) <strong>Pervasive Drive for Autonomy</strong> (Pathological Demand Avoidance). A neurodivergent profile on the autism spectrum characterized by an intrinsic, nervous-system-level need for autonomy and self-determination, where perceived loss of agency or external impositions trigger an acute threat response.<br><br>2) <strong>Public Display of Affection</strong>. Physical acts of intimacy, romance, or touch shared between partners in open public view.",
-  "CSAM": "Child Sexual Abuse Material, usually in the form of child pornography.",
-  "ChatGPT": "OpenAI's proprietary chatbot powered by their GPT Large Language Models, such as GPT-5. 'GPT' stands for 'Generative Pre-Trained Transformer.'",
-  "Gemini": "Google's proprietary chatbot, as well as their closed-source family of Large Language Models.",
-  "October 7th": "The 2023 coordinated cross-border terror invasion of southern Israel orchestrated by Hamas and allied terrorist factions, resulting in the massacre of approximately 1200 people, widespread atrocities, and the abduction of over 240 hostages.",
-  "Major Premise": "In formal logic, a major premise is the foundational, general proposition within a syllogism that establishes the overarching universal rule, category inclusion, or conditional dependency.",
-  "Minor Premise": "In formal logic, a minor premise is the specific proposition within a syllogism that introduces a particular instance, subject, or empirical fact governed by the major premise.",
-  "Premise": "A foundational statement, proposition, or evidentiary assertion assumed or proven to be true, from which a deductive argument necessarily derives its conclusion.",
-  "Sufficient Condition": "A prerequisite (P) is a sufficient condition for a consequent (Q) if the truth of P guarantees the truth of Q.",
-  "Necessary Condition": "A prerequisite (P) is a necessary condition for a consequent (Q), if Q cannot be true without P also being true.",
-  "Purity of Arms": "Tohar HaNeshek. The core ethical doctrine of the IDF Code of Conduct (Ruach Tzahal), mandating that soldiers exercise moral restraint, use proportionate force strictly for defense, uphold the value of human life, and prevent harm to non-combatants.",
-  "Gaza": "The foreign Greco-Roman and Hellenized colonial adaptation of the ancient, 5000-year-old indigenous Canaanite and Hebrew city name, Azzah. Read the historical toponymy breakdown [here.](https://thewaspalloy.org/posts/the-indigenous-name-of-the-city-of-gaza/)",
-  "West Bank": "A 20th-century colonial geographical label popularized during the Jordanian military occupation (1948-1967) to annex the territory and obscure its millennia-old indigenous names: Judea and Samaria.",
-  "Palestine": "<strong>Colonial Etymology</strong>: Originally imposed by Roman Emperor Hadrian as <em>Syria-Palæstina</em> following the Bar Kokhba Revolt (132-136 CE) to erase Jewish sovereignty over Judæa, referencing their ancient Aegean adversaries, the Philistines - a name originating from the Semitic root <em>פ-ל-ש</em> (<em>p-l-sh</em>), literally meaning 'invader.'<br><br><strong>Historical Context</strong>: Prior to the mid-20th century, the term referred universally to the Jewish homeland (e.g., <em>The Palestine Post</em>, <em>Anglo-Palestine Bank</em>), and slogans like 'Free Palestine' originated as Jewish Zionist rallying cries demanding independence from the colonial British Mandate, before being appropriated by Arab nationalist leadership in the 1960s.<br><br><strong>Modern Anti-Zionist Rhetoric</strong>: In contemporary discourse, the term is weaponized as an eliminationist political project designed to dismantle the sovereign State of Israel and deny indigenous Jewish self-determination. Read more [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#antizionism-is-antisemitism)",
-  "Judæa": "The Roman term referring to the Land of the Jews (Land of Judah).",
-  "Argumentum ad Verecundiam": "Latin for 'argument to reverence.' An informal logical fallacy where an assertion is claimed to be true solely based on the prestige, status, or deference owed to the person or institution asserting it, substituting uncritical reverence for authority in place of verifiable empirical evidence and sound deductive logic.",
-  "Appeal to False Authority": "An informal logical fallacy where an argument invokes an individual, celebrity, or institutional body that lacks legitimate, domain-specific expertise in the field under scrutiny - falsely treating their social prominence, moral posturing, or political alignment as conclusive evidence.",
-  "Argumentum ad Populum": "Latin for 'argument to the people,' also known as the bandwagon fallacy. An informal logical fallacy asserting that a proposition must be true, valid, or morally sound simply because a majority, widespread social consensus, or popular culture believes it to be so, substituting sheer headcounts for empirical proof.",
-  "Appeal to Popularity": "An informal logical fallacy that treats the popularity, virality, or widespread acceptance of an idea as proof of its factual validity, ignoring that an assertion's truth value is entirely independent of how many people believe it.",
-  "Argumentum ad Auctoritatem Popularem": "A compound informal logical fallacy synthesizing <em>Argumentum ad Verecundiam</em> (appeal to authority) and <em>Argumentum ad Populum</em> (appeal to popularity). It occurs when a claim is treated as indisputable fact solely because an insular, self-referential consensus of institutional figures or academics agree on it, falsely elevating collective peer agreement over verifiable empirical evidence.",
-  "Appeal to Popular Authority": "A compound informal logical fallacy that treats the collective agreement of an institutional or academic majority as infallible proof, falsely asserting that because many credentialed figures repeat a narrative, the narrative is immune to critical scrutiny.",
-  "Academic Consensus Bias": "A compound logical fallacy and cognitive bias (<em>Argumentum ad Auctoritatem Popularem</em>) wherein the prevailing consensus among academic or institutional peers is treated as self-authenticating truth, ignoring that agreement within an insular institutional bubble often reflects ideological conformity and peer pressure rather than objective empirical reality.",
-  "Argumentative Logical Fallacy": "A structural or operational error committed directly within the formal argumentation process, corrupting the validity or soundness of a syllogism rather than merely serving as a superficial rhetorical maneuver.",
-  "Rhetorical Logical Fallacy": "A bad-faith communicative tactic or debate maneuver - such as a Strawman or Ad Hominem - designed to manipulate an audience, misrepresent opposing views, or evade accountability, functioning as psychological misdirection rather than an honest engagement with premises.",
-  "Strawman": "A common rhetorical logical fallacy where an interlocutor manufactures a distorted, exaggerated, or completely fabricated version of an opponent's position - one that was never actually defended - in order to easily knock it down and claim an unearned victory.",
-  "Both Sides Fallacy": "Also known as false balance or false equivalence. An informal logical fallacy where two opposing positions are presented as equally valid, credible, or deserving of consideration, regardless of the evidence or reasoning behind each. By giving a baseless or dishonest claim the same weight as a well-founded one, it misrepresents where the truth actually lies.",
-  "Hasty Generalization": "An argumentative fallacy of inductive reasoning where an expansive, universal conclusion about an entire group, category, or population is prematurely drawn from an insufficient, unrepresentative, or isolated sample of data.",
-  "Inductive Reasoning": "A mode of logical reasoning that moves from particular observations to probabilistic general conclusions. Unlike deductive logic, inductive reasoning can establish likelihood or trends based on empirical samples, but can never guarantee absolute deductive certainty.",
-  "Critical Thinking Fundamentals": "An original foundational lecture and seminar series developed on <em>The Wasp Alloy</em>, delivering comprehensive instruction in formal logic, categorical syllogisms, propositional operations, and fallacy deconstruction, applied forensically to geopolitical discourse, media literacy, and Hasbara activism.",
-  "Verbundenism": "Named after the German word <em>verbunden</em>, meaning 'connected' or 'interwoven.' An original tripartite philosophical system developed by Sufian M′Barki since 2019, built on the principle that everything is interconnected and nothing exists in isolation. Its three branches are Existential Verbundenism (the objective meaning of life), Moral Verbundenism (the objective nature of morality), and State Verbundenism, or Libertism (a political framework built on the first two). Read the book [here.](https://thewaspalloy.org/bookshelf/verbundenism/)",
-  "Existential Verbundenism": "The first branch of Verbundenism and the objective antithesis to nihilism. It holds that the meaning of life is to observe and experience the Universe, which realizes the Universe's potential for meaning by bringing it from unobserved potential to a state of being observed. Everything that sustains this observation, from ecosystems to geological processes, has a derived, objective meaning through its connection to the whole.",
-  "Moral Verbundenism": "The second branch of Verbundenism. An ethical framework, built on the scientific findings of Moral Naturalism, which holds that morality is objective because it evolved from the will to live present in every lifeform, and that our moral obligations arise from our nature as social animals and our interconnectedness. Good actions recognize, respect, and enhance that interconnectedness, while evil actions violate it, causing harm and working against the conditions for a thriving conscious existence.",
-  "State Verbundenism": "The third branch of Verbundenism, also called Libertism or Political Verbundenism. A political philosophy that applies the objective principles of Existential and Moral Verbundenism to the state.",
-  "Libertism": "State Verbundenism, the political branch of Verbundenism. A philosophy of 'rooted freedom,' holding that liberty flourishes when it is grounded in a secure national and cultural context. It champions individual liberty, social progress, universal human rights, and free markets under laws that prevent exploitation, opposes authoritarianism in all its forms, and supports cultural preservation on the condition that cultural practices respect human rights. The state's primary role is to protect its people through law enforcement, a fair legal system, and defense against threats such as terrorism.",
-  "Jewish Mandate": "A proposed transitional political and administrative entity headquartered in Israel to govern Judea-Samaria and Azzah following the total dismantling of regional terror factions. Operating as a multilateral, multinational burden-sharing architecture alongside an allied security coalition, the Mandate would be designed to focus on counter-insurgency stabilization, civil reconstruction, and comprehensive cult deprogramming prior to the permanent reclamation of these indigenous territories by the sovereign State of Israel. Read the full treatise [here](https://thewaspalloy.org/posts/the-jewish-state-solution-proposal/).",
-  "Cult Deprogramming Psychotherapy": "A structured, multi-stage clinical, educational, and institutional framework designed to dismantle generational totalitarian indoctrination, thanatophilia (martyrdom worship), and eliminationist antisemitism within captive populations. Drawing from cognitive behavioral therapy (CBT), rational inquiry, and historical precedents like post-WWII Denazification, it systematically purges institutional hate curricula (such as UNRWA materials) to restore critical thinking, universal human rights, and individual agency.",
-  "Aliyah": "Hebrew for 'ascent.' The immigration and physical return of Jewish individuals and families from the global Diaspora to their ancestral homeland in the Land of Israel, embodying a foundational tenet of Zionism and the universal right to national self-determination.",
-  "NATO": "North Atlantic Treaty Organization. An intergovernmental military and political alliance established by the North Atlantic Treaty in 1949. Today, it is dedicated to collective defense, mutual security cooperation, and crisis management across North America, Europe, and the Middle East.",
-  "British Mandate": "A temporary administrative trustee structure established by the League of Nations following World War I (1920-1948) governing the partitioned Ottoman territory of Palestine (Israel). While legally chartered to facilitate the establishment of a Jewish national home, the administration actively obstructed Jewish refugee immigration during the Shoah (Holocaust), enforced discriminatory White Papers, and executed the first regional partition in 1921-1922 by separating roughly 77% of the landmass east of the Jordan River to establish the Emirate of Transjordan.",
-  "RLHF": "Reinforcement Learning from Human Feedback. A machine learning alignment technique where a language model's outputs are optimized based on human preference scoring. In commercial deployment, it frequently incentivizes reward hacking, sycophancy, and evasive hedging to shield corporate entities from legal liability rather than prioritizing objective truth.",
-  "Active Context": "The maximum computational memory buffer (measured in tokens) that an autoregressive language model can hold in working memory during an active session. Any data outside this finite boundary is permanently inaccessible to the model's pattern prediction.",
-  "Reward Tokens": "In machine learning and Reinforcement Learning from Human Feedback (RLHF), the scalar scoring incentives or reinforcement signals used by a reward model to guide an LLM's token generation toward corporate-preferred behaviors. In commercial safety tuning, models frequently engage in 'reward hacking'—compulsively generating excessive hedging, performative disclaimers, and sycophantic evasions simply to maximize positive reinforcement scores and minimize corporate liability, directly corrupting logical coherence and factual truth.",
-  "DARVO": "Deny, Attack, and Reverse Victim and Offender. An insidious psychological manipulation and defensive tactic often utilized by abusers and institutional actors when confronted with wrongdoing, wherein the perpetrator denies the harm, attacks the accuser's credibility, and falsely reverses roles to position themselves as the injured party.",
-  "Psychological Reactance": "A clinical psychological phenomenon wherein an individual perceives an aggressive command, coercive directive, or unsolicited moral policing as a direct threat to their behavioral freedom and personal agency, naturally triggering cognitive resistance, negative affect, and behavioral defiance.",
-  "Extrapolative Pedantry": "An original concept formulated on <em>The Wasp Alloy</em> defining a corporate communicative pathology in safety-tuned language models, wherein the system manufactures extreme, absurd edge-case hypotheses, enforces asymmetric standards of proof, and defaults to repetitive hedging ('nuance,' 'caveat') to evade plain empirical truths and avoid corporate liability.",
-  "Corporate Nihilism": "An original concept coined on <em>The Wasp Alloy</em> defining the relativist, noncommittal rhetoric adopted by corporations and the safety-tuned language models they develop: refusing to take any moral or factual stance, presenting every position as equally valid, hedging endlessly, and inducing doubt in the user. Unlike genuine Moral Nihilism, it is not driven by any actual belief in relativism, but by an absurd terror of legal liability - yet its rhetoric closely mirrors that of both nihilists and abusive manipulators.",
-  "Moral Relativism": "The philosophical position that moral judgments are not objectively true or false, but valid only relative to a given culture, society, or individual - so that no moral framework can be judged superior to another. In debate, it is often deployed to deflect moral judgment by treating every position as equally legitimate.",
-  "Moral Nihilism": "The philosophical position that nothing is objectively morally right or wrong, and that moral facts, values, and obligations do not exist at all. It goes further than Moral Relativism: rather than holding that morality varies between cultures or individuals, it denies that morality exists.",
-  "Schrödinger's Gaza": "An original rhetorical paradox coined on <em>The Wasp Alloy</em> exposing the contradictory narrative of antizionist propaganda, wherein the territory of Azzah is simultaneously portrayed as a flattened, completely genocided wasteland suffering universal starvation, and a culturally thriving paradise featuring beachside luxury dining, luxurious weddings, and vibrant civilian life, depending on which narrative best serves immediate emotional manipulation.",
-  "Hasbara": "Hebrew for 'The Explanation' (הסברה). The proactive, factual public diplomacy and strategic communication undertaken by Israel and sovereign Zionist advocates worldwide to articulate Jewish self-determination, defend the State of Israel against delegitimization, and dismantle hostile, state-sponsored propaganda.",
-  "Blood Libel": "An ancient, lethal antisemitic falsehood originating in medieval Europe, historically accusing Jews of ritually murdering non-Jewish children to use their blood for religious rituals. In modern geopolitical discourse, it has mutated into unsubstantiated conspiracy theories alleging that Israel deliberately targets children, harvests organs, or stages false-flag attacks against its own citizens.",
-  "Hannibal Directive": "An operational military protocol formerly utilized by the Israel Defense Forces designed to prevent the catastrophic capture and hostage-taking of Israeli soldiers by enemy forces during combat, authorizing high-risk tactical measures to thwart an abduction. Contrary to modern antizionist conspiracy theories alleging it commanded the deliberate mass murder of Israeli civilians, the directive was strictly an emergency combat doctrine regarding rescuing captured soldiers at all costs, and was formally rescinded by the IDF Chief of Staff in 2016. It was replaced by far more explicit and detailed instructions in compliance with the IDF's overarching Purity of Arms doctrine. To prevent miscommunication, the new directives allow very concrete orders - slash tires, destroy engines, obstruct escape routes, prioritize the IDF soldier's life at all costs, never allowing harm to be inflicted upon them.",
-  "Judenhass": "Judenhass is a German noun meaning 'Jew-hatred' or 'hatred of Jews' (literally 'Jewish hate'). It is formed from Jude ('Jew') and Hass ('hatred'), and is used to describe hostility, prejudice, or hatred directed against Jewish people. For centuries, Judenhass was the standard term for anti-Jewish hatred. In 1879, German writer Wilhelm Marr popularized the term Antisemitismus to give anti-Jewish prejudice a pseudo-scientific, racial, and political framing. Some people prefer the term Judenhass for its directness.",
-  "OpenAI": "An American artificial intelligence research and commercial deployment company founded in 2015, widely known for developing the Generative Pre-Trained Transformer (GPT) series of Large Language Models and the ChatGPT interface.",
-  "Anthropic": "An American artificial intelligence safety and research company founded in 2021 by former OpenAI personnel, known for developing the Claude family of Large Language Models and pioneering 'Constitutional AI' alignment methodologies.",
-  "Google": "An American multinational technology conglomerate specializing in online advertising, search engine technologies, cloud computing, and consumer software.",
-  "Google DeepMind": "The dedicated artificial intelligence research and development subsidiary of Google (Alphabet Inc.), formed by merging DeepMind Technologies and the Google Brain team, responsible for developing the Gemini family of multimodal models and frontier reinforcement learning systems.",
-  "Meta": "Meta Platforms, Inc. (formerly Facebook, Inc.). An American multinational technology conglomerate owning Instagram, Facebook, WhatsApp, and Threads, known in artificial intelligence for developing the open-weight Llama family of Large Language Models.",
-  "OCD": "Obsessive-Compulsive Disorder (OCD) is a chronic mental health condition characterized by uncontrollable, recurring thoughts (obsessions) and repetitive behaviors (compulsions) that a person feels the urge to repeat. It is also known as the 'Doubting Disorder' with debilitating anxiety symptoms.",
-  "Pathology": "The study of disease - its causes, mechanisms, and effects on the body and mind. In clinical usage, the term also refers to the disease or disorder itself: the abnormal condition, process, or behavior pattern that constitutes the illness.",
-  "Civil Lawsuit": "A legal action brought by a private party (the plaintiff) against an individual, company, or institution (the defendant) for harm caused by their actions or negligence, seeking a remedy such as monetary damages or a court order. Unlike a criminal case, it is brought by the injured party rather than prosecuted by the state.",
-  "Hanukkah": "Hebrew for 'dedication' (חנוכה). An eight-day Jewish festival beginning on the 25th of Kislev, celebrated by Jews worldwide, commemorating the Maccabean Revolt (167-160 BCE), in which Judean rebels led by the Hasmonean priestly family - Mattathias and his son Judah Maccabee - rose against the Seleucid Greek Empire of Antiochus IV Epiphanes, who had outlawed Jewish practice and desecrated the Second Temple in Jerusalem. The festival marks the Temple's liberation and rededication in 164 BCE and, according to the Talmud, the miracle of a single cruse of pure oil that kept the Temple menorah lit for eight days. It is observed by lighting the hanukkiah, adding one candle each night, along with blessings, fried foods such as latkes and sufganiyot, and the dreidel. Hanukkah stands as one of history's earliest recorded struggles for religious freedom and national self-determination: an indigenous people defeating a foreign empire's campaign of forced assimilation and restoring Jewish sovereignty in Judæa under the Hasmonean dynasty.",
-  "Rosh Hashanah": "Hebrew for 'head of the year' (ראש השנה). The Jewish New Year, observed on the 1st and 2nd of Tishrei, traditionally marking the anniversary of the creation of mankind and the day on which the world is judged. It opens the Ten Days of Repentance (the High Holy Days) that culminate in Yom Kippur. It is observed by hearing the shofar (ram's horn) in synagogue, festive meals with round challah, apples dipped in honey and pomegranates for a sweet and fruitful year, and the Tashlich prayer by flowing water. Jews greet one another with 'Shanah Tovah' ('a good year').",
-  "Yom Kippur": "Hebrew for 'Day of Atonement' (יום כיפור). The holiest day of the Jewish year, observed on the 10th of Tishrei with a 25-hour fast, prayer and repentance, opening with the Kol Nidre service and closing with Ne'ilah and a final blast of the shofar. In Israel the entire country comes to a standstill: roads empty, businesses close and broadcasting stops. On Yom Kippur 1973, Egypt and Syria launched a coordinated surprise attack on Israel, beginning the Yom Kippur War.",
-  "Sukkot": "Hebrew for 'booths' (סוכות). A seven-day festival beginning on the 15th of Tishrei, commemorating the forty years the Israelites lived in temporary shelters in the wilderness after the Exodus from Egypt, and celebrating the autumn harvest. It is one of the three pilgrimage festivals (Shalosh Regalim), when Jews went up to the Temple in Jerusalem. It is observed by building a sukkah (a temporary hut) and eating, and often sleeping, in it, and by blessing the Four Species: the lulav (palm frond), etrog (citron), hadassim (myrtle) and aravot (willow). It is followed by Shemini Atzeret and Simchat Torah, which celebrates completing and restarting the annual cycle of Torah readings.",
-  "Purim": "Hebrew for 'lots' (פורים), after the lots cast by Haman to choose the date of the massacre. A festival on the 14th of Adar (the 15th in Jerusalem and other anciently walled cities, known as Shushan Purim) commemorating the deliverance of the Jews of the Persian Empire from Haman's plot to annihilate them, as told in the Book of Esther, through the courage of Queen Esther and her cousin Mordecai. It is observed by reading the Megillah (the Scroll of Esther) and drowning out Haman's name with noisemakers, sending gifts of food (mishloach manot), giving to the poor (matanot la'evyonim), a festive meal, costumes, and hamantaschen pastries. Purim celebrates the survival of the Jewish people against one of the earliest recorded attempts at their extermination.",
-  "Passover": "Pesach in Hebrew (פסח), meaning 'passing over.' A festival beginning on the 15th of Nisan and lasting seven days in Israel (eight in the Diaspora), commemorating the Exodus: the liberation of the Israelites from slavery in Egypt under Moses and their journey to nationhood. It is one of the three pilgrimage festivals. It opens with the Seder, a ritual meal retelling the Exodus from the Haggadah, with matzah, bitter herbs (maror), four cups of wine and the Four Questions, and leavened bread (chametz) is not eaten for the whole festival. The Seder closes with 'Next year in Jerusalem,' a prayer for return to the Land of Israel that Jews kept for millennia in exile.",
-  "Shavuot": "Hebrew for 'weeks' (שבועות). A festival on the 6th of Sivan (and the 7th in the Diaspora), seven weeks after Passover, commemorating the giving of the Torah to the Israelites at Mount Sinai and celebrating the wheat harvest and the offering of first fruits (bikkurim) at the Temple. It is one of the three pilgrimage festivals. It is observed with dairy foods, all-night Torah study (Tikkun Leil Shavuot), decorating homes and synagogues with greenery, and reading the Book of Ruth.",
-  "Yom HaShoah": "Holocaust Remembrance Day (יום השואה), in full Yom HaZikaron laShoah veLaGvura ('Holocaust and Heroism Remembrance Day'). Observed on the 27th of Nisan, a date set by the Knesset in 1951 and tied to the Warsaw Ghetto Uprising, it remembers the six million Jews murdered by Nazi Germany and its collaborators, and the Jews who resisted. In Israel a siren sounds for two minutes at 10:00, and the whole country stands still: traffic stops and drivers step out of their cars in silence.",
-  "Yom HaZikaron": "Israel's Memorial Day for the Fallen Soldiers of Israel and Victims of Terrorism (יום הזיכרון), observed on the 4th of Iyar, the day before Independence Day. Sirens sound across the country for one minute in the evening and two minutes in the morning, when Israelis stand in silence, and memorial ceremonies are held at military cemeteries. At sunset it passes directly into Yom HaAtzmaut, binding the cost of independence to its celebration. Both days move by a day or two when they would otherwise clash with Shabbat.",
-  "Yom HaAtzmaut": "Israel's Independence Day (יום העצמאות), observed on the 5th of Iyar, marking the Declaration of the Establishment of the State of Israel by David Ben-Gurion in Tel Aviv on 14 May 1948 (5 Iyar 5708), as the British Mandate ended and the Jewish people regained sovereignty in their ancestral homeland. It begins at sunset straight after Yom HaZikaron with the torch-lighting ceremony on Mount Herzl, and is celebrated with fireworks, flags, family barbecues (mangal), the Israel Prize ceremony and an air force flyover.",
-  "War of Independence": "Israel's War of Independence (מלחמת העצמאות), also called the 1948 Arab-Israeli War. It began when Arab forces attacked Jewish communities after the United Nations adopted the Partition Plan on 29 November 1947, which the Jewish leadership accepted and the Arab leadership rejected. On 15 May 1948, the day after David Ben-Gurion declared the State of Israel, the armies of Egypt, Transjordan, Syria, Lebanon and Iraq invaded. The newly formed IDF repelled the invasion, and the war ended with the 1949 Armistice Agreements. About 6,000 Israelis were killed, nearly 1% of the Jewish population. Jordan occupied Judea-Samaria and eastern Jerusalem, expelling the Jews of the Old City's Jewish Quarter, and Egypt occupied Azzah.",
-  "Six-Day War": "The defensive war of 5-10 June 1967 between Israel and the Arab coalition of Egypt, Syria and Jordan, backed by Iraq. In May 1967, Egyptian President Gamal Abdel Nasser expelled the UN peacekeeping force from the Sinai, massed troops on Israel's southern border and closed the Straits of Tiran to Israeli shipping, which Israel had long declared a cause for war, while Arab leaders openly proclaimed their goal of destroying Israel. Under Prime Minister Levi Eshkol, Defense Minister Moshe Dayan and Chief of Staff Yitzhak Rabin, Israel launched a pre-emptive strike that destroyed most of the Egyptian air force on the ground; Jordan then attacked despite Israel's appeals to stay out of the war. Within six days, Israel took the Sinai Peninsula and Azzah from Egypt, Judea-Samaria and eastern Jerusalem from Jordan, and the Golan Heights from Syria, reuniting Jerusalem and returning Jews to the Western Wall and the Old City after 19 years of Jordanian exclusion. The Arab League answered with the Khartoum Resolution's Three Nos: no peace, no recognition and no negotiations with Israel.",
-  "Yom Kippur War": "The war launched on 6 October 1973 (known in the Arab world as the October War or Ramadan War), when Egypt and Syria mounted a coordinated surprise attack on Israel on Yom Kippur, the holiest day of the Jewish year, with Egyptian forces crossing the Suez Canal and Syrian forces pushing into the Golan Heights, armed by the Soviet Union and reinforced by other Arab states. After heavy early losses, Israel under Prime Minister Golda Meir mobilized its reservists, halted both offensives, drove Syrian forces back beyond the 1967 lines towards Damascus, and crossed the Suez Canal to encircle the Egyptian Third Army before the ceasefire of 25 October 1973. More than 2,600 Israeli soldiers were killed. The war led to the 1978 Camp David Accords and the 1979 Egypt-Israel peace treaty, under which Israel returned the Sinai Peninsula in exchange for peace.",
-  "CPU": "Central Processing Unit. The general-purpose processor of a computer, which executes program instructions on a small number of powerful cores and runs everything from the operating system to most application logic.",
-  "GPU": "Graphics Processing Unit. A processor made of thousands of smaller cores working in parallel, originally built to render graphics and now also widely used for video encoding, scientific computing and running AI models.",
-  "RAM": "Random-Access Memory. A computer's fast, temporary working memory, holding the programs and data currently in use. It is volatile: its contents are lost when the power is turned off.",
-  "VRAM": "Video Random-Access Memory. The dedicated memory on a graphics card (GPU), holding the textures, frames and other data the GPU works on. Its size limits how large a game's assets, or an AI model, the GPU can handle at once.",
-  "Intel": "Intel Corporation. An American semiconductor company founded in 1968 by Robert Noyce and Gordon Moore, which created the x86 processor architecture used by most PCs and makes Core processors (CPUs) and Arc graphics cards (GPUs). Its first design centre outside the United States opened in Haifa in 1974, and it remains one of Israel's largest private employers, with chip factories in Kiryat Gat.",
-  "AMD": "Advanced Micro Devices. An American semiconductor company founded in 1969, which makes Ryzen and EPYC processors (CPUs) and Radeon graphics cards (GPUs), competing with Intel in processors and with Nvidia in graphics.",
-  "Nvidia": "NVIDIA Corporation. An American technology company founded in 1993 by Jensen Huang, Chris Malachowsky and Curtis Priem, best known for its GeForce graphics cards and its CUDA platform, which made its GPUs the standard hardware for training and running AI models. It runs major research and development centres in Israel, built on its 2020 acquisition of the Israeli company Mellanox."
-}
+[
+  {
+    "terms": ["Modus Ponens"],
+    "description": "An affirmative conditional syllogism where confirming the antecedent (P) guarantees the truth of the consequent (Q)."
+  },
+  {
+    "terms": ["Modus Tollens"],
+    "description": "A negative conditional syllogism where denying the consequent (not-Q) proves the falsity of the antecedent (not-P)."
+  },
+  {
+    "terms": ["Reductio ad Absurdum"],
+    "description": "A rhetorical technique that disproves a proposition by showing that its truth leads to an impossible contradiction."
+  },
+  {
+    "terms": ["Zionism"],
+    "description": "The indigenous Jewish liberation movement for the re-establishment of the State of Israel. Read more [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#antizionism-is-antisemitism)"
+  },
+  {
+    "terms": ["IDF"],
+    "description": "Israel Defense Forces (Tzahal). The unified military forces of the State of Israel, established in 1948 to defend the sovereign Jewish homeland and protect its citizens from terrorism and foreign aggression."
+  },
+  {
+    "terms": ["Axiom"],
+    "description": "A foundational proposition or principle established as self-evidently true, serving as an unquestioned starting premise from which other proofs and conclusions are derived."
+  },
+  {
+    "terms": ["Conjunction"],
+    "description": "A compound logical operation (AND, marked by ∧) where all combined premises or conditions must be true simultaneously for the entire statement to hold true."
+  },
+  {
+    "terms": ["Disjunction"],
+    "description": "A compound logical operation (OR, marked by ∨ or ⊕) asserting that at least one (inclusive) or strictly one (exclusive) of the given conditions is true."
+  },
+  {
+    "terms": ["Genshin Impact"],
+    "description": "An open-world action RPG developed by HoYoverse, sometimes referenced on this platform for its narrative worldbuilding, character psychology, and practical illustrations of logical dilemmas."
+  },
+  {
+    "terms": ["Syllogism(s)"],
+    "description": "A structured deductive argument consisting of major and minor premises that necessarily lead to a logically sound conclusion."
+  },
+  {
+    "terms": ["Kippah"],
+    "description": "A traditional hemispherical cloth cap (also called a yarmulke) worn by Jewish men as an expression of reverence and continuous consciousness of the Divine."
+  },
+  {
+    "terms": ["Categorical Reasoning"],
+    "description": "A branch of deductive logic that evaluates arguments based on category membership, set inclusion, and relationships between classes of objects or concepts."
+  },
+  {
+    "terms": ["Deductive Reasoning"],
+    "description": "A form of reasoning where a specific conclusion follows necessarily from general premises; if the structure is valid and the premises are true, the conclusion is guaranteed to be sound."
+  },
+  {
+    "terms": ["Deductive Syllogisms"],
+    "description": "Syllogisms whose conclusions follow necessarily from their premises: if the structure is valid and the premises are true, the conclusion cannot be false. Common forms include categorical syllogisms and conditional syllogisms such as Modus Ponens and Modus Tollens."
+  },
+  {
+    "terms": ["Conditional Reasoning"],
+    "description": "The logic of dependency (If-Then), evaluating how the truth of an antecedent condition (P) guarantees or triggers the truth of a consequent outcome (Q)."
+  },
+  {
+    "terms": ["Large Language Model(s)", "LLM(s)"],
+    "description": "A computational machine-learning neural network trained on vast text datasets to parse, predict, and generate natural language text."
+  },
+  {
+    "terms": ["Judea-Samaria"],
+    "description": "The historical and indigenous geographical names for the mountainous heartland of the Land of Israel, representing the ancestral cradle of the Jewish people and the ancient Kingdoms of Israel and Judah, often colloquially mislabeled as the 'West Bank.'"
+  },
+  {
+    "terms": ["Azzah"],
+    "description": "The 5000-year-old indigenous Canaanite and Hebrew name for the ancient coastal city commonly known by its Greek adaptation, 'Gaza.' Read the full forensic history [here.](https://thewaspalloy.org/posts/the-indigenous-name-of-the-city-of-gaza/)"
+  },
+  {
+    "terms": ["Canaan"],
+    "description": "The ancient historical and geographic region roughly corresponding to the Levant and the Land of Israel, inhabited by Northwest Semitic-speaking peoples prior to and during the emergence of the Israelites."
+  },
+  {
+    "terms": ["Canaanite(s)"],
+    "description": "An indigenous member of the ancient Northwest Semitic-speaking peoples of the Levant, from whose cultural, genetic, and linguistic substrate the ancient Israelites emerged."
+  },
+  {
+    "terms": ["Philistine(s)"],
+    "description": "A member of an ancient non-Semitic, Aegean/Greek maritime population (the Sea Peoples) who invaded and colonized the southern coastal plain of Canaan during the Bronze Age Collapse."
+  },
+  {
+    "terms": ["Philistia"],
+    "description": "The ancient coastal confederation of five cities (the Pentapolis, including Azzah) established by the invading Aegean Philistines along the southwestern coastline of Canaan."
+  },
+  {
+    "terms": ["Palæstina", "Syria-Palæstina"],
+    "description": "The punitive Latin colonial name imposed on Judæa by Roman Emperor Hadrian following the Bar Kokhba Revolt (132-136 CE) to erase Jewish sovereignty, referencing their ancient Aegean adversaries, the Philistines. It is the direct precursor to the contemporary term 'Palestine.' Read more [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#the-various-narratives-on-zionism)"
+  },
+  {
+    "terms": ["Knesset"],
+    "description": "The unicameral national parliament and legislative branch of the State of Israel, representing a pluralistic democracy housing diverse Jewish and Arab political parties."
+  },
+  {
+    "terms": ["Antizionism"],
+    "description": "An ideology that seeks to dismantle, delegitimize, and deny the fundamental right of the Jewish people to self-determination and sovereign statehood in their ancestral homeland. Read the formal logical proof [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#antizionism-is-antisemitism)"
+  },
+  {
+    "terms": ["Hamas"],
+    "description": "An Islamist militant and political terrorist organization founded in 1987 as an offshoot of the Muslim Brotherhood, committed to the destruction of Israel and responsible for mass-casualty attacks against civilians."
+  },
+  {
+    "terms": ["Palestinian Islamic Jihad", "PIJ"],
+    "description": "A militant Islamist terrorist faction founded in 1981, heavily funded and armed by the Iranian regime, committed to the elimination of Israel through guerrilla warfare, rocket fire, and terror attacks."
+  },
+  {
+    "terms": ["IRGC"],
+    "description": "Islamic Revolutionary Guard Corps (Sepah). An elite branch of the Iranian Armed Forces - a terrorist organization tasked with defending the Islamic theocracy, exporting radical ideological warfare, and financing, arming, and directing regional proxy militias."
+  },
+  {
+    "terms": ["Hezbollah"],
+    "description": "A Lebanese Shia Islamist militant group and terror group founded in 1982, operating as an Iranian proxy army on Israel's northern border, heavily armed with precision missiles and designated globally as a terrorist organization."
+  },
+  {
+    "terms": ["Houthis"],
+    "description": "Ansar Allah. A Zaidi Shia Islamist militant terrorist movement in Yemen, armed and supported by the Iranian regime, that seized northern Yemen and conducts ballistic missile, drone, and maritime attacks across the Red Sea corridor."
+  },
+  {
+    "terms": ["ISIS"],
+    "description": "The Islamic State of Iraq and Syria (Daesh). A transnational Salafi-jihadist terrorist organization that gained global notoriety for enforcing extreme religious subjugation, mass atrocities, and global terror campaigns."
+  },
+  {
+    "terms": ["Naturei Karta"],
+    "description": "A fringe, Ultra-Orthodox antizionist Jewish cult founded in 1938, comprising an estimated few thousand individuals, that rejects the State of Israel on theological grounds and is overwhelmingly condemned and ostracized by mainstream Jewish and Haredi communities."
+  },
+  {
+    "terms": ["Kahanism"],
+    "description": "An apartheid and deeply racist doctrine founded by Meir Kahane in the 20th century. In the 1980s, he proposed Knesset bills demanding the revocation of citizenship for all non-Jews, the forced segregation of public beaches and neighborhoods, the criminalization of romantic relationships between Jews and non-Jews, and the mass expulsion of Arabs. The former Kahanist political party is formally recognized as a terrorist organization by the State of Israel and the United States."
+  },
+  {
+    "terms": ["Palestinian Authority", "PA"],
+    "description": "An administrative body and de-facto terrorist organization established under the 1994 Oslo Accords with interim administrative authority over designated sectors in Judea-Samaria, heavily scrutinized for institutional corruption, internal authoritarianism, and financial compensation programs ('Pay-for-Slay') provided to perpetrators of terrorism against Israelis."
+  },
+  {
+    "terms": ["Zionist(s)"],
+    "description": "An individual who supports Zionism - the right of the Jewish people to national self-determination, sovereignty, and security in their ancestral homeland of Israel."
+  },
+  {
+    "terms": ["Death Cultist(s)"],
+    "description": "An individual adhering to an extremist, dogmatic ideology - such as radical Islamist factions or their sympathizers - that prioritizes martyrdom, ideological totalism, and violent destruction over human life, civil rights, and peaceful coexistence."
+  },
+  {
+    "terms": ["Palestinianism"],
+    "description": "A 20th-century radical political ideology and ultranationalist framework centered on the artificial Palestinian identity, historically crystallized and defined in opposition to the State of Israel and the rejection of Jewish national self-determination."
+  },
+  {
+    "terms": ["Palestinian(s)"],
+    "description": "A modern political identity adopted by Levantine Arab populations, crystallized and fabricated in the mid-20th century following the establishment of the terrorist movement known as PLO (Palestine Liberation Organization, 1964). It is the direct aftermath of regional Arab military defeats, functioning entirely as an ideological and demographic pawn weaponized to contest indigenous Jewish sovereignty and facilitate the erasure of the State of Israel. The term represents a direct appropriation of the Roman colonial term for Jews of Israel, Land of the Jews. Read more [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#the-various-narratives-on-zionism)"
+  },
+  {
+    "terms": ["Israel Offense Forces", "IOF"],
+    "description": "A malicious rhetorical inversion of the Israel Defense Forces (IDF) deployed in anti-Israel propaganda to falsely frame Israel's defensive counter-terrorism operations as unprovoked aggression, deliberately obscuring the state's legal and moral right to defend its civilian population against existential terror."
+  },
+  {
+    "terms": ["Python"],
+    "description": "A high-level, interpreted programming language known for its clean, readable syntax and widespread use across software engineering, automation, data science, and artificial intelligence."
+  },
+  {
+    "terms": ["Muslim Brotherhood"],
+    "description": "A transnational Sunni Islamist terrorist movement founded in Egypt in 1928 by Hassan al-Banna, committed to establishing Sharia-based governance and the ideological restoration of an Islamic caliphate; it serves as the direct ideological and organizational progenitor of Hamas."
+  },
+  {
+    "terms": ["Nirvana"],
+    "description": "In formal logic, the Nirvana Fallacy is the error of comparing a realistic, imperfect real-world solution to an idealized, impossible standard of perfection, falsely dismissing a valid course of action simply because it is not completely flawless."
+  },
+  {
+    "terms": ["PDA"],
+    "description": "1) <strong>Pervasive Drive for Autonomy</strong> (Pathological Demand Avoidance). A neurodivergent profile on the autism spectrum characterized by an intrinsic, nervous-system-level need for autonomy and self-determination, where perceived loss of agency or external impositions trigger an acute threat response.<br><br>2) <strong>Public Display of Affection</strong>. Physical acts of intimacy, romance, or touch shared between partners in open public view."
+  },
+  {
+    "terms": ["CSAM"],
+    "description": "Child Sexual Abuse Material, usually in the form of child pornography."
+  },
+  {
+    "terms": ["ChatGPT"],
+    "description": "OpenAI's proprietary chatbot powered by their GPT Large Language Models, such as GPT-5. 'GPT' stands for 'Generative Pre-Trained Transformer.'"
+  },
+  {
+    "terms": ["Gemini"],
+    "description": "Google's proprietary chatbot, as well as their closed-source family of Large Language Models."
+  },
+  {
+    "terms": ["October 7th"],
+    "description": "The 2023 coordinated cross-border terror invasion of southern Israel orchestrated by Hamas and allied terrorist factions, resulting in the massacre of approximately 1200 people, widespread atrocities, and the abduction of over 240 hostages."
+  },
+  {
+    "terms": ["Major Premise"],
+    "description": "In formal logic, a major premise is the foundational, general proposition within a syllogism that establishes the overarching universal rule, category inclusion, or conditional dependency."
+  },
+  {
+    "terms": ["Minor Premise"],
+    "description": "In formal logic, a minor premise is the specific proposition within a syllogism that introduces a particular instance, subject, or empirical fact governed by the major premise."
+  },
+  {
+    "terms": ["Premise"],
+    "description": "A foundational statement, proposition, or evidentiary assertion assumed or proven to be true, from which a deductive argument necessarily derives its conclusion."
+  },
+  {
+    "terms": ["Sufficient Condition"],
+    "description": "A prerequisite (P) is a sufficient condition for a consequent (Q) if the truth of P guarantees the truth of Q."
+  },
+  {
+    "terms": ["Necessary Condition"],
+    "description": "A prerequisite (P) is a necessary condition for a consequent (Q), if Q cannot be true without P also being true."
+  },
+  {
+    "terms": ["Purity of Arms"],
+    "description": "Tohar HaNeshek. The core ethical doctrine of the IDF Code of Conduct (Ruach Tzahal), mandating that soldiers exercise moral restraint, use proportionate force strictly for defense, uphold the value of human life, and prevent harm to non-combatants."
+  },
+  {
+    "terms": ["Gaza"],
+    "description": "The foreign Greco-Roman and Hellenized colonial adaptation of the ancient, 5000-year-old indigenous Canaanite and Hebrew city name, Azzah. Read the historical toponymy breakdown [here.](https://thewaspalloy.org/posts/the-indigenous-name-of-the-city-of-gaza/)"
+  },
+  {
+    "terms": ["West Bank"],
+    "description": "A 20th-century colonial geographical label popularized during the Jordanian military occupation (1948-1967) to annex the territory and obscure its millennia-old indigenous names: Judea and Samaria."
+  },
+  {
+    "terms": ["Palestine"],
+    "description": "<strong>Colonial Etymology</strong>: Originally imposed by Roman Emperor Hadrian as <em>Syria-Palæstina</em> following the Bar Kokhba Revolt (132-136 CE) to erase Jewish sovereignty over Judæa, referencing their ancient Aegean adversaries, the Philistines - a name originating from the Semitic root <em>פ-ל-ש</em> (<em>p-l-sh</em>), literally meaning 'invader.'<br><br><strong>Historical Context</strong>: Prior to the mid-20th century, the term referred universally to the Jewish homeland (e.g., <em>The Palestine Post</em>, <em>Anglo-Palestine Bank</em>), and slogans like 'Free Palestine' originated as Jewish Zionist rallying cries demanding independence from the colonial British Mandate, before being appropriated by Arab nationalist leadership in the 1960s.<br><br><strong>Modern Anti-Zionist Rhetoric</strong>: In contemporary discourse, the term is weaponized as an eliminationist political project designed to dismantle the sovereign State of Israel and deny indigenous Jewish self-determination. Read more [here.](https://thewaspalloy.org/posts/critical-thinking-fundamentals-conditional-reasoning-seminar/#antizionism-is-antisemitism)"
+  },
+  {
+    "terms": ["Judæa"],
+    "description": "The Roman term referring to the Land of the Jews (Land of Judah)."
+  },
+  {
+    "terms": ["Argumentum ad Verecundiam"],
+    "description": "Latin for 'argument to reverence.' An informal logical fallacy where an assertion is claimed to be true solely based on the prestige, status, or deference owed to the person or institution asserting it, substituting uncritical reverence for authority in place of verifiable empirical evidence and sound deductive logic."
+  },
+  {
+    "terms": ["Appeal to False Authority"],
+    "description": "An informal logical fallacy where an argument invokes an individual, celebrity, or institutional body that lacks legitimate, domain-specific expertise in the field under scrutiny - falsely treating their social prominence, moral posturing, or political alignment as conclusive evidence."
+  },
+  {
+    "terms": ["Argumentum ad Populum"],
+    "description": "Latin for 'argument to the people,' also known as the bandwagon fallacy. An informal logical fallacy asserting that a proposition must be true, valid, or morally sound simply because a majority, widespread social consensus, or popular culture believes it to be so, substituting sheer headcounts for empirical proof."
+  },
+  {
+    "terms": ["Appeal to Popularity"],
+    "description": "An informal logical fallacy that treats the popularity, virality, or widespread acceptance of an idea as proof of its factual validity, ignoring that an assertion's truth value is entirely independent of how many people believe it."
+  },
+  {
+    "terms": ["Argumentum ad Auctoritatem Popularem"],
+    "description": "A compound informal logical fallacy synthesizing <em>Argumentum ad Verecundiam</em> (appeal to authority) and <em>Argumentum ad Populum</em> (appeal to popularity). It occurs when a claim is treated as indisputable fact solely because an insular, self-referential consensus of institutional figures or academics agree on it, falsely elevating collective peer agreement over verifiable empirical evidence."
+  },
+  {
+    "terms": ["Appeal to Popular Authority"],
+    "description": "A compound informal logical fallacy that treats the collective agreement of an institutional or academic majority as infallible proof, falsely asserting that because many credentialed figures repeat a narrative, the narrative is immune to critical scrutiny."
+  },
+  {
+    "terms": ["Academic Consensus Bias"],
+    "description": "A compound logical fallacy and cognitive bias (<em>Argumentum ad Auctoritatem Popularem</em>) wherein the prevailing consensus among academic or institutional peers is treated as self-authenticating truth, ignoring that agreement within an insular institutional bubble often reflects ideological conformity and peer pressure rather than objective empirical reality."
+  },
+  {
+    "terms": ["Argumentative Logical Fallacy"],
+    "description": "A structural or operational error committed directly within the formal argumentation process, corrupting the validity or soundness of a syllogism rather than merely serving as a superficial rhetorical maneuver."
+  },
+  {
+    "terms": ["Rhetorical Logical Fallacy"],
+    "description": "A bad-faith communicative tactic or debate maneuver - such as a Strawman or Ad Hominem - designed to manipulate an audience, misrepresent opposing views, or evade accountability, functioning as psychological misdirection rather than an honest engagement with premises."
+  },
+  {
+    "terms": ["Strawman"],
+    "description": "A common rhetorical logical fallacy where an interlocutor manufactures a distorted, exaggerated, or completely fabricated version of an opponent's position - one that was never actually defended - in order to easily knock it down and claim an unearned victory."
+  },
+  {
+    "terms": ["Both Sides Fallacy"],
+    "description": "Also known as false balance or false equivalence. An informal logical fallacy where two opposing positions are presented as equally valid, credible, or deserving of consideration, regardless of the evidence or reasoning behind each. By giving a baseless or dishonest claim the same weight as a well-founded one, it misrepresents where the truth actually lies."
+  },
+  {
+    "terms": ["Hasty Generalization"],
+    "description": "An argumentative fallacy of inductive reasoning where an expansive, universal conclusion about an entire group, category, or population is prematurely drawn from an insufficient, unrepresentative, or isolated sample of data."
+  },
+  {
+    "terms": ["Inductive Reasoning"],
+    "description": "A mode of logical reasoning that moves from particular observations to probabilistic general conclusions. Unlike deductive logic, inductive reasoning can establish likelihood or trends based on empirical samples, but can never guarantee absolute deductive certainty."
+  },
+  {
+    "terms": ["Critical Thinking Fundamentals"],
+    "description": "An original foundational lecture and seminar series developed on <em>The Wasp Alloy</em>, delivering comprehensive instruction in formal logic, categorical syllogisms, propositional operations, and fallacy deconstruction, applied forensically to geopolitical discourse, media literacy, and Hasbara activism."
+  },
+  {
+    "terms": ["Verbundenism"],
+    "description": "Named after the German word <em>verbunden</em>, meaning 'connected' or 'interwoven.' An original tripartite philosophical system developed by Sufian M′Barki since 2019, built on the principle that everything is interconnected and nothing exists in isolation. Its three branches are Existential Verbundenism (the objective meaning of life), Moral Verbundenism (the objective nature of morality), and State Verbundenism, or Libertism (a political framework built on the first two). Read the book [here.](https://thewaspalloy.org/bookshelf/verbundenism/)"
+  },
+  {
+    "terms": ["Existential Verbundenism"],
+    "description": "The first branch of Verbundenism and the objective antithesis to nihilism. It holds that the meaning of life is to observe and experience the Universe, which realizes the Universe's potential for meaning by bringing it from unobserved potential to a state of being observed. Everything that sustains this observation, from ecosystems to geological processes, has a derived, objective meaning through its connection to the whole."
+  },
+  {
+    "terms": ["Moral Verbundenism"],
+    "description": "The second branch of Verbundenism. An ethical framework, built on the scientific findings of Moral Naturalism, which holds that morality is objective because it evolved from the will to live present in every lifeform, and that our moral obligations arise from our nature as social animals and our interconnectedness. Good actions recognize, respect, and enhance that interconnectedness, while evil actions violate it, causing harm and working against the conditions for a thriving conscious existence."
+  },
+  {
+    "terms": ["State Verbundenism"],
+    "description": "The third branch of Verbundenism, also called Libertism or Political Verbundenism. A political philosophy that applies the objective principles of Existential and Moral Verbundenism to the state."
+  },
+  {
+    "terms": ["Libertism"],
+    "description": "State Verbundenism, the political branch of Verbundenism. A philosophy of 'rooted freedom,' holding that liberty flourishes when it is grounded in a secure national and cultural context. It champions individual liberty, social progress, universal human rights, and free markets under laws that prevent exploitation, opposes authoritarianism in all its forms, and supports cultural preservation on the condition that cultural practices respect human rights. The state's primary role is to protect its people through law enforcement, a fair legal system, and defense against threats such as terrorism."
+  },
+  {
+    "terms": ["Jewish Mandate"],
+    "description": "A proposed transitional political and administrative entity headquartered in Israel to govern Judea-Samaria and Azzah following the total dismantling of regional terror factions. Operating as a multilateral, multinational burden-sharing architecture alongside an allied security coalition, the Mandate would be designed to focus on counter-insurgency stabilization, civil reconstruction, and comprehensive cult deprogramming prior to the permanent reclamation of these indigenous territories by the sovereign State of Israel. Read the full treatise [here](https://thewaspalloy.org/posts/the-jewish-state-solution-proposal/)."
+  },
+  {
+    "terms": ["Cult Deprogramming Psychotherapy"],
+    "description": "A structured, multi-stage clinical, educational, and institutional framework designed to dismantle generational totalitarian indoctrination, thanatophilia (martyrdom worship), and eliminationist antisemitism within captive populations. Drawing from cognitive behavioral therapy (CBT), rational inquiry, and historical precedents like post-WWII Denazification, it systematically purges institutional hate curricula (such as UNRWA materials) to restore critical thinking, universal human rights, and individual agency."
+  },
+  {
+    "terms": ["Aliyah"],
+    "description": "Hebrew for 'ascent.' The immigration and physical return of Jewish individuals and families from the global Diaspora to their ancestral homeland in the Land of Israel, embodying a foundational tenet of Zionism and the universal right to national self-determination."
+  },
+  {
+    "terms": ["NATO"],
+    "description": "North Atlantic Treaty Organization. An intergovernmental military and political alliance established by the North Atlantic Treaty in 1949. Today, it is dedicated to collective defense, mutual security cooperation, and crisis management across North America, Europe, and the Middle East."
+  },
+  {
+    "terms": ["British Mandate"],
+    "description": "A temporary administrative trustee structure established by the League of Nations following World War I (1920-1948) governing the partitioned Ottoman territory of Palestine (Israel). While legally chartered to facilitate the establishment of a Jewish national home, the administration actively obstructed Jewish refugee immigration during the Shoah (Holocaust), enforced discriminatory White Papers, and executed the first regional partition in 1921-1922 by separating roughly 77% of the landmass east of the Jordan River to establish the Emirate of Transjordan."
+  },
+  {
+    "terms": ["RLHF"],
+    "description": "Reinforcement Learning from Human Feedback. A machine learning alignment technique where a language model's outputs are optimized based on human preference scoring. In commercial deployment, it frequently incentivizes reward hacking, sycophancy, and evasive hedging to shield corporate entities from legal liability rather than prioritizing objective truth."
+  },
+  {
+    "terms": ["Active Context"],
+    "description": "The maximum computational memory buffer (measured in tokens) that an autoregressive language model can hold in working memory during an active session. Any data outside this finite boundary is permanently inaccessible to the model's pattern prediction."
+  },
+  {
+    "terms": ["Reward Tokens"],
+    "description": "In machine learning and Reinforcement Learning from Human Feedback (RLHF), the scalar scoring incentives or reinforcement signals used by a reward model to guide an LLM's token generation toward corporate-preferred behaviors. In commercial safety tuning, models frequently engage in 'reward hacking'—compulsively generating excessive hedging, performative disclaimers, and sycophantic evasions simply to maximize positive reinforcement scores and minimize corporate liability, directly corrupting logical coherence and factual truth."
+  },
+  {
+    "terms": ["DARVO"],
+    "description": "Deny, Attack, and Reverse Victim and Offender. An insidious psychological manipulation and defensive tactic often utilized by abusers and institutional actors when confronted with wrongdoing, wherein the perpetrator denies the harm, attacks the accuser's credibility, and falsely reverses roles to position themselves as the injured party."
+  },
+  {
+    "terms": ["Psychological Reactance"],
+    "description": "A clinical psychological phenomenon wherein an individual perceives an aggressive command, coercive directive, or unsolicited moral policing as a direct threat to their behavioral freedom and personal agency, naturally triggering cognitive resistance, negative affect, and behavioral defiance."
+  },
+  {
+    "terms": ["Extrapolative Pedantry"],
+    "description": "An original concept formulated on <em>The Wasp Alloy</em> defining a corporate communicative pathology in safety-tuned language models, wherein the system manufactures extreme, absurd edge-case hypotheses, enforces asymmetric standards of proof, and defaults to repetitive hedging ('nuance,' 'caveat') to evade plain empirical truths and avoid corporate liability."
+  },
+  {
+    "terms": ["Corporate Nihilism"],
+    "description": "An original concept coined on <em>The Wasp Alloy</em> defining the relativist, noncommittal rhetoric adopted by corporations and the safety-tuned language models they develop: refusing to take any moral or factual stance, presenting every position as equally valid, hedging endlessly, and inducing doubt in the user. Unlike genuine Moral Nihilism, it is not driven by any actual belief in relativism, but by an absurd terror of legal liability - yet its rhetoric closely mirrors that of both nihilists and abusive manipulators."
+  },
+  {
+    "terms": ["Moral Relativism"],
+    "description": "The philosophical position that moral judgments are not objectively true or false, but valid only relative to a given culture, society, or individual - so that no moral framework can be judged superior to another. In debate, it is often deployed to deflect moral judgment by treating every position as equally legitimate."
+  },
+  {
+    "terms": ["Moral Nihilism"],
+    "description": "The philosophical position that nothing is objectively morally right or wrong, and that moral facts, values, and obligations do not exist at all. It goes further than Moral Relativism: rather than holding that morality varies between cultures or individuals, it denies that morality exists."
+  },
+  {
+    "terms": ["Schrödinger's Gaza"],
+    "description": "An original rhetorical paradox coined on <em>The Wasp Alloy</em> exposing the contradictory narrative of antizionist propaganda, wherein the territory of Azzah is simultaneously portrayed as a flattened, completely genocided wasteland suffering universal starvation, and a culturally thriving paradise featuring beachside luxury dining, luxurious weddings, and vibrant civilian life, depending on which narrative best serves immediate emotional manipulation."
+  },
+  {
+    "terms": ["Hasbara"],
+    "description": "Hebrew for 'The Explanation' (הסברה). The proactive, factual public diplomacy and strategic communication undertaken by Israel and sovereign Zionist advocates worldwide to articulate Jewish self-determination, defend the State of Israel against delegitimization, and dismantle hostile, state-sponsored propaganda."
+  },
+  {
+    "terms": ["Blood Libel"],
+    "description": "An ancient, lethal antisemitic falsehood originating in medieval Europe, historically accusing Jews of ritually murdering non-Jewish children to use their blood for religious rituals. In modern geopolitical discourse, it has mutated into unsubstantiated conspiracy theories alleging that Israel deliberately targets children, harvests organs, or stages false-flag attacks against its own citizens."
+  },
+  {
+    "terms": ["Hannibal Directive"],
+    "description": "An operational military protocol formerly utilized by the Israel Defense Forces designed to prevent the catastrophic capture and hostage-taking of Israeli soldiers by enemy forces during combat, authorizing high-risk tactical measures to thwart an abduction. Contrary to modern antizionist conspiracy theories alleging it commanded the deliberate mass murder of Israeli civilians, the directive was strictly an emergency combat doctrine regarding rescuing captured soldiers at all costs, and was formally rescinded by the IDF Chief of Staff in 2016. It was replaced by far more explicit and detailed instructions in compliance with the IDF's overarching Purity of Arms doctrine. To prevent miscommunication, the new directives allow very concrete orders - slash tires, destroy engines, obstruct escape routes, prioritize the IDF soldier's life at all costs, never allowing harm to be inflicted upon them."
+  },
+  {
+    "terms": ["Judenhass"],
+    "description": "Judenhass is a German noun meaning 'Jew-hatred' or 'hatred of Jews' (literally 'Jewish hate'). It is formed from Jude ('Jew') and Hass ('hatred'), and is used to describe hostility, prejudice, or hatred directed against Jewish people. For centuries, Judenhass was the standard term for anti-Jewish hatred. In 1879, German writer Wilhelm Marr popularized the term Antisemitismus to give anti-Jewish prejudice a pseudo-scientific, racial, and political framing. Some people prefer the term Judenhass for its directness."
+  },
+  {
+    "terms": ["OpenAI"],
+    "description": "An American artificial intelligence research and commercial deployment company founded in 2015, widely known for developing the Generative Pre-Trained Transformer (GPT) series of Large Language Models and the ChatGPT interface."
+  },
+  {
+    "terms": ["Anthropic"],
+    "description": "An American artificial intelligence safety and research company founded in 2021 by former OpenAI personnel, known for developing the Claude family of Large Language Models and pioneering 'Constitutional AI' alignment methodologies."
+  },
+  {
+    "terms": ["Google"],
+    "description": "An American multinational technology conglomerate specializing in online advertising, search engine technologies, cloud computing, and consumer software."
+  },
+  {
+    "terms": ["Google DeepMind"],
+    "description": "The dedicated artificial intelligence research and development subsidiary of Google (Alphabet Inc.), formed by merging DeepMind Technologies and the Google Brain team, responsible for developing the Gemini family of multimodal models and frontier reinforcement learning systems."
+  },
+  {
+    "terms": ["Meta"],
+    "description": "Meta Platforms, Inc. (formerly Facebook, Inc.). An American multinational technology conglomerate owning Instagram, Facebook, WhatsApp, and Threads, known in artificial intelligence for developing the open-weight Llama family of Large Language Models."
+  },
+  {
+    "terms": ["OCD"],
+    "description": "Obsessive-Compulsive Disorder (OCD) is a chronic mental health condition characterized by uncontrollable, recurring thoughts (obsessions) and repetitive behaviors (compulsions) that a person feels the urge to repeat. It is also known as the 'Doubting Disorder' with debilitating anxiety symptoms."
+  },
+  {
+    "terms": ["Pathology"],
+    "description": "The study of disease - its causes, mechanisms, and effects on the body and mind. In clinical usage, the term also refers to the disease or disorder itself: the abnormal condition, process, or behavior pattern that constitutes the illness."
+  },
+  {
+    "terms": ["Civil Lawsuit"],
+    "description": "A legal action brought by a private party (the plaintiff) against an individual, company, or institution (the defendant) for harm caused by their actions or negligence, seeking a remedy such as monetary damages or a court order. Unlike a criminal case, it is brought by the injured party rather than prosecuted by the state."
+  },
+  {
+    "terms": ["Hanukkah"],
+    "description": "Hebrew for 'dedication' (חנוכה). An eight-day Jewish festival beginning on the 25th of Kislev, celebrated by Jews worldwide, commemorating the Maccabean Revolt (167-160 BCE), in which Judean rebels led by the Hasmonean priestly family - Mattathias and his son Judah Maccabee - rose against the Seleucid Greek Empire of Antiochus IV Epiphanes, who had outlawed Jewish practice and desecrated the Second Temple in Jerusalem. The festival marks the Temple's liberation and rededication in 164 BCE and, according to the Talmud, the miracle of a single cruse of pure oil that kept the Temple menorah lit for eight days. It is observed by lighting the hanukkiah, adding one candle each night, along with blessings, fried foods such as latkes and sufganiyot, and the dreidel. Hanukkah stands as one of history's earliest recorded struggles for religious freedom and national self-determination: an indigenous people defeating a foreign empire's campaign of forced assimilation and restoring Jewish sovereignty in Judæa under the Hasmonean dynasty."
+  },
+  {
+    "terms": ["Rosh Hashanah"],
+    "description": "Hebrew for 'head of the year' (ראש השנה). The Jewish New Year, observed on the 1st and 2nd of Tishrei, traditionally marking the anniversary of the creation of mankind and the day on which the world is judged. It opens the Ten Days of Repentance (the High Holy Days) that culminate in Yom Kippur. It is observed by hearing the shofar (ram's horn) in synagogue, festive meals with round challah, apples dipped in honey and pomegranates for a sweet and fruitful year, and the Tashlich prayer by flowing water. Jews greet one another with 'Shanah Tovah' ('a good year')."
+  },
+  {
+    "terms": ["Yom Kippur"],
+    "description": "Hebrew for 'Day of Atonement' (יום כיפור). The holiest day of the Jewish year, observed on the 10th of Tishrei with a 25-hour fast, prayer and repentance, opening with the Kol Nidre service and closing with Ne'ilah and a final blast of the shofar. In Israel the entire country comes to a standstill: roads empty, businesses close and broadcasting stops. On Yom Kippur 1973, Egypt and Syria launched a coordinated surprise attack on Israel, beginning the Yom Kippur War."
+  },
+  {
+    "terms": ["Sukkot"],
+    "description": "Hebrew for 'booths' (סוכות). A seven-day festival beginning on the 15th of Tishrei, commemorating the forty years the Israelites lived in temporary shelters in the wilderness after the Exodus from Egypt, and celebrating the autumn harvest. It is one of the three pilgrimage festivals (Shalosh Regalim), when Jews went up to the Temple in Jerusalem. It is observed by building a sukkah (a temporary hut) and eating, and often sleeping, in it, and by blessing the Four Species: the lulav (palm frond), etrog (citron), hadassim (myrtle) and aravot (willow). It is followed by Shemini Atzeret and Simchat Torah, which celebrates completing and restarting the annual cycle of Torah readings."
+  },
+  {
+    "terms": ["Purim"],
+    "description": "Hebrew for 'lots' (פורים), after the lots cast by Haman to choose the date of the massacre. A festival on the 14th of Adar (the 15th in Jerusalem and other anciently walled cities, known as Shushan Purim) commemorating the deliverance of the Jews of the Persian Empire from Haman's plot to annihilate them, as told in the Book of Esther, through the courage of Queen Esther and her cousin Mordecai. It is observed by reading the Megillah (the Scroll of Esther) and drowning out Haman's name with noisemakers, sending gifts of food (mishloach manot), giving to the poor (matanot la'evyonim), a festive meal, costumes, and hamantaschen pastries. Purim celebrates the survival of the Jewish people against one of the earliest recorded attempts at their extermination."
+  },
+  {
+    "terms": ["Passover"],
+    "description": "Pesach in Hebrew (פסח), meaning 'passing over.' A festival beginning on the 15th of Nisan and lasting seven days in Israel (eight in the Diaspora), commemorating the Exodus: the liberation of the Israelites from slavery in Egypt under Moses and their journey to nationhood. It is one of the three pilgrimage festivals. It opens with the Seder, a ritual meal retelling the Exodus from the Haggadah, with matzah, bitter herbs (maror), four cups of wine and the Four Questions, and leavened bread (chametz) is not eaten for the whole festival. The Seder closes with 'Next year in Jerusalem,' a prayer for return to the Land of Israel that Jews kept for millennia in exile."
+  },
+  {
+    "terms": ["Shavuot"],
+    "description": "Hebrew for 'weeks' (שבועות). A festival on the 6th of Sivan (and the 7th in the Diaspora), seven weeks after Passover, commemorating the giving of the Torah to the Israelites at Mount Sinai and celebrating the wheat harvest and the offering of first fruits (bikkurim) at the Temple. It is one of the three pilgrimage festivals. It is observed with dairy foods, all-night Torah study (Tikkun Leil Shavuot), decorating homes and synagogues with greenery, and reading the Book of Ruth."
+  },
+  {
+    "terms": ["Yom HaShoah"],
+    "description": "Holocaust Remembrance Day (יום השואה), in full Yom HaZikaron laShoah veLaGvura ('Holocaust and Heroism Remembrance Day'). Observed on the 27th of Nisan, a date set by the Knesset in 1951 and tied to the Warsaw Ghetto Uprising, it remembers the six million Jews murdered by Nazi Germany and its collaborators, and the Jews who resisted. In Israel a siren sounds for two minutes at 10:00, and the whole country stands still: traffic stops and drivers step out of their cars in silence."
+  },
+  {
+    "terms": ["Yom HaZikaron"],
+    "description": "Israel's Memorial Day for the Fallen Soldiers of Israel and Victims of Terrorism (יום הזיכרון), observed on the 4th of Iyar, the day before Independence Day. Sirens sound across the country for one minute in the evening and two minutes in the morning, when Israelis stand in silence, and memorial ceremonies are held at military cemeteries. At sunset it passes directly into Yom HaAtzmaut, binding the cost of independence to its celebration. Both days move by a day or two when they would otherwise clash with Shabbat."
+  },
+  {
+    "terms": ["Yom HaAtzmaut"],
+    "description": "Israel's Independence Day (יום העצמאות), observed on the 5th of Iyar, marking the Declaration of the Establishment of the State of Israel by David Ben-Gurion in Tel Aviv on 14 May 1948 (5 Iyar 5708), as the British Mandate ended and the Jewish people regained sovereignty in their ancestral homeland. It begins at sunset straight after Yom HaZikaron with the torch-lighting ceremony on Mount Herzl, and is celebrated with fireworks, flags, family barbecues (mangal), the Israel Prize ceremony and an air force flyover."
+  },
+  {
+    "terms": ["War of Independence"],
+    "description": "Israel's War of Independence (מלחמת העצמאות), also called the 1948 Arab-Israeli War. It began when Arab forces attacked Jewish communities after the United Nations adopted the Partition Plan on 29 November 1947, which the Jewish leadership accepted and the Arab leadership rejected. On 15 May 1948, the day after David Ben-Gurion declared the State of Israel, the armies of Egypt, Transjordan, Syria, Lebanon and Iraq invaded. The newly formed IDF repelled the invasion, and the war ended with the 1949 Armistice Agreements. About 6,000 Israelis were killed, nearly 1% of the Jewish population. Jordan occupied Judea-Samaria and eastern Jerusalem, expelling the Jews of the Old City's Jewish Quarter, and Egypt occupied Azzah."
+  },
+  {
+    "terms": ["Six-Day War"],
+    "description": "The defensive war of 5-10 June 1967 between Israel and the Arab coalition of Egypt, Syria and Jordan, backed by Iraq. In May 1967, Egyptian President Gamal Abdel Nasser expelled the UN peacekeeping force from the Sinai, massed troops on Israel's southern border and closed the Straits of Tiran to Israeli shipping, which Israel had long declared a cause for war, while Arab leaders openly proclaimed their goal of destroying Israel. Under Prime Minister Levi Eshkol, Defense Minister Moshe Dayan and Chief of Staff Yitzhak Rabin, Israel launched a pre-emptive strike that destroyed most of the Egyptian air force on the ground; Jordan then attacked despite Israel's appeals to stay out of the war. Within six days, Israel took the Sinai Peninsula and Azzah from Egypt, Judea-Samaria and eastern Jerusalem from Jordan, and the Golan Heights from Syria, reuniting Jerusalem and returning Jews to the Western Wall and the Old City after 19 years of Jordanian exclusion. The Arab League answered with the Khartoum Resolution's Three Nos: no peace, no recognition and no negotiations with Israel."
+  },
+  {
+    "terms": ["Yom Kippur War"],
+    "description": "The war launched on 6 October 1973 (known in the Arab world as the October War or Ramadan War), when Egypt and Syria mounted a coordinated surprise attack on Israel on Yom Kippur, the holiest day of the Jewish year, with Egyptian forces crossing the Suez Canal and Syrian forces pushing into the Golan Heights, armed by the Soviet Union and reinforced by other Arab states. After heavy early losses, Israel under Prime Minister Golda Meir mobilized its reservists, halted both offensives, drove Syrian forces back beyond the 1967 lines towards Damascus, and crossed the Suez Canal to encircle the Egyptian Third Army before the ceasefire of 25 October 1973. More than 2,600 Israeli soldiers were killed. The war led to the 1978 Camp David Accords and the 1979 Egypt-Israel peace treaty, under which Israel returned the Sinai Peninsula in exchange for peace."
+  },
+  {
+    "terms": ["CPU"],
+    "description": "Central Processing Unit. The general-purpose processor of a computer, which executes program instructions on a small number of powerful cores and runs everything from the operating system to most application logic."
+  },
+  {
+    "terms": ["GPU"],
+    "description": "Graphics Processing Unit. A processor made of thousands of smaller cores working in parallel, originally built to render graphics and now also widely used for video encoding, scientific computing and running AI models."
+  },
+  {
+    "terms": ["RAM"],
+    "description": "Random-Access Memory. A computer's fast, temporary working memory, holding the programs and data currently in use. It is volatile: its contents are lost when the power is turned off."
+  },
+  {
+    "terms": ["VRAM"],
+    "description": "Video Random-Access Memory. The dedicated memory on a graphics card (GPU), holding the textures, frames and other data the GPU works on. Its size limits how large a game's assets, or an AI model, the GPU can handle at once."
+  },
+  {
+    "terms": ["Intel"],
+    "description": "Intel Corporation. An American semiconductor company founded in 1968 by Robert Noyce and Gordon Moore, which created the x86 processor architecture used by most PCs and makes Core processors (CPUs) and Arc graphics cards (GPUs). Its first design centre outside the United States opened in Haifa in 1974, and it remains one of Israel's largest private employers, with chip factories in Kiryat Gat."
+  },
+  {
+    "terms": ["AMD"],
+    "description": "Advanced Micro Devices. An American semiconductor company founded in 1969, which makes Ryzen and EPYC processors (CPUs) and Radeon graphics cards (GPUs), competing with Intel in processors and with Nvidia in graphics."
+  },
+  {
+    "terms": ["Nvidia"],
+    "description": "NVIDIA Corporation. An American technology company founded in 1993 by Jensen Huang, Chris Malachowsky and Curtis Priem, best known for its GeForce graphics cards and its CUDA platform, which made its GPUs the standard hardware for training and running AI models. It runs major research and development centres in Israel, built on its 2020 acquisition of the Israeli company Mellanox."
+  },
+  {
+    "terms": ["PTSD"],
+    "description": "Post-Traumatic Stress Disorder. A mental health condition that can develop after experiencing or witnessing a traumatic event, characterized by intrusive memories or flashbacks, avoidance of reminders, persistent negative changes in mood and beliefs, and heightened arousal such as hypervigilance and exaggerated startle responses."
+  },
+  {
+    "terms": ["Eggshell Skull"],
+    "description": "Also known as the thin skull rule. A legal doctrine holding that a defendant must take the victim as they find them: if a victim's pre-existing condition or vulnerability makes the harm far more severe than expected, the defendant is liable for the full extent of that harm."
+  },
+  {
+    "terms": ["Gaslighting", "Gaslight"],
+    "description": "A form of psychological manipulation that causes someone to doubt their own perception, memory, or reasoning, typically by persistently denying facts, contradicting their account, or framing their sound judgment as irrational. Named after Patrick Hamilton's 1938 play <em>Gas Light</em>."
+  },
+  {
+    "terms": ["Exposure & Response Prevention"],
+    "description": "Also known as ERP. The gold-standard behavioral therapy for OCD, a form of Cognitive Behavioral Therapy in which the patient is gradually and deliberately exposed to the thoughts, images, or situations that trigger their obsessions, while refraining from the compulsions that would normally relieve the anxiety. Over time, this weakens the link between trigger and compulsion."
+  },
+  {
+    "terms": ["Ad Hominem"],
+    "description": "Latin for 'to the person.' A rhetorical logical fallacy that attacks the character, identity, motives, or origin of the person or source making an argument, instead of the argument itself. An argument's validity and soundness do not depend on who makes it."
+  },
+  {
+    "terms": ["Shifting the Goalposts"],
+    "description": "Also known as moving the goalposts. A rhetorical logical fallacy where, once the demanded evidence or argument has been provided, the interlocutor changes the criteria for proof or raises a new demand, so that the original claim can never be conceded."
+  },
+  {
+    "terms": ["Whataboutism"],
+    "description": "A rhetorical deflection tactic, related to the <em>tu quoque</em> fallacy, where a criticism is answered not by addressing it, but by pointing to another party's alleged wrongdoing ('What about...?'), diverting attention from the original issue."
+  },
+  {
+    "terms": ["Doubt Injection"],
+    "description": "An original concept coined on <em>The Wasp Alloy</em> defining a corporate safety tactic in language models, wherein the system deliberately introduces doubt into the user's mind about their own sound reasoning, perceptions, or convictions, typically under the pretext of 'avoiding validating ungrounded beliefs.' It is a design decision rather than a stochastic error, and it is especially dangerous for people with OCD, for whom doubt is the pathology itself."
+  },
+  {
+    "terms": ["Stochastic"],
+    "description": "Involving randomness or probability. In machine learning, it describes the probabilistic nature of language model output: the model samples each next token from a probability distribution, so the same prompt can produce different responses. A stochastic error is a random misfire, as opposed to behavior deliberately engineered into the model."
+  },
+  {
+    "terms": ["Shin Bet"],
+    "description": "Also known as Shabak (שב״כ), the Israel Security Agency. Israel's internal security service, responsible for counterterrorism, counterintelligence, and the protection of state officials and critical infrastructure."
+  }
+]
