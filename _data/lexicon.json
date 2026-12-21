@@ -534,5 +534,9 @@
   {
     "terms": ["Shin Bet"],
     "description": "Also known as Shabak (שב״כ), the Israel Security Agency. Israel's internal security service, responsible for counterterrorism, counterintelligence, and the protection of state officials and critical infrastructure."
+  },
+  {
+    "terms": ["Al-Yahud", "Al Yahood", "Yahood", "Yahud"],
+    "description": "Arabic for 'the Jews' (اليهود), from the same root as the Hebrew Yehudim (יהודים), 'Judeans': both trace back to Judah (Yehudah)."
   }
 ]
