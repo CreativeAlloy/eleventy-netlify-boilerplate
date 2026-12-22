@@ -524,6 +524,10 @@
     "description": "A rhetorical deflection tactic, related to the <em>tu quoque</em> fallacy, where a criticism is answered not by addressing it, but by pointing to another party's alleged wrongdoing ('What about...?'), diverting attention from the original issue."
   },
   {
+    "terms": ["Distinction Without a Difference"],
+    "description": "A rhetorical logical fallacy where an interlocutor insists that two things are different because they carry different names, when there is no meaningful difference between them in substance or effect. Relabeling a position (for example, 'I'm not antisemitic, I'm anti-Zionist') does not change what it is or what it argues for; it only changes what it is called."
+  },
+  {
     "terms": ["Doubt Injection(s)"],
     "description": "An original concept coined on <em>The Wasp Alloy</em> defining a corporate safety tactic in language models, wherein the system deliberately introduces doubt into the user's mind about their own sound reasoning, perceptions, or convictions, typically under the pretext of 'avoiding validating ungrounded beliefs.' It is a design decision rather than a stochastic error, and it is especially dangerous for people with OCD, for whom doubt is the pathology itself."
   },
