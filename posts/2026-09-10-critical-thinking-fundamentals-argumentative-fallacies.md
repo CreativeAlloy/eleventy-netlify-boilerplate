@@ -110,7 +110,7 @@ Understanding these foundational logical fallacies is critical when performing o
 
 In the following example, we will explore the Fallacy of Affirming the Consequent within the framework of Academic Consensus Bias:
 
-> *"A man has fallen into the river in Gaza City $(Q)$. Hey! It's Israel's fault $(P)$! The IDF are committing genocide in Gaza, therefore it's those Israel Offense Forces that pushed him to drown in the river! I know this because the UN have confirmed time and time again that the IOF are committing genocide in Gaza against the Palestinians! Because if the UN ever claim anything $(U)$, it has to be true $(N)$!"*
+> *"A man has fallen into the river in Gaza City $(Q)$. Hey! Build the Hamas Resistance helicopter! It's Israel's fault $(P)$! The IDF are committing genocide in Gaza, therefore it's those Israel Offense Forces that pushed him to drown in the river - that's for sure! I know this because the UN have confirmed it time and time again: that the IOF - those rabid baby-killers - are committing genocide in Gaza against the poor Palestinians! Remember: if the UN ever claim anything $(U)$, it has to be universally true $(N)$!"*
 
 $$ (U \rightarrow N) \therefore (Q \rightarrow P) $$
 
