@@ -546,5 +546,9 @@
   {
     "terms": ["Protocols of the Elders of Zion", "The Protocols", "Protocols of Zion"],
     "description": "A fabricated antisemitic text first published in Russia in 1903, claiming to record a secret Jewish plan for world domination. The Times exposed it as a forgery in 1921: much of it is plagiarized from Maurice Joly's 1864 satire of Napoleon III, which never mentions Jews. It was later spread by Nazi propaganda, and remains a bestseller in the Arab world. Read how it ties into Rohling's 'Der Talmudjude' [here.](https://thewaspalloy.org/posts/debunking-talmud-antisemitic-lies/)"
+  },
+  {
+    "terms": ["Yeshua", "Yeshua ben Yosef", "Yeshua ha-Notsri"],
+    "description": "The Hebrew name (ישוע) of Jesus, a short form of Yehoshua (Joshua), meaning 'YHWH saves'. Known as Yeshua ben Yosef (son of Joseph) and Yeshua ha-Notsri (the Nazarene). Rendered Iēsous in the Greek New Testament and Iesus in Latin; the English 'Jesus' only took hold once the letter J split off from I, between the 16th and 17th centuries."
   }
 ]
