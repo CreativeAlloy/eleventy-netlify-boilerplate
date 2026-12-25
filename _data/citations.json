@@ -25,11 +25,19 @@
     ]
   },
   "idf-humanitarian-corridors": {
-    "title": "The IDF have consistently organized humanitarian corridors in Azzah for non-combatants:",
+    "title": "The IDF have consistently organized humanitarian corridors in Azzah for non-combatants across 2023, 2024, 2025, and 2026 alike:",
     "sources": [
       {
-        "text": "Detailed Gemini summary quoting numerous sources showcasing the established corridors and procedures in 2023, 2024, 2025, and 2026",
-        "url": "https://share.gemini.google/ZSCw9SKJeYfZ"
+        "text": "COGAT (2023–2024): Humanitarian Effort Within the Gaza Strip – the Salah al-Din evacuation corridor, the Al-Rashid Road route, and daily tactical pauses",
+        "url": "https://gaza-aid-data.gov.il/mainhome/humanitarian-effort-within-the-gaza-strip/#:~:text=Show%20more-,Humanitarian%20Corridor,of%20Gaza%20for%20their%20safety.&text=The%20corridor%20was%20operational%20from,over%20350%2C000%20individuals%20evacuated%20south.&text=The%20A%20Rashid%20Road%2C%20Al,tactical%20pauses%20for%20humanitarian%20purposes.&text=Starting%20on%20May%2015%2C%202024,Din%20Road%20and%20then%20northwards."
+      },
+      {
+        "text": "IDF (2025): Response Regarding IDF Activity Near Humanitarian Aid Distribution Sites in Gaza – access routes opened and movements coordinated for the aid distribution sites",
+        "url": "https://www.idf.il/en/mini-sites/humanitarian-missions/idf-response-regarding-idf-activity-near-humanitarian-aid-distribution-sites-in-gaza/#:~:text=A%3A%20These%20were%20aid%20distribution,the%20aid%20distribution%20sites%20established%3F&text=The%20IDF%20worked%20to%20allow,access%20routes%20and%20coordinating%20movements."
+      },
+      {
+        "text": "UN OCHA (2026): Gaza Humanitarian Response Situation Report No. 65 – screening corridors operated by the Israeli military for residents returning from Egypt",
+        "url": "https://www.un.org/unispal/document/gaza-humanitarian-response-ocha-situation-report-no-65/#:~:text=It%20was%20also%20stated%20that,Israeli%20military%20in%20an%20area"
       }
     ]
   },
